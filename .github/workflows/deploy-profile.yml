@@ -1,7 +1,7 @@
 name: Deploy Profile
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
 on:
@@ -10,9 +10,8 @@ on:
     branches:
       - main
     paths:
-      - ".github/workflows/deploy-profile.yml"
-      - "apps/profile/**"
-      - "apps/artboard/**"
+      - .github/workflows/deploy-profile.yml
+      - profile/**
 
 permissions:
   contents: read
@@ -28,32 +27,17 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4.2.2
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4.0.0
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4.1.0
-        with:
-          cache: "pnpm"
-          node-version: 22
-
-      - name: Install Dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Check CV Data
-        run: pnpm vitest run apps/profile
+      - name: Check out source
+        uses: actions/checkout@v7
 
       - name: Build
-        run: pnpm nx build profile
+        run: node profile/build.mjs
 
-      - name: Upload Site
-        uses: actions/upload-pages-artifact@v3
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
         with:
-          path: dist/apps/profile
+          path: profile/dist
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
