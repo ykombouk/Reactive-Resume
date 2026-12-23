@@ -11,6 +11,12 @@
 		},
 		"customFields": [
 			{
+				"id": "linkedin",
+				"icon": "linkedin-logo",
+				"name": "LinkedIn",
+				"value": "https://www.linkedin.com/in/yvan-kombou-449766161/"
+			},
+			{
 				"id": "github",
 				"icon": "github-logo",
 				"name": "github.com/ykombouk",
