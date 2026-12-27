@@ -530,6 +530,10 @@ This snapshot comes from `resumeDataSchema`. For the current schema, use [schema
 										"type": "string",
 										"description": "The name of the company or organization. Empty while the entry is a draft, which isn't printed."
 									},
+									"companyDescription": {
+										"description": "A short line about what the company or organization does, printed under its name. A save without this field keeps the saved line; an empty string clears it.",
+										"type": "string"
+									},
 									"position": {
 										"type": "string",
 										"description": "The position held at the company or organization. Used when there is only a single role. If multiple roles are provided in the 'roles' field, this serves as a summary title or can be left blank."
@@ -2620,6 +2624,10 @@ This snapshot comes from `resumeDataSchema`. For the current schema, use [schema
 											"type": "string",
 											"description": "The name of the company or organization. Empty while the entry is a draft, which isn't printed."
 										},
+										"companyDescription": {
+											"description": "A short line about what the company or organization does, printed under its name. A save without this field keeps the saved line; an empty string clears it.",
+											"type": "string"
+										},
 										"position": {
 											"type": "string",
 											"description": "The position held at the company or organization. Used when there is only a single role. If multiple roles are provided in the 'roles' field, this serves as a summary title or can be left blank."
@@ -4525,14 +4533,38 @@ This snapshot comes from `resumeDataSchema`. For the current schema, use [schema
 						},
 						"marginX": {
 							"default": 14,
-							"description": "The horizontal margin of the page, defined in points (pt).",
+							"description": "The horizontal margin of the page, defined in points (pt). marginLeft and marginRight override it when set.",
 							"type": "number",
 							"minimum": 0,
 							"maximum": 100
 						},
 						"marginY": {
 							"default": 12,
-							"description": "The vertical margin of the page, defined in points (pt).",
+							"description": "The vertical margin of the page, defined in points (pt). marginTop and marginBottom override it when set.",
+							"type": "number",
+							"minimum": 0,
+							"maximum": 100
+						},
+						"marginTop": {
+							"description": "The top margin of the page, defined in points (pt). When missing, the vertical margin (marginY) applies.",
+							"type": "number",
+							"minimum": 0,
+							"maximum": 100
+						},
+						"marginRight": {
+							"description": "The right margin of the page, defined in points (pt). When missing, the horizontal margin (marginX) applies.",
+							"type": "number",
+							"minimum": 0,
+							"maximum": 100
+						},
+						"marginBottom": {
+							"description": "The bottom margin of the page, defined in points (pt). When missing, the vertical margin (marginY) applies.",
+							"type": "number",
+							"minimum": 0,
+							"maximum": 100
+						},
+						"marginLeft": {
+							"description": "The left margin of the page, defined in points (pt). When missing, the horizontal margin (marginX) applies.",
 							"type": "number",
 							"minimum": 0,
 							"maximum": 100
@@ -4576,6 +4608,10 @@ This snapshot comes from `resumeDataSchema`. For the current schema, use [schema
 							"default": true,
 							"type": "boolean",
 							"description": "Whether to hide the section heading icons displayed before section titles."
+						},
+						"shortYear": {
+							"description": "Whether 'numeric' dates print a two-digit year: 03/22 instead of 03/2022. Year-only dates keep four digits, and other date formats ignore it. A save with 'numeric' dates and without this field keeps the saved choice; false turns it off.",
+							"type": "boolean"
 						}
 					},
 					"required": [

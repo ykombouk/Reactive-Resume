@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "Asettaa myös leipätekstin rivivälin, nyt {0}"
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "Näyttää myös taitojen, profiilien ja kiinnostuksen kohteiden kuvakkeet."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "Salli aina"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "”Salli aina” on käytössä, joten useimmat pyynnöt tähän yhteyteen eivät kysy uudelleen. Uudet verkko- tai äänipalvelut, ajastukset ja yhteystestit kysyvät silti."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "Kysy aina"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "Aina tumma"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "Otettu käyttöön"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "Haettu · {0}"
@@ -3777,6 +3789,10 @@ msgstr "Kysy työnhaustasi tai esitä saavutus, jonka haluat perustella paremmin
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "Kysy mitä tahansa tästä työpaikasta. Valmentaja lukee ilmoituksen, muistiinpanosi ja lähettämäsi aineiston ja näkee, että olet välilehdellä {tabName}."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "Kysy ennen lähettämistä tekoälylle"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "Kysy molemmilta"
@@ -3838,6 +3854,10 @@ msgstr "Kysy tai kuvaile muutosta…"
 msgid "Asked and <0>answered.</0>"
 msgstr "Kysymyksiä ja <0>vastauksia.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "Kysyy uudelleen, jos yhteys muuttuu"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "kysyy syytä joka kerta"
@@ -3845,6 +3865,14 @@ msgstr "kysyy syytä joka kerta"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "Pyytää esimerkkiä aloitusprosessiin liittyvästä työstäsi."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Kysyy kerran kustakin tietotyypistä ja yhteydestä ja uudelleen, jos yhteys muuttuu"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Kysyy kerran jokaisesta uudesta tai muuttuneesta yhteydestä. Ajastukset ja yhteystestit kysyvät silti."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "Molemmat ovat valinnaisia. Jätä toinen valitsematta, jos et lähettän
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "Molemmat ovat valinnaisia. Valitsemasi säilytetään sellaisena kuin se lähetettiin eikä se muutu; luonnoksesi pysyvät muokattavina."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Ala"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "Murupolku"
@@ -4746,6 +4779,10 @@ msgstr "Kaaviot näkyvät tässä, kun olet lähettänyt 3 hakemusta."
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "Keskustelu"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "keskustelut"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "Yritys"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "Yritys ja päivämäärät ylhäällä, muut alla"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "Yrityksen kuvaus"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "Täyttääkö tämä tarjous sen, mitä haluan?"
 msgid "Domain connected"
 msgstr "Verkkotunnus yhdistetty"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "Älä kysy uudelleen kohteelle {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "Tiedoston nimi"
 msgid "file read"
 msgstr "tiedosto luettu"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "tiedostot"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "Tiedostot voivat olla enintään 25 Mt."
@@ -8977,6 +9027,10 @@ msgstr "suomi"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "Ensimmäinen ajo"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "Vain ensimmäisellä kerralla"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11187,6 +11241,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "Johdin aloitusprosessin uudistuksen tutkimusta; aktivointiaste nousi 31 prosentista 44 prosenttiin."
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "Vasen"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Vasen"
 
@@ -13480,9 +13539,18 @@ msgstr "Ei tallennettu"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "Ei vielä kirjattu. Jätä tyhjäksi, kunnes voit perustella sen."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "Ei tarkistettu"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "Ei vielä tarkistettu · ei voida sisällyttää"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Ei tarkistettu. Yhdistetty sovellus tallensi tämän, eikä mitään ole verrattu Tietopankkiisi."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "työpaikkailmoituksen ehdot ansioluettelossasi"
 msgid "Posting text"
 msgstr "Ilmoituksen teksti"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "ilmoitukset"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "Äänitys pysähtyi 2 minuutin rajaan. Litteroidaan sanomaasi."
 msgid "Recording time"
 msgstr "Äänitysaika"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "tallenteet"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "Käytä suuraakkosia vain lyhyissä otsikoissa. Ne hidastavat lukemista ja voivat haitata kirjainkoon huomioivaa hakua."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "Nollaa"
 
@@ -17077,6 +17154,11 @@ msgstr "Peruttu \"{name}\". Sitä käyttävät sovellukset lakkaavat toimimasta 
 msgid "Right"
 msgstr "Oikein"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Oikea"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "Juuri nyt"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "Palkka"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "Sama pituus"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "Sama vastakkaisilla reunoilla"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "Lähetetty {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "Lähetetty uudelleen. Saapumiseen voi mennä minuutti."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "Lähetetty aiemmin"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "Lähetetty {sentOn} ja lukittu. Avaa lukitus, jotta voit nimetä uudelleen, merkitä tunnisteella, linkittää uudelleen tai siirtää roskakoriin."
@@ -18271,6 +18362,10 @@ msgstr "Ota kaksivaiheinen vahvistus käyttöön asettamalla salasana."
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "Itse asettamasi"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "Aseta jokainen reuna"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "Näytä käyttöoikeudet"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "Näytä kuva"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "Näytä palkka"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "Alkaa nyt"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "Alkaa vain luku -tilassa. Valitset sen nimen, käyttöoikeudet ja vanhenemisen."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "Alkaa vain ensimmäisellä tavoitetehtävälläsi ja paikallasi. Jos haluat hakea muita, muokkaa tätä tai lisää toinen ajastus."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "Liian monta yritystä. Odota hetki ja yritä uudelleen."
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "Liikaa pyyntöjä. Yritä myöhemmin uudelleen."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Ylä"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "Vastasit: {answer}"
 msgid "You applied to {0} before."
 msgstr "Olet hakenut aiemmin yritykseen {0}."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Hyväksyt jokaisen pyynnön ennen kuin mitään lähetetään"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "Voit katkaista yhteyden milloin tahansa kohdassa Asetukset › Kehittäjä."
@@ -23829,6 +23941,10 @@ msgstr "Vaatimuksesi, tarkistettuna kunkin tarjouksen osalta"
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "ansioluettelosi"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "ansioluettelosi ja tietosi"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

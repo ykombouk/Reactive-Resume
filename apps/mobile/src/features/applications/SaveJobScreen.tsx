@@ -10,7 +10,8 @@ import { isLink } from "./model";
 import { FadeIn } from "./parts";
 import { storyboard } from "./storyboard";
 import {
-	ensureApproved,
+	ensureStoryboardApproved,
+	isSharingDeclined,
 	providerConnection,
 	queueJobCopy,
 	useAIProviders,
@@ -75,8 +76,9 @@ export function SaveJobScreen() {
 	const readPosting = async (useAI: boolean) => {
 		// The read fills the fields below; the keyboard goes so they (and Save job) are in view.
 		Keyboard.dismiss();
-		// The first posting sent to an AI connection asks first (S7); reading without AI sends nothing.
-		if (useAI && (!provider || !(await ensureApproved("posting", providerConnection(provider))))) return;
+		// The request asks first (S7), naming the web service that reads the link. Reading without AI sends nothing to a
+		// connection.
+		if (useAI && (!provider || !(await ensureStoryboardApproved("posting", providerConnection(provider))))) return;
 		setReading(true);
 		setReadFailed(false);
 		try {
@@ -86,7 +88,8 @@ export function SaveJobScreen() {
 			setLocation((current) => posting.location || current);
 			setClipped(posting.postingSource?.completeness === "incomplete");
 			setReadDone(true);
-		} catch {
+		} catch (error) {
+			if (isSharingDeclined(error)) return;
 			haptic("error");
 			setReadFailed(true);
 		} finally {

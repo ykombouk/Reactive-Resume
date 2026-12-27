@@ -30,7 +30,7 @@ import { db } from "@reactive-resume/db/client";
 import * as schema from "@reactive-resume/db/schema";
 import { detachEmbeddedLetters } from "@reactive-resume/resume/cover-letter";
 import { applyResumePatches, describeResumePatchError, ResumePatchError } from "@reactive-resume/resume/patch";
-import { withSavedMetadata } from "@reactive-resume/schema/resume/data";
+import { keepCompanyDescriptions, keepShortYear, withSavedMetadata } from "@reactive-resume/schema/resume/data";
 import { defaultResumeData } from "@reactive-resume/schema/resume/default";
 import { isValidSlug } from "@reactive-resume/schema/resume/slug";
 import { generateId } from "@reactive-resume/utils/string";
@@ -622,7 +622,7 @@ export const resumeService = {
 			const updated = await resumeService.update({
 				id: input.resumeId,
 				userId: input.userId,
-				// A version saved without the web page's custom CSS or a file name is restored without them.
+				// A version saved without the web page's custom CSS, a file name or company descriptions is restored without them.
 				data: withSavedMetadata(version.data),
 				aiOperationIds: version.aiOperationIds,
 				expectedUpdatedAt: current.updatedAt,
@@ -897,6 +897,24 @@ export const resumeService = {
 	}) => {
 		if (input.aiOperationIds !== undefined && input.data === undefined)
 			throw new ORPCError("BAD_REQUEST", { message: "Save AI request sources with the reviewed resume content." });
+		const hasUpdatableField =
+			input.name !== undefined ||
+			input.slug !== undefined ||
+			input.tags !== undefined ||
+			input.data !== undefined ||
+			input.aiOperationIds !== undefined ||
+			input.isPublic !== undefined ||
+			input.showDownloadButtons !== undefined ||
+			input.allowWordDownload !== undefined ||
+			input.showInSearchEngines !== undefined ||
+			input.hideContactDetails !== undefined ||
+			input.isPrimary !== undefined ||
+			Boolean(input.proposalApplications && Object.keys(input.proposalApplications).length > 0);
+		if (!hasUpdatableField)
+			throw new ORPCError("BAD_REQUEST", {
+				status: 400,
+				message: "Provide at least one field to update.",
+			});
 		const resume = await db
 			.transaction(async (tx) => {
 				if (input.aiOperationIds?.length) await lockUser(tx, input.userId);
@@ -951,6 +969,10 @@ export const resumeService = {
 				const savedFileName = (existing.data as ResumeData | null)?.metadata?.fileName;
 				if (normalizedData && savedFileName && normalizedData.metadata.fileName === undefined)
 					normalizedData.metadata.fileName = savedFileName;
+				// And for the company description of each experience entry.
+				if (normalizedData && existing.data) keepCompanyDescriptions(normalizedData, existing.data);
+				// And for compact dates, which those apps read as plain numeric ones.
+				if (normalizedData && existing.data) keepShortYear(normalizedData, existing.data);
 				if (normalizedData)
 					await adoptEmbeddedLetters(tx, {
 						userId: input.userId,

@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "ตั้งระยะบรรทัดของเนื้อหา
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "ยังแสดงไอคอนทักษะ โปรไฟล์ และความสนใจอีกด้วย"
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "อนุญาตเสมอ"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“อนุญาตเสมอ” เปิดอยู่ คำขอส่วนใหญ่ที่ส่งไปยังการเชื่อมต่อนี้จึงจะไม่ถามอีก บริการเว็บหรือเสียงใหม่ กำหนดการ และการทดสอบการเชื่อมต่อจะยังคงถาม"
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "ถามเสมอ"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "มืดเสมอ"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "ปรับใช้แล้ว"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "สมัครแล้ว · {0}"
@@ -3777,6 +3789,10 @@ msgstr "ถามเกี่ยวกับการค้นหาของค
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "ถามอะไรก็ได้เกี่ยวกับงานนี้ โค้ชอ่านประกาศงาน โน้ตของคุณ และสิ่งที่คุณส่งไป และเห็นว่าคุณอยู่แท็บ {tabName}"
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "ถามก่อนส่งไปยัง AI"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "ถามทั้งสองที่"
@@ -3838,6 +3854,10 @@ msgstr "ถามหรืออธิบายการเปลี่ยนแ
 msgid "Asked and <0>answered.</0>"
 msgstr "ถามแล้วและ<0>ตอบแล้ว</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "จะถามอีกครั้งหากการเชื่อมต่อเปลี่ยนไป"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "ถามเหตุผลทุกครั้ง"
@@ -3845,6 +3865,14 @@ msgstr "ถามเหตุผลทุกครั้ง"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "ขอตัวอย่างงานออนบอร์ดดิ้งของคุณ"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "ถามหนึ่งครั้งสำหรับข้อมูลแต่ละประเภทและแต่ละการเชื่อมต่อ และถามอีกครั้งหากการเชื่อมต่อเปลี่ยนไป"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "ถามหนึ่งครั้งสำหรับการเชื่อมต่อใหม่หรือที่เปลี่ยนไปแต่ละรายการ กำหนดการและการทดสอบการเชื่อมต่อจะยังคงถาม"
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "ทั้งสองอย่างไม่บังคับ ไม�
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "ทั้งสองอย่างไม่บังคับ สิ่งที่คุณเลือกจะเก็บไว้ตามที่ส่งและไม่มีวันเปลี่ยน ฉบับร่างของคุณยังแก้ไขได้"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "ล่าง"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "เส้นทางนำทาง"
@@ -4746,6 +4779,10 @@ msgstr "แผนภูมิจะแสดงที่นี่เมื่อ
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "แชท"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "แชต"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "บริษัท"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "บริษัทและวันที่อยู่ด้านบน ที่เหลืออยู่ด้านล่าง"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "รายละเอียดบริษัท"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "ข้อเสนอนี้ตรงกับสิ่งที่ฉ
 msgid "Domain connected"
 msgstr "เชื่อมต่อโดเมนแล้ว"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "ไม่ต้องถามอีกสำหรับ {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "ชื่อไฟล์"
 msgid "file read"
 msgstr "อ่านไฟล์"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "ไฟล์"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "ไฟล์มีขนาดได้สูงสุด 25 MB"
@@ -8977,6 +9027,10 @@ msgstr "ฟินแลนด์"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "การทำงานครั้งแรก"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "เฉพาะครั้งแรก"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11187,6 +11241,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "นำการวิจัยสำหรับการออกแบบออนบอร์ดดิ้งใหม่ อัตราการเปิดใช้งานเพิ่มจาก 31% เป็น 44%"
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "ซ้าย"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "ซ้าย"
 
@@ -13480,9 +13539,18 @@ msgstr "ไม่ได้บันทึก"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "ยังไม่ได้บันทึก เว้นว่างไว้จนกว่าคุณจะมีหลักฐาน"
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "ยังไม่ได้ตรวจ"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "ยังไม่ได้ตรวจ · ใส่ไม่ได้"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "ยังไม่ได้ตรวจ แอปที่เชื่อมต่อบันทึกรายการนี้ไว้ และยังไม่มีการเทียบกับคลังความรู้ของคุณ"
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "เงื่อนไขการลงประกาศงานใน
 msgid "Posting text"
 msgstr "ข้อความประกาศงาน"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "ประกาศ"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "การบันทึกเสียงหยุดเมื่อค
 msgid "Recording time"
 msgstr "เวลาบันทึกเสียง"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "ไฟล์บันทึกเสียง"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "ใช้ตัวพิมพ์ใหญ่เฉพาะหัวข้อสั้น ๆ เพราะจะทำให้อ่านช้าลงและอาจทำให้การค้นหาที่สนใจตัวพิมพ์ใหญ่-เล็กล้มเหลว"
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "รีเซ็ต"
 
@@ -17077,6 +17154,11 @@ msgstr "เพิกถอน “{name}” แล้ว แอพที่ใช
 msgid "Right"
 msgstr "ขวา"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "ขวา"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "ตอนนี้"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "เงินเดือน"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "ความยาวเท่าเดิม"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "เท่ากันในด้านตรงข้าม"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "ส่งเมื่อ {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "ส่งอีกครั้งแล้ว อาจใช้เวลาหนึ่งนาทีจึงจะมาถึง"
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "เคยส่งแล้ว"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "ส่งเมื่อ {sentOn} และล็อกไว้ ปลดล็อกเพื่อเปลี่ยนชื่อ ติดแท็ก เชื่อมโยงใหม่ หรือย้ายไปที่ถังขยะ"
@@ -18271,6 +18362,10 @@ msgstr "ตั้งรหัสผ่านเพื่อเปิดการ
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "คุณเป็นผู้กำหนด"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "ตั้งค่าแต่ละด้าน"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "แสดงสิทธิ์"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "แสดงรูปภาพ"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "แสดงเงินเดือน"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "เริ่มตอนนี้"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "เริ่มต้นแบบอ่านอย่างเดียว คุณเลือกชื่อ สิทธิ์การเข้าถึง และวันหมดอายุได้"
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "เริ่มจากตำแหน่งงานเป้าหมายและสถานที่แรกของคุณเท่านั้น หากต้องการค้นหารายการอื่น ให้แก้ไขช่องนี้หรือเพิ่มกำหนดการอีกรายการ"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "พยายามมากเกินไป โปรดรอสั�
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "คำขอมากเกินไป ลองอีกครั้งในภายหลัง"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "บน"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "คุณตอบ: {answer}"
 msgid "You applied to {0} before."
 msgstr "คุณเคยสมัครที่ {0} แล้ว"
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "คุณอนุมัติทุกคำขอก่อนที่จะมีการส่งข้อมูลใด ๆ"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "คุณยกเลิกการเชื่อมต่อได้ทุกเมื่อในการตั้งค่า › นักพัฒนา"
@@ -23829,6 +23941,10 @@ msgstr "ข้อกำหนดของคุณ ตรวจกับแต�
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "ประวัติย่อของคุณ"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "เรซูเม่และข้อเท็จจริงของคุณ"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

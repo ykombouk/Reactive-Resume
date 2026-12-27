@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "يضبط أيضًا ارتفاع سطر النص الأساسي، حال
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "يعرض أيضًا أيقونات المهارات والملفات الشخصية والاهتمامات."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "السماح دائمًا"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "خيار «السماح دائمًا» مفعّل، لذا لن تطلب معظم الطلبات إلى هذا الاتصال إذنك مجددًا. تظل خدمات الويب أو الصوت الجديدة والجداول واختبارات الاتصال تطلب إذنك."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "السؤال دائمًا"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "داكن دائمًا"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "تم التطبيق"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "تم التقديم · {0}"
@@ -3777,6 +3789,10 @@ msgstr "اسأل عن بحثك عن وظيفة، أو أحضر إنجازًا ت
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "اسأل أي شيء عن هذه الوظيفة. يقرأ المدرّب إعلان الوظيفة وملاحظاتك وما أرسلته، ويمكنه رؤية أنك في علامة التبويب {tabName}."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "السؤال قبل الإرسال إلى الذكاء الاصطناعي"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "اسأل كليهما"
@@ -3838,6 +3854,10 @@ msgstr "اسأل أو قم بوصف التغيير..."
 msgid "Asked and <0>answered.</0>"
 msgstr "أسئلة طُرحت و<0>أُجيب عنها.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "يسأل مجددًا إذا تغيّر الاتصال"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "يطلب سببًا في كل مرة"
@@ -3845,6 +3865,14 @@ msgstr "يطلب سببًا في كل مرة"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "يطلب مثالًا على عملك في تهيئة المستخدمين الجدد."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "يسأل مرة واحدة لكل نوع من البيانات ولكل اتصال، ومجددًا إذا تغيّر الاتصال"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "يسأل مرة واحدة لكل اتصال جديد أو متغيّر. تظل الجداول واختبارات الاتصال تطلب إذنك."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "كلاهما اختياري. اترك أحدهما دون تحديد إ�
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "كلاهما اختياري. ما تختاره يُحفظ كما أُرسل ولا يتغير أبدًا؛ وتبقى مسوداتك قابلة للتعديل."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "الأسفل"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "مسار التنقل"
@@ -4746,6 +4779,10 @@ msgstr "تظهر الرسوم البيانية هنا بعد إرسال 3 طلب
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "الدردشة"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "محادثات"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "الشركة"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "الشركة والتواريخ في الأعلى، والباقي في الأسفل"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "وصف الشركة"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "هل يلبي هذا العرض ما أريده؟"
 msgid "Domain connected"
 msgstr "تم ربط النطاق"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "عدم السؤال مجددًا عن {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "اسم الملف"
 msgid "file read"
 msgstr "قراءة الملف"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "ملفات"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "يمكن أن يصل حجم الملفات إلى 25 ميغابايت."
@@ -8977,6 +9027,10 @@ msgstr "الفنلندية"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "أول تشغيل"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "المرة الأولى فقط"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11189,6 +11243,11 @@ msgstr "قاد البحث لإعادة تصميم التهيئة؛ ارتفع ا
 #: src/features/resume/editor/design/sidebar-panel.tsx
 msgid "Left"
 msgstr "غادر"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "اليسار"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Left and right"
@@ -13480,9 +13539,18 @@ msgstr "غير مسجل"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "لم يُسجَّل بعد. اتركه فارغًا حتى تتمكن من دعمه."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "لم تتم المراجعة"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "لم تتم مراجعته بعد · لا يمكن تضمينه"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "لم تتم المراجعة. حفظ تطبيق متصل هذا المحتوى، ولم تتم مقارنة أي شيء بمعرفتك."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "مصطلحات إعلان الوظيفة في سيرتك الذاتية"
 msgid "Posting text"
 msgstr "نص إعلان الوظيفة"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "إعلانات وظائف"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "توقّف التسجيل عند حد الدقيقتين. جارٍ تف�
 msgid "Recording time"
 msgstr "مدة التسجيل"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "تسجيلات"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "اقصر الأحرف الكبيرة على العناوين القصيرة. فهي تبطئ القراءة ويمكن أن تُفشل البحث الحساس لحالة الأحرف."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "إعادة تعيين"
 
@@ -17077,6 +17154,11 @@ msgstr "تم إلغاء \"{name}\". التطبيقات التي تستخدمه �
 msgid "Right"
 msgstr "يمين"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "اليمين"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "الآن تمامًا"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "مرتب"
@@ -17254,6 +17337,10 @@ msgstr "Sam، Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "الطول نفسه"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "القيمة نفسها للجانبين المتقابلين"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "أُرسل {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "أُرسل مجددًا. قد يستغرق وصوله دقيقة."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "أُرسل سابقًا"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "أُرسل في {sentOn} وقُفل. افتح قفله لإعادة تسميته أو وسمه أو إعادة ربطه أو نقله إلى سلة المهملات."
@@ -18271,6 +18362,10 @@ msgstr "عيّن كلمة مرور لتفعيل التحقق بخطوتين."
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "حدّدته بنفسك"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "ضبط كل جانب"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "إظهار الصلاحيات"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "إظهار الصورة"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "إظهار الراتب"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "تبدأ الآن"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "يبدأ للقراءة فقط. أنت تختار اسمه وصلاحياته وتاريخ انتهائه."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "يبدأ بأول وظيفة مستهدفة وأول مكان لديك فقط. للبحث عن البقية، عدّل هذا أو أضف جدولًا آخر."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "محاولات كثيرة جدًا. انتظر قليلًا ثم حاو�
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "طلبات كثيرة جدًا. حاول مرة أخرى لاحقًا."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "الأعلى"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "أجبت: {answer}"
 msgid "You applied to {0} before."
 msgstr "سبق أن قدّمت إلى {0}."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "توافق على كل طلب قبل إرسال أي شيء"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "يمكنك قطع اتصاله في أي وقت من الإعدادات › المطوّر."
@@ -23829,6 +23941,10 @@ msgstr "متطلباتك، مفحوصة لكل عرض"
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "سيرتك الذاتية"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "سيرتك الذاتية وحقائقك"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

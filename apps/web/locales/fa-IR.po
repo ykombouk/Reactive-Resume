@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "ارتفاع خط متن را هم تنظیم می‌کند، اکنون
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "همچنین نمادهای مربوط به مهارت ها، پروفایل ها و علایق را نشان می دهد."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "همیشه مجاز باشد"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "«همیشه مجاز باشد» روشن است، بنابراین بیشتر درخواست‌ها به این اتصال دوباره نمی‌پرسند. سرویس‌های وب یا صوتی جدید، زمان‌بندی‌ها و آزمایش‌های اتصال همچنان می‌پرسند."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "همیشه سؤال شود"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "همیشه تیره"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "اعمال شد"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "درخواست‌داده · {0}"
@@ -3777,6 +3789,10 @@ msgstr "دربارهٔ جست‌وجوی خود بپرسید، یا دستاور
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "هر چه دربارهٔ این شغل می‌خواهید بپرسید. مربی آگهی، یادداشت‌های شما و آنچه ارسال کرده‌اید را می‌خواند و می‌بیند که در زبانهٔ {tabName} هستید."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "پیش از ارسال به هوش مصنوعی سؤال شود"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "از هر دو بپرسید"
@@ -3838,6 +3854,10 @@ msgstr "بپرسید یا تغییری را توضیح دهید…"
 msgid "Asked and <0>answered.</0>"
 msgstr "پرسیده شد و <0>پاسخ داده شد.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "اگر اتصال تغییر کند دوباره می‌پرسد"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "هر بار دلیل می‌پرسد"
@@ -3845,6 +3865,14 @@ msgstr "هر بار دلیل می‌پرسد"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "نمونه‌ای از کار شما روی تجربهٔ شروع کار را می‌خواهد."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "برای هر نوع داده و هر اتصال یک بار می‌پرسد و اگر اتصال تغییر کند دوباره می‌پرسد"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "برای هر اتصال جدید یا تغییریافته یک بار می‌پرسد. زمان‌بندی‌ها و آزمایش‌های اتصال همچنان می‌پرسند."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "هر دو اختیاری‌اند. اگر یکی را نفرستادید
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "هر دو اختیاری‌اند. آنچه انتخاب کنید همان‌طور که فرستاده شد نگه داشته می‌شود و هرگز تغییر نمی‌کند؛ پیش‌نویس‌هایتان قابل ویرایش می‌مانند."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "پایین"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "مسیر راهنما"
@@ -4746,6 +4779,10 @@ msgstr "نمودارها پس از ارسال ۳ درخواست اینجا نم�
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "گفت‌وگو"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "گفت‌وگوها"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "شرکت"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "شرکت و تاریخ‌ها بالا، بقیه پایین"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "توضیحات شرکت"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "آیا این پیشنهاد با خواسته‌هایم جور است�
 msgid "Domain connected"
 msgstr "دامنه متصل شد"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "دیگر برای {0} نپرس"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "نام فایل"
 msgid "file read"
 msgstr "فایل خوانده شده"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "فایل‌ها"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "فایل‌ها می‌توانند تا ۲۵ مگابایت باشند."
@@ -8977,6 +9027,10 @@ msgstr "فنلاندی"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "نخستین اجرا"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "فقط بار اول"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11189,6 +11243,11 @@ msgstr "پژوهش بازطراحی تجربهٔ شروع کار را رهبری
 #: src/features/resume/editor/design/sidebar-panel.tsx
 msgid "Left"
 msgstr "سمت چپ"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "چپ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Left and right"
@@ -13480,9 +13539,18 @@ msgstr "ثبت نشده"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "هنوز ثبت نشده. تا وقتی نتوانید آن را مستند کنید، خالی بگذارید."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "بازبینی نشده"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "هنوز بازبینی نشده · قابل گنجاندن نیست"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "بازبینی نشده. یک برنامهٔ متصل این را ذخیره کرده و هیچ چیز با دانسته‌های شما مقایسه نشده است."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "شرایط ثبت شغل در رزومه شما"
 msgid "Posting text"
 msgstr "متن آگهی شغلی"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "آگهی‌ها"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "ضبط در سقف ۲ دقیقه متوقف شد. در حال رونوی
 msgid "Recording time"
 msgstr "زمان ضبط"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "ضبط‌ها"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "حروف بزرگ را فقط برای عنوان‌های کوتاه نگه دارید. آن‌ها خواندن را کند می‌کنند و می‌توانند جستجوی حساس به بزرگی و کوچکی حروف را بی‌اثر کنند."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "بازنشانی"
 
@@ -17077,6 +17154,11 @@ msgstr "«{name}» لغو شد. برنامه هایی که از آن استفا�
 msgid "Right"
 msgstr "درسته"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "راست"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "همین حالا"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "حقوق"
@@ -17254,6 +17337,10 @@ msgstr "Sam، Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "همان طول"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "یکسان در دو طرف مقابل"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "ارسال‌شده {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "دوباره ارسال شد. ممکن است یک دقیقه طول بکشد تا برسد."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "قبلاً ارسال‌شده"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "در {sentOn} ارسال و قفل شد. برای تغییر نام، برچسب‌گذاری، پیوند دوباره یا انتقال به سطل زباله، قفل آن را باز کنید."
@@ -18271,6 +18362,10 @@ msgstr "برای فعال کردن تأیید دومرحله‌ای، گذروا
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "تعیین‌شده توسط شما"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "تنظیم هر طرف"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "نمایش مجوزها"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "نمایش عکس"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "نمایش حقوق"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "اکنون شروع می‌شود"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "فقط‌خواندنی شروع می‌شود. نام، دسترسی و انقضای آن را شما انتخاب می‌کنید."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "فقط با اولین موقعیت هدف و اولین مکان شما شروع می‌شود. برای جستجوی بقیه، این را ویرایش کنید یا زمان‌بندی دیگری اضافه کنید."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "تلاش‌های بیش از حد. کمی صبر کنید و دوبار
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "درخواست های خیلی زیاد بعداً دوباره امتحان کنید."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "بالا"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "شما پاسخ دادید: {answer}"
 msgid "You applied to {0} before."
 msgstr "قبلاً به {0} درخواست داده‌اید."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "پیش از ارسال هر چیزی، هر درخواست را تأیید می‌کنید"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "می‌توانید هر زمان در تنظیمات › توسعه‌دهنده اتصال آن را قطع کنید."
@@ -23829,6 +23941,10 @@ msgstr "الزامات شما، بررسی‌شده برای هر پیشنهاد
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "رزومه شما"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "رزومه و واقعیت‌های شما"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

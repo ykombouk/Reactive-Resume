@@ -9,7 +9,8 @@ import { parseAmount } from "@reactive-resume/utils/amount";
 import { amountEntry, priorityItems, movePriority } from "./model";
 import { ResourceState, useCareerLeaveGuard } from "./shared";
 import {
-	ensureApproved,
+	ensureStoryboardApproved,
+	isSharingDeclined,
 	providerConnection,
 	useAIProviders,
 	useCareerActions,
@@ -63,8 +64,9 @@ function PreferencesContent() {
 	const documents = useDocuments({ type: "resume" });
 	const [suggested, setSuggested] = useState<string[] | null>(null);
 	const suggest = async () => {
+		setFailure(null);
 		const provider = providers.data?.find((p) => p.isDefault && p.enabled) ?? providers.data?.find((p) => p.enabled);
-		if (!provider || !(await ensureApproved("resume-and-facts", providerConnection(provider)))) return;
+		if (!provider || !(await ensureStoryboardApproved("resume-and-facts", providerConnection(provider)))) return;
 		try {
 			const result = await career.suggestRoles({
 				providerId: provider.id,
@@ -74,7 +76,8 @@ function PreferencesContent() {
 				locale: "en-US",
 			});
 			setSuggested(result.suggestions.map((row) => row.role));
-		} catch {
+		} catch (error) {
+			if (isSharingDeclined(error)) return;
 			setFailure(t`Couldn't suggest roles. Try again.`);
 		}
 	};

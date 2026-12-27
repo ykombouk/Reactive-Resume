@@ -1060,6 +1060,18 @@ msgstr "Har du allerede en konto?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Spores allerede: {0} hos {1}. Åbn den, eller opdater kun detaljerne i dens jobopslag."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Tillad altid"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "\"Tillad altid\" er slået til, så de fleste anmodninger til denne forbindelse spørger ikke igen. Nye web- eller stemmetjenester, tidsplaner og forbindelsestest spørger stadig."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Spørg altid"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "En indlejret skrifttype kunne ikke læses."
@@ -1220,6 +1232,10 @@ msgstr "Spørg om dette CV…"
 msgid "Ask about your next career step…"
 msgstr "Spørg om dit næste karriereskridt…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Spørg før afsendelse til AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Spørg først"
@@ -1243,6 +1259,14 @@ msgstr "Bed personen, der sendte den, om et nyt link. Dine kommentarer findes st
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Spørger igen, hvis forbindelsen ændres"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Spørger én gang for hver type data og forbindelse, og igen hvis forbindelsen ændres"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Spørger én gang for hver ny eller ændret forbindelse. Tidsplaner og forbindelsestest spørger stadig."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Fed"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Bund"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Virksomhed"
 msgid "Company brief"
 msgstr "Virksomhedsoverblik"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Virksomhedsbeskrivelse"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Sammenlign med dine andre tilbud"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Kunne ikke eksportere dine data. Prøv igen."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Dette kunne ikke fuldføres. Prøv igen."
 
@@ -2525,6 +2559,14 @@ msgstr "Datadeling annulleret. Intet blev sendt til AI-udbyderen."
 msgid "Date"
 msgstr "Dato"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Datoformat"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Datoformat ændret"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Udvikler"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Ledte du tilgængelighedsgennemgangen hos Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Gik ikke hjem"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Afslut"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily eller Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Kun første gang"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Skjul fra siden"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Skjul adgangskode"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Skjul løn"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Sprog"
 msgid "Larger"
 msgstr "Større"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Større bundmargin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Større venstre margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Større højre margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Større topmargin"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Lad feltet være tomt for at bruge den oprindelige titel."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Venstre"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Venstre"
 
@@ -4370,6 +4445,10 @@ msgstr "Beskeder"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Mindste grundløn"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Blandet"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "ikke åbnet endnu"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Ikke sat på pause"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Ikke gennemgået. En forbundet app gemte dette, og intet er sammenlignet med din Viden."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Læser samtalen"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Læsning uden AI kunne ikke bekræftes. Prøv igen, opdater din server, eller indtast oplysningerne manuelt."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Læser dit svar"
@@ -6219,6 +6303,10 @@ msgstr "CV"
 msgid "Resume + letter · 2 files"
 msgstr "CV + brev · 2 filer"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV og følgebrev sendt"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV'et er ændret. Gennemgå forslagene igen."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "CV'ets sprog"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV sendt"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Tilbagekald denne nøgle?"
 msgid "Right"
 msgstr "Højre"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Højre"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Kører med denne servers websøgeforbindelse"
 msgid "Rust"
 msgstr "Rustrød"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Send til {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Sender opslaget og CV'et til {0}, som kan opkræve betaling"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Sendt"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Sendt tidligere"
@@ -6689,6 +6791,10 @@ msgstr "Server ændret."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Server: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Indstil hver side"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Vis adgangskode"
 msgid "Show photo"
 msgstr "Vis billede"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Vis løn"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Vis afsnit"
@@ -6933,6 +7043,22 @@ msgstr "Gør animationer ×5 langsommere"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Mindre"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Mindre bundmargin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Mindre venstre margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Mindre højre margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Mindre topmargin"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Trinnet er ændret. Gennemgå igen."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Stadig ansat"
@@ -7827,6 +7954,11 @@ msgstr "For mange forsøg. Vent et øjeblik, og prøv igen."
 msgid "Too many requests. Try again later."
 msgstr "For mange anmodninger. Prøv igen senere."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Top"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Følg i Ansøgninger"
@@ -8324,6 +8456,10 @@ msgstr "Ugentligt"
 msgid "Welcome, {0}."
 msgstr "Velkommen, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Gik godt"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Hvad en parser læser"
@@ -8561,6 +8697,10 @@ msgstr "Du har allerede alle de stillinger, dit CV foreslår."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Du svarede assistenten · i dag"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Du godkender hver anmodning, før noget sendes"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

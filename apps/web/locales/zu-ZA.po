@@ -658,7 +658,7 @@ msgstr ""
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3281,6 +3281,18 @@ msgstr ""
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr ""
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "Always allow"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "Always ask"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr ""
@@ -3575,7 +3587,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr ""
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr ""
@@ -3775,6 +3787,10 @@ msgstr ""
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr ""
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "Ask before sending to AI"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr ""
@@ -3836,6 +3852,10 @@ msgstr ""
 msgid "Asked and <0>answered.</0>"
 msgstr ""
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "Asks again if the connection changes"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr ""
@@ -3843,6 +3863,14 @@ msgstr ""
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr ""
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Asks once for each kind of data and connection, and again if the connection changes"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Asks once for each new or changed connection. Schedules and connection tests still ask."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4321,6 +4349,11 @@ msgstr ""
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr ""
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr ""
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr ""
@@ -4744,6 +4777,10 @@ msgstr ""
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr ""
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "chats"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5422,6 +5459,10 @@ msgstr ""
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
+msgstr ""
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
 msgstr ""
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
@@ -7672,6 +7713,11 @@ msgstr ""
 msgid "Domain connected"
 msgstr ""
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "Don't ask again for {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8890,6 +8936,10 @@ msgstr ""
 msgid "file read"
 msgstr ""
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "files"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr ""
@@ -8975,6 +9025,10 @@ msgstr ""
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr ""
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "First time only"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11184,6 +11238,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr ""
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr ""
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr ""
 
@@ -13477,8 +13536,17 @@ msgstr ""
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr ""
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr ""
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
+msgstr ""
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
 msgstr ""
 
 #: src/features/career/knowledge/preferences.tsx
@@ -15041,6 +15109,10 @@ msgstr ""
 msgid "Posting text"
 msgstr ""
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "postings"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16002,6 +16074,10 @@ msgstr ""
 msgid "Recording time"
 msgstr ""
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "recordings"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16615,6 +16691,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr ""
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr ""
 
@@ -17074,6 +17151,11 @@ msgstr ""
 msgid "Right"
 msgstr ""
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr ""
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr ""
@@ -17232,6 +17314,7 @@ msgstr ""
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr ""
@@ -17250,6 +17333,10 @@ msgstr ""
 
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
+msgstr ""
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
 msgstr ""
 
 #: src/features/homepage/remember.tsx
@@ -18196,6 +18283,10 @@ msgstr ""
 msgid "Sent again. It can take a minute to arrive."
 msgstr ""
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "Sent before"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr ""
@@ -18267,6 +18358,10 @@ msgstr ""
 
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
+msgstr ""
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
 msgstr ""
 
 #. Primary action button to add a password to an account without one
@@ -18588,6 +18683,10 @@ msgstr ""
 #: src/features/resume/editor/write/picture-settings.tsx
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
+msgstr ""
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
 msgstr ""
 
 #: src/features/resume/editor/design/template-group.tsx
@@ -19288,6 +19387,10 @@ msgstr ""
 
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
+msgstr ""
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
 msgstr ""
 
 #: src/dialogs/resume/template/data.ts
@@ -21325,6 +21428,11 @@ msgstr ""
 
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
+msgstr ""
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
 msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
@@ -23429,6 +23537,10 @@ msgstr ""
 msgid "You applied to {0} before."
 msgstr ""
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "You approve every request before anything is sent"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr ""
@@ -23826,6 +23938,10 @@ msgstr ""
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr ""
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "your resume and facts"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

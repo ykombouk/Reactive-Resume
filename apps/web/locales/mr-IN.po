@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "मुख्य मजकुराची ओळ उंचीही स�
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "कौशल्ये, प्रोफाइल आणि स्वारस्यांवर चिन्ह देखील दर्शविते."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "नेहमी परवानगी द्या"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“नेहमी परवानगी द्या” सुरू आहे, त्यामुळे या जोडणीकडे जाणाऱ्या बहुतेक विनंत्या पुन्हा विचारणार नाहीत. नवीन वेब किंवा आवाज सेवा, वेळापत्रके आणि जोडणी चाचण्या तरीही विचारतात."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "नेहमी विचारा"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "नेहमी गडद"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "लागू केले"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "अर्ज केला · {0}"
@@ -3777,6 +3789,10 @@ msgstr "तुमच्या नोकरीच्या शोधाविष�
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "या नोकरीविषयी काहीही विचारा. कोच पोस्टिंग, तुमच्या टिपा आणि तुम्ही पाठवलेले वाचू शकतो, आणि तुम्ही {tabName} टॅबवर आहात हे देखील त्याला दिसते."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "AI ला पाठवण्यापूर्वी विचारा"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "दोघांनाही विचारा"
@@ -3838,6 +3854,10 @@ msgstr "विचारा किंवा बदलाचे वर्णन �
 msgid "Asked and <0>answered.</0>"
 msgstr "विचारले आणि <0>उत्तर दिले.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "जोडणी बदलल्यास पुन्हा विचारते"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "प्रत्येक वेळी कारण विचारते"
@@ -3845,6 +3865,14 @@ msgstr "प्रत्येक वेळी कारण विचारते
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "तुमच्या ऑनबोर्डिंग कामाचे उदाहरण मागते."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "प्रत्येक प्रकारच्या डेटासाठी आणि जोडणीसाठी एकदा विचारते, आणि जोडणी बदलल्यास पुन्हा विचारते"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "प्रत्येक नवीन किंवा बदललेल्या जोडणीसाठी एकदा विचारते. वेळापत्रके आणि जोडणी चाचण्या तरीही विचारतात."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "दोन्ही ऐच्छिक आहेत. तुम्ही �
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "दोन्ही ऐच्छिक आहेत. तुम्ही निवडलेले पाठवल्याप्रमाणे ठेवले जाते आणि कधीही बदलत नाही; तुमचे मसुदे संपादनयोग्य राहतात."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "खाली"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "ब्रेडक्रंब"
@@ -4746,6 +4779,10 @@ msgstr "तुम्ही 3 अर्ज पाठवल्यानंतर �
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "चॅट"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "गप्पा"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "कंपनी"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "कंपनी आणि तारखा वर, बाकी खाली"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "कंपनीचे वर्णन"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "ही ऑफर माझ्या इच्छांना पूर�
 msgid "Domain connected"
 msgstr "डोमेन जोडले"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "{0} साठी पुन्हा विचारू नका"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "फाईलचे नाव"
 msgid "file read"
 msgstr "फाइल वाचली"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "फाइल्स"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "फाइल्स 25 MB पर्यंत असू शकतात."
@@ -8977,6 +9027,10 @@ msgstr "फिन्निश"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "पहिली वेळ"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "फक्त पहिल्यांदा"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11189,6 +11243,11 @@ msgstr "ऑनबोर्डिंग रीडिझाइनसाठी स�
 #: src/features/resume/editor/design/sidebar-panel.tsx
 msgid "Left"
 msgstr "बाकी"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "डावे"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Left and right"
@@ -13480,9 +13539,18 @@ msgstr "नोंदवले नाही"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "अद्याप नोंदवलेले नाही. तुम्ही आधार देऊ शकेपर्यंत रिकामे ठेवा."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "तपासलेले नाही"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "अद्याप तपासलेले नाही · समाविष्ट करता येत नाही"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "तपासलेले नाही. हे कनेक्ट केलेल्या ॲपने जतन केले आहे आणि काहीही तुमच्या ज्ञानसंग्रहाशी पडताळलेले नाही."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "तुमच्या रेझ्युमेमध्ये जॉब 
 msgid "Posting text"
 msgstr "जॉब पोस्टिंग मजकूर"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "जाहिराती"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "२ मिनिटांच्या मर्यादेवर रे
 msgid "Recording time"
 msgstr "रेकॉर्डिंगची वेळ"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "ध्वनिमुद्रणे"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "कॅपिटल्स फक्त लहान शीर्षकांसाठी राखून ठेवा. ते वाचन मंदावतात आणि केस-सेन्सिटिव्ह शोध निष्फळ करू शकतात."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "रीसेट करा"
 
@@ -17077,6 +17154,11 @@ msgstr "\"{name}\" रद्द केले. ते वापरणारे �
 msgid "Right"
 msgstr "बरोबर"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "उजवे"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "आत्ता"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "पगार"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "समान लांबी"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "समोरासमोरच्या बाजूंना समान"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "{date} रोजी पाठवले"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "पुन्हा पाठवले. पोहोचण्यास मिनिटभर लागू शकते."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "आधी पाठवलेले"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "{sentOn} रोजी पाठवले आणि लॉक केले. नाव बदलण्यासाठी, टॅग लावण्यासाठी, पुन्हा जोडण्यासाठी किंवा कचऱ्यात हलवण्यासाठी ते अनलॉक करा."
@@ -18271,6 +18362,10 @@ msgstr "दोन-चरणी पडताळणी सुरू करण्�
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "तुम्ही सेट केले"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "प्रत्येक बाजू सेट करा"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "परवानग्या दाखवा"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "फोटो दाखवा"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "पगार दाखवा"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "आता सुरू होते"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "फक्त वाचनीय म्हणून सुरू होते. त्याचे नाव, प्रवेश आणि मुदत तुम्ही निवडता."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "फक्त तुमच्या पहिल्या लक्ष्य भूमिकेपासून आणि ठिकाणापासून सुरू होते. इतर शोधण्यासाठी हे संपादित करा किंवा आणखी एक वेळापत्रक जोडा."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "खूप जास्त प्रयत्न. थोडे थां�
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "खूप विनंत्या. नंतर पुन्हा प्रयत्न करा."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "वर"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "तुम्ही उत्तर दिले: {answer}"
 msgid "You applied to {0} before."
 msgstr "तुम्ही {0} कडे आधी अर्ज केला आहे."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "काहीही पाठवण्यापूर्वी तुम्ही प्रत्येक विनंती मंजूर करता"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "तुम्ही ते सेटिंग्ज › डेव्हलपर मध्ये कधीही डिस्कनेक्ट करू शकता."
@@ -23829,6 +23941,10 @@ msgstr "तुमच्या आवश्यकता, प्रत्येक
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "तुमचा रेझ्युमे"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "तुमचा रेझ्युमे व तथ्ये"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

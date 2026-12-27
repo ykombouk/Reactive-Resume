@@ -1060,6 +1060,18 @@ msgstr "Sudah punya akun?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Sudah dilacak: {0} di {1}. Buka lamaran itu atau perbarui hanya detail lowongannya."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Selalu izinkan"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“Selalu izinkan” aktif, jadi sebagian besar permintaan ke koneksi ini tidak akan bertanya lagi. Layanan web atau suara baru, jadwal, dan uji koneksi tetap bertanya."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Selalu tanya"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Font yang disematkan tidak dapat dibaca."
@@ -1220,6 +1232,10 @@ msgstr "Tanyakan tentang CV ini…"
 msgid "Ask about your next career step…"
 msgstr "Tanyakan tentang langkah karier Anda berikutnya…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Tanya sebelum mengirim ke AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Tanya dulu"
@@ -1243,6 +1259,14 @@ msgstr "Minta orang yang mengirimnya untuk tautan baru. Komentar yang Anda tingg
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Meminta lagi jika koneksi berubah"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Bertanya sekali untuk setiap jenis data dan koneksi, dan lagi jika koneksi berubah"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Bertanya sekali untuk setiap koneksi baru atau yang berubah. Jadwal dan uji koneksi tetap bertanya."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Tebal"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Bawah"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Perusahaan"
 msgid "Company brief"
 msgstr "Ringkasan perusahaan"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Deskripsi perusahaan"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Bandingkan dengan penawaran Anda yang lain"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Tidak dapat mengekspor data Anda. Coba lagi."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Tindakan ini tidak dapat diselesaikan. Coba lagi."
 
@@ -2525,6 +2559,14 @@ msgstr "Berbagi data dibatalkan. Tidak ada yang dikirim ke penyedia AI."
 msgid "Date"
 msgstr "Tanggal"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Format tanggal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Format tanggal diubah"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Pengembang"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Apakah Anda memimpin audit aksesibilitas di Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Kurang mengena"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Selesai"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily, atau Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Hanya pertama kali"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Sembunyikan dari halaman"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Sembunyikan kata sandi"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Sembunyikan gaji"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Bahasa"
 msgid "Larger"
 msgstr "Lebih besar"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Perbesar margin bawah"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Perbesar margin kiri"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Perbesar margin kanan"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Perbesar margin atas"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Biarkan kosong untuk menggunakan judul asli."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Kiri"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Kiri"
 
@@ -4370,6 +4445,10 @@ msgstr "Pesan"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Gaji pokok minimum"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Campuran"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "belum dibuka"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Tidak dijeda"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Belum ditinjau. Aplikasi yang terhubung menyimpan ini, dan tidak ada yang dibandingkan dengan Pengetahuan Anda."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Membaca percakapan"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Pembacaan tanpa AI belum dapat dipastikan. Coba lagi, perbarui server Anda, atau masukkan detail secara manual."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Membaca jawaban Anda"
@@ -6219,6 +6303,10 @@ msgstr "CV"
 msgid "Resume + letter · 2 files"
 msgstr "CV + surat · 2 file"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV dan surat lamaran terkirim"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV berubah. Tinjau usulan kembali."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Bahasa resume"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV terkirim"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Cabut kunci ini?"
 msgid "Right"
 msgstr "Benar"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Kanan"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Menggunakan koneksi pencarian web server ini"
 msgid "Rust"
 msgstr "Cokelat karat"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Kirim ke {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Mengirim lowongan dan CV ke {0}, yang mungkin mengenakan biaya"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Terkirim"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Pernah dikirim"
@@ -6689,6 +6791,10 @@ msgstr "Server berubah."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Server: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Atur tiap sisi"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Tampilkan kata sandi"
 msgid "Show photo"
 msgstr "Tampilkan foto"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Tampilkan gaji"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Tampilkan bagian"
@@ -6933,6 +7043,22 @@ msgstr "Perlambat animasi ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Lebih kecil"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Perkecil margin bawah"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Perkecil margin kiri"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Perkecil margin kanan"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Perkecil margin atas"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Langkah berubah. Tinjau kembali."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Masih diproses"
@@ -7827,6 +7954,11 @@ msgstr "Terlalu banyak percobaan. Tunggu sebentar, lalu coba lagi."
 msgid "Too many requests. Try again later."
 msgstr "Terlalu banyak permintaan. Coba lagi nanti."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Atas"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Lacak di Lamaran"
@@ -8324,6 +8456,10 @@ msgstr "Mingguan"
 msgid "Welcome, {0}."
 msgstr "Selamat datang, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Berjalan baik"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Apa yang dibaca oleh pengurai"
@@ -8561,6 +8697,10 @@ msgstr "Anda sudah memiliki semua posisi yang disarankan CV Anda."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Anda menjawab asisten · hari ini"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Anda menyetujui setiap permintaan sebelum apa pun dikirim"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

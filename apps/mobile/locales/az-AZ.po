@@ -1060,6 +1060,18 @@ msgstr "Artıq hesabınız var?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Artıq izlənir: {1} şirkətində {0}. Onu açın və ya yalnız iş elanı təfərrüatlarını yeniləyin."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Həmişə icazə ver"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“Həmişə icazə ver” aktivdir, ona görə bu bağlantıya göndərilən sorğuların çoxu yenidən soruşmayacaq. Yeni veb və ya səs xidmətləri, cədvəllər və bağlantı testləri yenə də soruşur."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Həmişə soruş"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Daxil edilmiş şrift oxuna bilmədi."
@@ -1220,6 +1232,10 @@ msgstr "Bu CV barədə soruşun…"
 msgid "Ask about your next career step…"
 msgstr "Növbəti karyera addımınız haqqında soruşun…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "AI-yə göndərməzdən əvvəl soruş"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Əvvəlcə soruş"
@@ -1243,6 +1259,14 @@ msgstr "Keçidi göndərən şəxsdən yenidən istəyin. Qoyduğunuz şərhlər
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Bağlantı dəyişərsə yenidən soruşur"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Hər məlumat növü və bağlantı üçün bir dəfə, bağlantı dəyişərsə yenidən soruşur"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Hər yeni və ya dəyişmiş bağlantı üçün bir dəfə soruşur. Cədvəllər və bağlantı testləri yenə də soruşur."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Qalın"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Aşağı"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Şirkət"
 msgid "Company brief"
 msgstr "Şirkət icmalı"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Şirkətin təsviri"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Digər təkliflərinizlə müqayisə edin"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Məlumatlarınızı ixrac etmək mümkün olmadı. Yenidən cəhd edin."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Bunu tamamlamaq mümkün olmadı. Yenidən cəhd edin."
 
@@ -2525,6 +2559,14 @@ msgstr "Data paylaşımı ləğv edildi. AI provayderinə heç nə göndərilmə
 msgid "Date"
 msgstr "Tarix"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Tarix formatı"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Tarix formatı dəyişdirildi"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Tərtibatçı"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Northwind Labs şirkətində əlçatanlıq auditinə rəhbərlik etmisiniz?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Alınmadı"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Bitir"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily və ya Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Yalnız ilk dəfə"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Səhifədən gizlədin"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Şifrəni gizlət"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Əmək haqqını gizlət"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Dillər"
 msgid "Larger"
 msgstr "Daha böyük"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Daha böyük aşağı haşiyə"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Daha böyük sol haşiyə"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Daha böyük sağ haşiyə"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Daha böyük yuxarı haşiyə"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Orijinal başlıqdan istifadə etmək üçün boş saxlayın."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Sol"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Sol"
 
@@ -4370,6 +4445,10 @@ msgstr "Mesajlar"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Minimum əsas maaş"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Qarışıq"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "hələ açılmayıb"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Dayandırılmayıb"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Nəzərdən keçirilməyib. Bunu qoşulmuş proqram saxlayıb və heç nə Biliklərinizlə müqayisə edilməyib."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Söhbət oxunur"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Süni intellektsiz oxumağın mümkün olduğu təsdiqlənmədi. Yenidən cəhd edin, serverinizi yeniləyin və ya məlumatları əl ilə daxil edin."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Cavabınız oxunur"
@@ -6219,6 +6303,10 @@ msgstr "CV"
 msgid "Resume + letter · 2 files"
 msgstr "CV + məktub · 2 fayl"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV və müşayiət məktubu göndərilib"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV dəyişib. Təklifləri yenidən nəzərdən keçirin."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "CV-nin dili"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV göndərilib"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Bu açar ləğv edilsin?"
 msgid "Right"
 msgstr "Doğru"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Sağ"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Bu serverin veb axtarış bağlantısı ilə işləyir"
 msgid "Rust"
 msgstr "Pas qəhvəyi"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "{label} xidmətinə göndərilsin?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Elanı və CV-ni ödəniş tələb edə bilən {0} xidmətinə göndərir"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Göndərildi"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Əvvəl göndərilib"
@@ -6689,6 +6791,10 @@ msgstr "Server dəyişdirildi."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Server: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Hər tərəfi ayrıca təyin et"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Şifrəni göstər"
 msgid "Show photo"
 msgstr "Şəkli göstər"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Əmək haqqını göstər"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Bölməni göstər"
@@ -6933,6 +7043,22 @@ msgstr "Animasiyaları ×5 yavaşlat"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Daha kiçik"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Daha kiçik aşağı haşiyə"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Daha kiçik sol haşiyə"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Daha kiçik sağ haşiyə"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Daha kiçik yuxarı haşiyə"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Addım dəyişib. Yenidən nəzərdən keçirin."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Hələ işlənir"
@@ -7827,6 +7954,11 @@ msgstr "Həddən çox cəhd. Bir az gözləyib yenidən cəhd edin."
 msgid "Too many requests. Try again later."
 msgstr "Həddindən artıq sorğu. Daha sonra yenidən cəhd edin."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Yuxarı"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Müraciətlərdə izlə"
@@ -8324,6 +8456,10 @@ msgstr "Hər həftə"
 msgid "Welcome, {0}."
 msgstr "Xoş gəlmisiniz, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Yaxşı keçdi"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Təhlilçinin oxuduğu"
@@ -8561,6 +8697,10 @@ msgstr "CV-nizin təklif etdiyi bütün vəzifələr artıq sizdə var."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Köməkçiyə cavab verdiniz · bu gün"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Hər hansı məlumat göndərilməzdən əvvəl hər sorğunu siz təsdiqləyirsiniz"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

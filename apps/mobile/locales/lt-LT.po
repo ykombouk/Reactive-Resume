@@ -1060,6 +1060,18 @@ msgstr "Jau turite paskyrą?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Jau sekama: {0} pas {1}. Atidarykite ją arba atnaujinkite tik jos skelbimo duomenis."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Visada leisti"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "„Visada leisti“ įjungta, todėl dauguma užklausų šiam ryšiui daugiau neklaus. Naujos žiniatinklio ar balso paslaugos, tvarkaraščiai ir ryšio testai vis tiek klausia."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Visada klausti"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Nepavyko nuskaityti įterpto šrifto."
@@ -1220,6 +1232,10 @@ msgstr "Klausti apie šį CV…"
 msgid "Ask about your next career step…"
 msgstr "Klauskite apie kitą karjeros žingsnį…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Klausti prieš siunčiant AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Pirma paklausti"
@@ -1243,6 +1259,14 @@ msgstr "Paprašykite naujos nuorodos iš žmogaus, kuris ją atsiuntė. Jūsų p
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Pasikeitus ryšiui klausia iš naujo"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Klausia vieną kartą dėl kiekvienos duomenų rūšies ir ryšio, o ryšiui pasikeitus – iš naujo"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Klausia vieną kartą dėl kiekvieno naujo ar pakeisto ryšio. Tvarkaraščiai ir ryšio testai vis tiek klausia."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Pusjuodis"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Premija"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Apačia"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Įmonė"
 msgid "Company brief"
 msgstr "Įmonės apžvalga"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Įmonės aprašymas"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Palyginkite su kitais savo pasiūlymais"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Nepavyko eksportuoti jūsų duomenų. Bandykite dar kartą."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Nepavyko užbaigti. Bandykite dar kartą."
 
@@ -2525,6 +2559,14 @@ msgstr "Duomenų bendrinimas atšauktas. AI teikėjui nieko nebuvo išsiųsta."
 msgid "Date"
 msgstr "Data"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Datos formatas"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Datos formatas pakeistas"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Kūrėjas"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Ar vadovavote prieinamumo auditui Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Nesuveikė"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Baigti"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily arba Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Tik pirmą kartą"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Slėpti nuo puslapio"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Paslėpti slaptažodį"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Slėpti atlyginimą"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Kalbos"
 msgid "Larger"
 msgstr "Didesnis"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Didesnė apatinė paraštė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Didesnė kairioji paraštė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Didesnė dešinioji paraštė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Didesnė viršutinė paraštė"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Palikite tuščią, kad būtų naudojamas pradinis pavadinimas."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Kairė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Kairė"
 
@@ -4370,6 +4445,10 @@ msgstr "Žinutės"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Minimalus bazinis atlyginimas"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Įvairiai"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "dar neatidaryta"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Nepristabdyta"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Neperžiūrėta. Tai išsaugojo prijungta programa, ir niekas nebuvo palyginta su jūsų Žiniomis."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Skaitomas pokalbis"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Nepavyko patvirtinti skaitymo be DI. Bandykite dar kartą, atnaujinkite serverį arba įveskite duomenis rankiniu būdu."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Skaitomas jūsų atsakymas"
@@ -6219,6 +6303,10 @@ msgstr "Gyvenimo aprašymas"
 msgid "Resume + letter · 2 files"
 msgstr "CV + laiškas · 2 failai"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV ir motyvacinis laiškas išsiųsti"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV pasikeitė. Peržiūrėkite pasiūlymus dar kartą."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Gyvenimo aprašymo kalba"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV išsiųstas"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Atšaukti šį raktą?"
 msgid "Right"
 msgstr "Teisingai"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Dešinė"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Vykdoma su šio serverio žiniatinklio paieškos ryšiu"
 msgid "Rust"
 msgstr "Rūdžių ruda"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Siųsti į {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Siunčia skelbimą ir CV į {0}, gali kainuoti"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Išsiųsta"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Siųsta anksčiau"
@@ -6689,6 +6791,10 @@ msgstr "Serveris pakeistas."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Serveris: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Nustatyti kiekvieną pusę"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Rodyti slaptažodį"
 msgid "Show photo"
 msgstr "Rodyti nuotrauką"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Rodyti atlyginimą"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Rodyti skyrių"
@@ -6933,6 +7043,22 @@ msgstr "Lėtinti animacijas ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Mažesnis"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Mažesnė apatinė paraštė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Mažesnė kairioji paraštė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Mažesnė dešinioji paraštė"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Mažesnė viršutinė paraštė"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Žingsnis pasikeitė. Peržiūrėkite dar kartą."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Vis dar dirbama"
@@ -7827,6 +7954,11 @@ msgstr "Per daug bandymų. Šiek tiek palaukite ir bandykite dar kartą."
 msgid "Too many requests. Try again later."
 msgstr "Per daug prašymų. Vėliau bandykite dar kartą."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Viršus"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Sekti paraiškose"
@@ -8324,6 +8456,10 @@ msgstr "Kas savaitę"
 msgid "Welcome, {0}."
 msgstr "Sveiki, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Pavyko gerai"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Ką perskaito analizatorius"
@@ -8561,6 +8697,10 @@ msgstr "Jau turite visas pareigas, kurias siūlo jūsų CV."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Atsakėte asistentui · šiandien"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Patvirtinate kiekvieną užklausą prieš ką nors išsiunčiant"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

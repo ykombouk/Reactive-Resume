@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "同时设置正文行高，当前为 {0}"
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "还显示技能、个人资料和兴趣的图标。"
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "始终允许"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“始终允许”已开启，因此发送到此连接的大多数请求不会再次询问。新的网络或语音服务、计划任务和连接测试仍会询问。"
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "始终询问"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "始终深色"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "已应用"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "已投递 · {0}"
@@ -3777,6 +3789,10 @@ msgstr "询问您的求职情况，或带上一项您想更好地表述的成就
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "关于这个职位，您可以问任何问题。教练会阅读职位公告、您的笔记和您发送的内容，并知道您正在“{tabName}”标签页。"
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "发送给 AI 前询问"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "两家都问"
@@ -3838,6 +3854,10 @@ msgstr "询问或描述更改..."
 msgid "Asked and <0>answered.</0>"
 msgstr "有问<0>必答。</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "连接更改时会再次询问"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "每次都询问原因"
@@ -3845,6 +3865,14 @@ msgstr "每次都询问原因"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "希望看到您在新手引导方面的工作示例。"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "每种数据和每个连接询问一次，连接更改时会再次询问"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "每个新连接或更改过的连接询问一次。计划任务和连接测试仍会询问。"
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "两者均为可选。如果您没有发送某一项，请不要选择。
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "两者均为可选。您选择的内容会按发送时保留，永不更改；您的草稿仍可编辑。"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "下"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "面包屑导航"
@@ -4745,6 +4778,10 @@ msgstr "发送 3 份申请后，图表会显示在这里。"
 
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
+msgstr "聊天"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
 msgstr "聊天"
 
 #. Homepage scene title, one word followed by a full stop
@@ -5425,6 +5462,10 @@ msgstr "公司"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "公司和日期在上，其余在下"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "公司描述"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "这份录用通知符合我的期望吗？"
 msgid "Domain connected"
 msgstr "域名已连接"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "不再为 {0} 询问"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "文件名"
 msgid "file read"
 msgstr "文件读取"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "文件"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "文件最大 25 MB。"
@@ -8977,6 +9027,10 @@ msgstr "芬兰语"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "首次运行"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "仅首次"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11189,6 +11243,11 @@ msgstr "主导了新手引导改版的用户研究；激活率从 31% 升至 44%
 #: src/features/resume/editor/design/sidebar-panel.tsx
 msgid "Left"
 msgstr "左边"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "左"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Left and right"
@@ -13480,9 +13539,18 @@ msgstr "未记录"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "尚未记录。在能提供依据之前请留空。"
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "未审核"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "尚未审核 · 无法包含"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "未审核。此内容由已连接的应用保存，未与您的知识库进行任何比对。"
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "简历中的职位发布条款"
 msgid "Posting text"
 msgstr "职位公告文本"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "招聘信息"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "已达 2 分钟上限，录音已停止。正在转写您说的内容。
 msgid "Recording time"
 msgstr "录音时长"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "录音"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "全大写只用于简短的标题。它会拖慢阅读速度，还可能让区分大小写的搜索失效。"
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "重置"
 
@@ -17077,6 +17154,11 @@ msgstr "撤销“{name}”。使用它的应用程序现在停止工作。"
 msgid "Right"
 msgstr "正确的"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "右"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "现在"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "薪资"
@@ -17254,6 +17337,10 @@ msgstr "Sam，Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "长度相同"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "对边相同"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "发送于 {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "已重新发送。可能需要一分钟才能收到。"
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "以前发送过"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "已于 {sentOn} 发送并锁定。解锁后才能重命名、添加标签、重新关联或移至垃圾箱。"
@@ -18271,6 +18362,10 @@ msgstr "设置密码以启用两步验证。"
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "由您设置"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "分别设置各边"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "显示权限"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "显示照片"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "显示薪资"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "现在开始"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "初始为只读。名称、访问权限和有效期由您选择。"
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "仅从您的第一个目标职位和地点开始。要搜索其他职位和地点，请编辑此内容或再添加一个定时任务。"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "尝试次数过多。请稍等片刻后重试。"
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "请求太多。稍后再试。"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "上"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "您回答：{answer}"
 msgid "You applied to {0} before."
 msgstr "您之前申请过 {0}。"
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "发送任何内容前，每个请求都由你批准"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "您可以随时在设置 › 开发者中断开它。"
@@ -23829,6 +23941,10 @@ msgstr "您的要求，逐一对照每份录用通知检查"
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "你的简历"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "你的简历和事实"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

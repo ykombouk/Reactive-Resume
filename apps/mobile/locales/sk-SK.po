@@ -1060,6 +1060,18 @@ msgstr "Už máte účet?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Už sledované: {0} v {1}. Otvorte ju alebo aktualizujte len údaje inzerátu."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Vždy povoliť"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "Možnosť „Vždy povoliť“ je zapnutá, takže väčšina požiadaviek na toto pripojenie sa už nebude pýtať. Nové webové alebo hlasové služby, plány a testy pripojenia sa pýtajú aj naďalej."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Vždy sa opýtať"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Vložené písmo sa nepodarilo prečítať."
@@ -1220,6 +1232,10 @@ msgstr "Opýtať sa na tento životopis…"
 msgid "Ask about your next career step…"
 msgstr "Opýtajte sa na ďalší krok v kariére…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Opýtať sa pred odoslaním do AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Najprv sa opýtať"
@@ -1243,6 +1259,14 @@ msgstr "Požiadajte osobu, ktorá vám ho poslala, o nový odkaz. Komentáre, kt
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Pri zmene pripojenia sa opýta znova"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Opýta sa raz pre každý druh údajov a pripojenie a znova pri zmene pripojenia"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Opýta sa raz pre každé nové alebo zmenené pripojenie. Plány a testy pripojenia sa pýtajú aj naďalej."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Tučné"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Dole"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Spoločnosť"
 msgid "Company brief"
 msgstr "Prehľad firmy"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Popis spoločnosti"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Porovnajte ju s ostatnými ponukami"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Údaje sa nepodarilo exportovať. Skúste to znova."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Nepodarilo sa to dokončiť. Skúste to znova."
 
@@ -2525,6 +2559,14 @@ msgstr "Zdieľanie údajov bolo zrušené. Poskytovateľovi AI sa nič neodoslal
 msgid "Date"
 msgstr "Dátum"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Formát dátumu"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Formát dátumu zmenený"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Vývojár"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Viedli ste audit prístupnosti v Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Nezabralo"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Dokončiť"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily alebo Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Iba prvýkrát"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Skryť zo stránky"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Skryť heslo"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Skryť plat"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Jazyky"
 msgid "Larger"
 msgstr "Väčšie"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Väčší dolný okraj"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Väčší ľavý okraj"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Väčší pravý okraj"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Väčší horný okraj"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Nechajte prázdne a použije sa pôvodný názov."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Vľavo"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Vľavo"
 
@@ -4370,6 +4445,10 @@ msgstr "Správy"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Minimálny základný plat"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Zmiešané"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "zatiaľ neotvorené"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Nepozastavené"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Neskontrolované. Uložila to pripojená aplikácia a nič nebolo porovnané s vašimi Znalosťami."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Čítanie konverzácie"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Nepodarilo sa overiť čítanie bez AI. Skúste to znova, aktualizujte server alebo zadajte údaje ručne."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Čítame vašu odpoveď"
@@ -6219,6 +6303,10 @@ msgstr "Životopis"
 msgid "Resume + letter · 2 files"
 msgstr "Životopis + list · 2 súbory"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "Životopis a list odoslané"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "Životopis sa zmenil. Skontrolujte návrhy znova."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Jazyk životopisu"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "Životopis odoslaný"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Odvolať tento kľúč?"
 msgid "Right"
 msgstr "Správne"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Vpravo"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Beží s pripojením tohto servera na webové vyhľadávanie"
 msgid "Rust"
 msgstr "Hrdzavo hnedá"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Odoslať do {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Odošle inzerát a životopis do {0}, ktorý môže účtovať poplatok"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Odoslané"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Odoslané predtým"
@@ -6689,6 +6791,10 @@ msgstr "Server zmenený."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Server: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Nastaviť každú stranu"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Zobraziť heslo"
 msgid "Show photo"
 msgstr "Zobraziť fotografiu"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Zobraziť plat"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Zobraziť sekciu"
@@ -6933,6 +7043,22 @@ msgstr "Spomalené animácie ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Menšie"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Menší dolný okraj"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Menší ľavý okraj"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Menší pravý okraj"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Menší horný okraj"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Krok sa zmenil. Skontrolujte ho znova."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Stále pracuje"
@@ -7827,6 +7954,11 @@ msgstr "Príliš veľa pokusov. Chvíľu počkajte a skúste znova."
 msgid "Too many requests. Try again later."
 msgstr "Príliš veľa žiadostí. Skúste to znova neskôr."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Hore"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Sledovať v Žiadostiach"
@@ -8324,6 +8456,10 @@ msgstr "Týždenne"
 msgid "Welcome, {0}."
 msgstr "Vitajte, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Dopadlo dobre"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Čo číta parser"
@@ -8561,6 +8697,10 @@ msgstr "Všetky pozície navrhnuté podľa vášho životopisu už máte."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Odpovedali ste asistentovi · dnes"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Každú požiadavku schválite skôr, než sa čokoľvek odošle"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

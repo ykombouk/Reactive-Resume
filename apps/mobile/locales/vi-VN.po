@@ -1060,6 +1060,18 @@ msgstr "Đã có tài khoản?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Đã theo dõi: {0} tại {1}. Hãy mở hồ sơ hoặc chỉ cập nhật thông tin tin tuyển dụng."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Luôn cho phép"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“Luôn cho phép” đang bật nên hầu hết yêu cầu đến kết nối này sẽ không hỏi lại. Dịch vụ web hoặc giọng nói mới, lịch và kiểm tra kết nối vẫn hỏi."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Luôn hỏi"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Không thể đọc được một font đã nhúng."
@@ -1220,6 +1232,10 @@ msgstr "Hỏi về CV này…"
 msgid "Ask about your next career step…"
 msgstr "Hỏi về bước tiếp theo trong sự nghiệp của bạn…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Hỏi trước khi gửi đến AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Hỏi trước"
@@ -1243,6 +1259,14 @@ msgstr "Hãy nhờ người đã gửi liên kết cấp một liên kết mới
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Hỏi lại nếu kết nối thay đổi"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Hỏi một lần cho mỗi loại dữ liệu và kết nối, và hỏi lại nếu kết nối thay đổi"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Hỏi một lần cho mỗi kết nối mới hoặc đã thay đổi. Lịch và kiểm tra kết nối vẫn hỏi."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Đậm"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Thưởng"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Dưới"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Công ty"
 msgid "Company brief"
 msgstr "Tóm tắt công ty"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Mô tả công ty"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "So sánh với các lời đề nghị khác của bạn"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Không thể xuất dữ liệu của bạn. Hãy thử lại."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Không hoàn tất được. Hãy thử lại."
 
@@ -2525,6 +2559,14 @@ msgstr "Đã hủy chia sẻ dữ liệu. Không có gì được gửi đến n
 msgid "Date"
 msgstr "Ngày"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Định dạng ngày"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Đã đổi định dạng ngày"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Nhà phát triển"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Bạn đã dẫn dắt đợt đánh giá khả năng tiếp cận ở Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Chưa ổn"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Hoàn tất"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily hoặc Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Chỉ lần đầu"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Ẩn khỏi trang"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Ẩn mật khẩu"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Ẩn lương"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Ngôn ngữ"
 msgid "Larger"
 msgstr "Lớn hơn"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Tăng lề dưới"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Tăng lề trái"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Tăng lề phải"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Tăng lề trên"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4054,6 +4124,11 @@ msgstr "Để trống để dùng tiêu đề gốc."
 #: src/features/builder/design/LayoutScreen.tsx
 msgid "Left"
 msgstr "Bên trái"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "Trái"
 
 #: src/features/applications/InterviewSheet.tsx
 #: src/features/builder/menu/menu-screen.tsx
@@ -4370,6 +4445,10 @@ msgstr "Tin nhắn"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Lương cơ bản tối thiểu"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Lẫn lộn"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "chưa mở"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Không tạm dừng"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Chưa xem lại. Một ứng dụng được kết nối đã lưu nội dung này và chưa có gì được so với Kiến thức của bạn."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Đang đọc cuộc trò chuyện"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Không thể xác nhận việc đọc mà không dùng AI. Hãy thử lại, cập nhật máy chủ hoặc nhập thông tin thủ công."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Đang đọc câu trả lời của bạn"
@@ -6219,6 +6303,10 @@ msgstr "Sơ yếu lý lịch"
 msgid "Resume + letter · 2 files"
 msgstr "CV + thư · 2 tệp"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "Đã gửi CV và thư xin việc"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV đã thay đổi. Xem lại đề xuất."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Ngôn ngữ của sơ yếu lý lịch"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "Đã gửi CV"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Thu hồi khóa này?"
 msgid "Right"
 msgstr "Phải"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Phải"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Chạy qua kết nối tìm web của máy chủ này"
 msgid "Rust"
 msgstr "Đỏ gỉ"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Gửi đến {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Gửi tin và CV đến {0}, nơi có thể tính phí"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Đã gửi"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Đã gửi trước đây"
@@ -6689,6 +6791,10 @@ msgstr "Đã đổi máy chủ."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Máy chủ: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Đặt từng cạnh"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Hiển thị mật khẩu"
 msgid "Show photo"
 msgstr "Hiển thị ảnh"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Hiển thị lương"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Hiện phần"
@@ -6933,6 +7043,22 @@ msgstr "Hoạt ảnh chậm ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Nhỏ hơn"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Giảm lề dưới"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Giảm lề trái"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Giảm lề phải"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Giảm lề trên"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Bước đã đổi. Xem lại."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Vẫn đang xử lý"
@@ -7827,6 +7954,11 @@ msgstr "Quá nhiều lần thử. Hãy chờ một lát rồi thử lại."
 msgid "Too many requests. Try again later."
 msgstr "Quá nhiều yêu cầu. Hãy thử lại sau."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Trên"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Theo dõi trong Hồ sơ ứng tuyển"
@@ -8324,6 +8456,10 @@ msgstr "Hằng tuần"
 msgid "Welcome, {0}."
 msgstr "Chào mừng, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Suôn sẻ"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Những gì trình phân tích cú pháp đọc được"
@@ -8561,6 +8697,10 @@ msgstr "Bạn đã có tất cả vị trí mà sơ yếu lý lịch gợi ý."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Bạn đã trả lời trợ lý · hôm nay"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Bạn phê duyệt từng yêu cầu trước khi bất cứ thứ gì được gửi đi"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

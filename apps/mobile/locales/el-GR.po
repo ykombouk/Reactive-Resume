@@ -1060,6 +1060,18 @@ msgstr "Έχετε ήδη λογαριασμό;"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Ήδη σε παρακολούθηση: {0} στην {1}. Ανοίξτε την ή ενημερώστε μόνο τα στοιχεία της αγγελίας της."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Να επιτρέπεται πάντα"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "Η επιλογή «Να επιτρέπεται πάντα» είναι ενεργή, οπότε τα περισσότερα αιτήματα προς αυτή τη σύνδεση δεν θα ρωτήσουν ξανά. Οι νέες υπηρεσίες ιστού ή φωνής, τα προγράμματα και οι δοκιμές σύνδεσης εξακολουθούν να ρωτούν."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Να ρωτά πάντα"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Μια ενσωματωμένη γραμματοσειρά δεν μπόρεσε να διαβαστεί."
@@ -1220,6 +1232,10 @@ msgstr "Ρωτήστε για αυτό το βιογραφικό…"
 msgid "Ask about your next career step…"
 msgstr "Ρωτήστε για το επόμενο βήμα της καριέρας σας…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Ερώτηση πριν από την αποστολή στο AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Να ρωτά πρώτα"
@@ -1243,6 +1259,14 @@ msgstr "Ζητήστε από το άτομο που τον έστειλε νέ�
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Ρωτά ξανά αν αλλάξει η σύνδεση"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Ρωτά μία φορά για κάθε είδος δεδομένων και σύνδεση, και ξανά αν αλλάξει η σύνδεση"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Ρωτά μία φορά για κάθε νέα ή αλλαγμένη σύνδεση. Τα προγράμματα και οι δοκιμές σύνδεσης εξακολουθούν να ρωτούν."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Έντονα"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Μπόνους"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Κάτω"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Εταιρεία"
 msgid "Company brief"
 msgstr "Σύνοψη εταιρείας"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Περιγραφή εταιρείας"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Συγκρίνετε το με τις άλλες σας προσφορές"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Δεν ήταν δυνατή η εξαγωγή των δεδομένων σας. Προσπαθήστε ξανά."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Δεν ήταν δυνατή η ολοκλήρωση. Δοκιμάστε ξανά."
 
@@ -2525,6 +2559,14 @@ msgstr "Η κοινή χρήση δεδομένων ακυρώθηκε. Δεν �
 msgid "Date"
 msgstr "Ημερομηνία"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Μορφή ημερομηνίας"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Η μορφή ημερομηνίας άλλαξε"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Ανάπτυξη"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Διευθύνατε τον έλεγχο προσβασιμότητας στη Northwind Labs;"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Δεν είχε απήχηση"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Ολοκλήρωση"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily ή Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Μόνο την πρώτη φορά"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Απόκρυψη από τη σελίδα"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Απόκρυψη κωδικού πρόσβασης"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Απόκρυψη μισθού"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Γλώσσες"
 msgid "Larger"
 msgstr "Μεγαλύτερο"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Μεγαλύτερο κάτω περιθώριο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Μεγαλύτερο αριστερό περιθώριο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Μεγαλύτερο δεξί περιθώριο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Μεγαλύτερο πάνω περιθώριο"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Αφήστε το κενό για να χρησιμοποιηθεί ο αρχικός τίτλος."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Αριστερά"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Αριστερά"
 
@@ -4370,6 +4445,10 @@ msgstr "Μηνύματα"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Ελάχιστος βασικός μισθός"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Μικτή"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "δεν ανοίχτηκε ακόμη"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Δεν έχει τεθεί σε παύση"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Δεν έχει ελεγχθεί. Το αποθήκευσε μια συνδεδεμένη εφαρμογή και τίποτα δεν συγκρίθηκε με τη Γνώση σας."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Ανάγνωση συνομιλίας"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Δεν ήταν δυνατή η επιβεβαίωση ανάγνωσης χωρίς τεχνητή νοημοσύνη. Δοκιμάστε ξανά, ενημερώστε τον διακομιστή σας ή εισαγάγετε τα στοιχεία χειροκίνητα."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Ανάγνωση της απάντησής σας"
@@ -6219,6 +6303,10 @@ msgstr "Βιογραφικό σημείωμα"
 msgid "Resume + letter · 2 files"
 msgstr "Βιογραφικό + επιστολή · 2 αρχεία"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "Στάλθηκαν βιογραφικό και συνοδευτική επιστολή"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "Το βιογραφικό άλλαξε. Ελέγξτε ξανά τις �
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Γλώσσα βιογραφικού"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "Στάλθηκε βιογραφικό"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Ανάκληση αυτού του κλειδιού;"
 msgid "Right"
 msgstr "Δικαίωμα"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Δεξιά"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Εκτελείται με τη σύνδεση αναζήτησης ισ�
 msgid "Rust"
 msgstr "Σκουριά"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Αποστολή στο {label};"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Στέλνει την αγγελία και το βιογραφικό στο {0}, που μπορεί να χρεώσει"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Στάλθηκε"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Στάλθηκε παλιότερα"
@@ -6689,6 +6791,10 @@ msgstr "Ο διακομιστής άλλαξε."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Διακομιστής: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Ορισμός κάθε πλευράς"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Εμφάνιση κωδικού πρόσβασης"
 msgid "Show photo"
 msgstr "Εμφάνιση φωτογραφίας"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Εμφάνιση μισθού"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Εμφάνιση ενότητας"
@@ -6933,6 +7043,22 @@ msgstr "Αργές κινήσεις ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Μικρότερο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Μικρότερο κάτω περιθώριο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Μικρότερο αριστερό περιθώριο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Μικρότερο δεξί περιθώριο"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Μικρότερο πάνω περιθώριο"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Το βήμα άλλαξε. Ελέγξτε ξανά."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Σε εξέλιξη ακόμα"
@@ -7827,6 +7954,11 @@ msgstr "Πάρα πολλές προσπάθειες. Περιμένετε λί�
 msgid "Too many requests. Try again later."
 msgstr "Πάρα πολλά αιτήματα. Δοκιμάστε ξανά αργότερα."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Πάνω"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Παρακολούθηση στις Αιτήσεις"
@@ -8324,6 +8456,10 @@ msgstr "Εβδομαδιαία"
 msgid "Welcome, {0}."
 msgstr "Καλώς ήρθατε, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Πήγε καλά"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Τι διαβάζει ένας αναλυτής"
@@ -8561,6 +8697,10 @@ msgstr "Έχετε ήδη όλες τις θέσεις που προτείνει
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Απαντήσατε στον βοηθό · σήμερα"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Εγκρίνετε κάθε αίτημα πριν σταλεί οτιδήποτε"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

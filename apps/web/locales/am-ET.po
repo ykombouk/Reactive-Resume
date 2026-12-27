@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "የዋና ጽሑፍ የመስመር ቁመትንም ያዘጋጃል፣ �
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "እንዲሁም በችሎታ፣ መገለጫዎች እና ፍላጎቶች ላይ ያሉትን አዶዎች ያሳያል።"
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "ሁልጊዜ ፍቀድ"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“ሁልጊዜ ፍቀድ” በርቷል፣ ስለዚህ ወደዚህ ግንኙነት የሚሄዱ አብዛኛዎቹ ጥያቄዎች እንደገና ፈቃድ አይጠይቁም። አዲስ የድር ወይም የድምፅ አገልግሎቶች፣ መርሐግብሮችና የግንኙነት ሙከራዎች አሁንም ይጠይቃሉ።"
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "ሁልጊዜ ጠይቅ"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "ሁልጊዜ ጨለማ"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "ተተግብሯል"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "አመልክተዋል · {0}"
@@ -3777,6 +3789,10 @@ msgstr "ስለ ሥራ ፍለጋዎ ይጠይቁ፣ ወይም በተሻለ ሁኔ
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "ስለዚህ ሥራ ማንኛውንም ነገር ይጠይቁ። አሰልጣኙ ማስታወቂያውን፣ ማስታወሻዎችዎን እና የላኩትን ያነባል፤ በ{tabName} ትር ላይ መሆንዎንም ያያል።"
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "ወደ AI ከመላክ በፊት ጠይቅ"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "ሁለቱንም ጠይቅ"
@@ -3838,6 +3854,10 @@ msgstr "ለውጡን ይጠይቁ ወይም ይግለጹ…"
 msgid "Asked and <0>answered.</0>"
 msgstr "ተጠይቀዋል እና <0>ተመልሰዋል።</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "ግንኙነቱ ከተቀየረ እንደገና ይጠይቃል"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "በእያንዳንዱ ጊዜ ምክንያት ይጠይቃል"
@@ -3845,6 +3865,14 @@ msgstr "በእያንዳንዱ ጊዜ ምክንያት ይጠይቃል"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "የኦንቦርዲንግ ሥራዎን ምሳሌ ይጠይቃል።"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "ለእያንዳንዱ የውሂብ ዓይነትና ግንኙነት አንድ ጊዜ ይጠይቃል፣ ግንኙነቱ ከተቀየረም እንደገና ይጠይቃል"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "ለእያንዳንዱ አዲስ ወይም የተቀየረ ግንኙነት አንድ ጊዜ ይጠይቃል። መርሐግብሮችና የግንኙነት ሙከራዎች አሁንም ይጠይቃሉ።"
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "ሁለቱም አማራጭ ናቸው። ካልላኩት አንዱን ሳ�
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "ሁለቱም አማራጭ ናቸው። የሚመርጡት እንደተላከ ይቀመጣል እና በጭራሽ አይለወጥም፤ ረቂቆችዎ ሊታረሙ እንደሚችሉ ይቆያሉ።"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "ታች"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "የአሰሳ ዱካ"
@@ -4746,6 +4779,10 @@ msgstr "3 ማመልከቻዎችን ከላኩ በኋላ ገበታዎች እዚህ
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "ውይይት"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "ውይይቶች"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "ኩባንያ"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "ድርጅት እና ቀኖች ከላይ፣ የቀረው ከታች"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "የኩባንያ መግለጫ"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "ይህ ቅናሽ የምፈልገውን ያሟላል?"
 msgid "Domain connected"
 msgstr "ጎራ ተገናኝቷል"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "ለ{0} እንደገና አትጠይቅ"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "የፋይል ስም"
 msgid "file read"
 msgstr "ፋይል ማንበብ"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "ፋይሎች"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "ፋይሎች እስከ 25 MB ሊሆኑ ይችላሉ።"
@@ -8977,6 +9027,10 @@ msgstr "ፊኒሽ"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "የመጀመሪያ ሩጫ"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "ለመጀመሪያ ጊዜ ብቻ"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11187,6 +11241,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "ለኦንቦርዲንግ ዳግም ዲዛይኑ ምርምርን መራ፤ አክቲቬሽን ከ31% ወደ 44% ከፍ አለ።"
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "ግራ"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "ግራ"
 
@@ -13480,9 +13539,18 @@ msgstr "አልተመዘገበም"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "እስካሁን አልተመዘገበም። መደገፍ እስኪችሉ ድረስ ባዶ ይተዉት።"
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "አልተገመገመም"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "እስካሁን አልተገመገመም · ሊካተት አይችልም"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "አልተገመገመም። የተገናኘ መተግበሪያ ይህን አስቀምጧል፣ እና ምንም ነገር ከእውቀትዎ ጋር አልተነጻጸረም።"
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "በሥራ ልምድ ማስረጃዎ ውስጥ ያሉ የሥራ ማስታ
 msgid "Posting text"
 msgstr "የሥራ ማስታወቂያ ጽሑፍ"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "የሥራ ማስታወቂያዎች"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "መቅዳት በ2 ደቂቃ ገደብ ላይ ቆሟል። ያሉትን �
 msgid "Recording time"
 msgstr "የመቅጃ ጊዜ"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "የድምፅ ቅጂዎች"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "አቢይ ሆሄያትን ለአጫጭር ርዕሶች ብቻ ይያዙ። ንባብን ያዘገዩና ጉዳይ-ተኮር ፍለጋን ሊያከሽፉ ይችላሉ።"
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "ዳግም አስጀምር"
 
@@ -17077,6 +17154,11 @@ msgstr "\"{name}\" ተሽሯል። እሱን የሚጠቀሙ መተግበሪያ�
 msgid "Right"
 msgstr "ቀኝ"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "ቀኝ"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "አሁኑኑ"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "ደመወዝ"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "ተመሳሳይ ርዝመት"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "በተቃራኒ ጎኖች ተመሳሳይ"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "{date} ተልኳል"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "እንደገና ተልኳል። ለመድረስ አንድ ደቂቃ ሊወስድ ይችላል።"
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "ከዚህ በፊት ተልኳል"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "በ{sentOn} ተልኳል እና ተቆልፏል። እንደገና ለመሰየም፣ መለያ ለመስጠት፣ እንደገና ለማገናኘት ወይም ወደ መጣያ ለመውሰድ ይክፈቱት።"
@@ -18271,6 +18362,10 @@ msgstr "ባለሁለት ደረጃ ማረጋገጫን ለማብራት የይለ�
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "በእርስዎ የተቀናበረ"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "እያንዳንዱን ጎን አዘጋጅ"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "ፈቃዶችን አሳይ"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "ፎቶ አሳይ"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "ደመወዝ አሳይ"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "አሁን ይጀምራል"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "ለንባብ ብቻ ሆኖ ይጀምራል። ስሙን፣ መዳረሻውን እና የማብቂያ ጊዜውን እርስዎ ይመርጣሉ።"
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "በመጀመሪያው ዒላማ የሥራ መደብዎ እና ቦታዎ ብቻ ይጀምራል። ሌሎቹን ለመፈለግ ይህን ያርትዑ ወይም ሌላ መርሐ ግብር ያክሉ።"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "በጣም ብዙ ሙከራዎች። ትንሽ ይጠብቁና እንደ�
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "በጣም ብዙ ጥያቄዎች። ቆይተው እንደገና ይሞክሩ።"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "ላይ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "መለስክ፡ {answer}"
 msgid "You applied to {0} before."
 msgstr "ከዚህ በፊት ለ{0} አመልክተዋል።"
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "ማንኛውም ነገር ከመላኩ በፊት እያንዳንዱን ጥያቄ እርስዎ ያጸድቃሉ"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "በማንኛውም ጊዜ በቅንብሮች › ገንቢ ውስጥ ሊያቋርጡት ይችላሉ።"
@@ -23829,6 +23941,10 @@ msgstr "መስፈርቶችዎ፣ ለእያንዳንዱ ቅናሽ የተፈተሹ
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "የትምህርት ማስረጃዎ"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "የሙያ ማስታወሻዎና እውነታዎች"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

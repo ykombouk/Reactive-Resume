@@ -1060,6 +1060,18 @@ msgstr "כבר יש לך חשבון?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "כבר במעקב: {0} ב-{1}. פתח אותה או עדכן רק את פרטי מודעת הדרושים שלה."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "לאפשר תמיד"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "האפשרות \"לאפשר תמיד\" פועלת, ולכן רוב הבקשות לחיבור הזה לא יבקשו אישור שוב. שירותי אינטרנט או קול חדשים, תזמונים ובדיקות חיבור עדיין מבקשים אישור."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "לשאול תמיד"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "לא ניתן לקרוא גופן מוטבע."
@@ -1220,6 +1232,10 @@ msgstr "שאלות על קורות החיים האלה…"
 msgid "Ask about your next career step…"
 msgstr "שאל על הצעד הבא בקריירה שלך…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "לשאול לפני שליחה ל-AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "לשאול קודם"
@@ -1243,6 +1259,14 @@ msgstr "בקש קישור חדש מהאדם ששלח אותו. התגובות ש
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "מבקש שוב אם החיבור משתנה"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "מבקש פעם אחת לכל סוג נתונים וחיבור, ושוב אם החיבור משתנה"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "מבקש פעם אחת לכל חיבור חדש או שהשתנה. תזמונים ובדיקות חיבור עדיין מבקשים אישור."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "מודגש"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "בונוס"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "למטה"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "חברה"
 msgid "Company brief"
 msgstr "תקציר על החברה"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "תיאור החברה"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "השווה אותה להצעות האחרות שלך"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "לא ניתן היה לייצא את הנתונים שלך. נסה שוב."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "לא ניתן להשלים את הפעולה. יש לנסות שוב."
 
@@ -2525,6 +2559,14 @@ msgstr "שיתוף הנתונים בוטל. שום דבר לא נשלח לספק
 msgid "Date"
 msgstr "תאריך"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "פורמט תאריך"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "פורמט התאריך השתנה"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "פיתוח"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "האם הובלת את בדיקת הנגישות ב־Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "לא עבר טוב"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "סיום"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily או Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "רק בפעם הראשונה"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "הסתר מהדף"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "הסתר סיסמה"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "הסתרת השכר"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "שפות"
 msgid "Larger"
 msgstr "גדול יותר"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "הגדלת השוליים התחתונים"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "הגדלת השוליים השמאליים"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "הגדלת השוליים הימניים"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "הגדלת השוליים העליונים"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4054,6 +4124,11 @@ msgstr "השאר ריק כדי להשתמש בכותרת המקורית."
 #: src/features/builder/design/LayoutScreen.tsx
 msgid "Left"
 msgstr "שְׁמֹאל"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "שמאל"
 
 #: src/features/applications/InterviewSheet.tsx
 #: src/features/builder/menu/menu-screen.tsx
@@ -4370,6 +4445,10 @@ msgstr "הודעות"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "שכר בסיס מינימלי"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "מעורב"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "טרם נפתח"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "לא מושהה"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "לא נבדק. אפליקציה מחוברת שמרה את זה, ושום דבר לא הושווה למאגר הידע שלכם."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "קריאת השיחה"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "לא ניתן היה לאשר קריאה ללא בינה מלאכותית. נסו שוב, עדכנו את השרת או הזינו את הפרטים ידנית."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "קורא את התשובה שלך"
@@ -6219,6 +6303,10 @@ msgstr "קורות חיים"
 msgid "Resume + letter · 2 files"
 msgstr "קורות חיים + מכתב · 2 קבצים"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "קורות החיים והמכתב המקדים נשלחו"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "קורות החיים השתנו. יש לבדוק שוב את ההצעו
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "שפת קורות החיים"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "קורות החיים נשלחו"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "לבטל את המפתח הזה?"
 msgid "Right"
 msgstr "יָמִינָה"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "ימין"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "פועל עם חיבור החיפוש ברשת של השרת הזה"
 msgid "Rust"
 msgstr "חלודה"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "לשלוח אל {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "שולח את המודעה וקורות החיים אל {0}, שעשוי לגבות תשלום"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "נשלח"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "נשלח בעבר"
@@ -6689,6 +6791,10 @@ msgstr "השרת השתנה."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "שרת: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "הגדרת כל צד"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "הצג סיסמה"
 msgid "Show photo"
 msgstr "הצגת תמונה"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "הצגת השכר"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "הצגת סעיף"
@@ -6933,6 +7043,22 @@ msgstr "האטת הנפשות פי 5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "קטן יותר"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "הקטנת השוליים התחתונים"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "הקטנת השוליים השמאליים"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "הקטנת השוליים הימניים"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "הקטנת השוליים העליונים"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "השלב השתנה. יש לבדוק שוב."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "עדיין עובד"
@@ -7827,6 +7954,11 @@ msgstr "יותר מדי ניסיונות. יש להמתין רגע ולנסות 
 msgid "Too many requests. Try again later."
 msgstr "יותר מדי בקשות. נסה שוב מאוחר יותר."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "למעלה"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "עקוב במועמדויות"
@@ -8324,6 +8456,10 @@ msgstr "שבועי"
 msgid "Welcome, {0}."
 msgstr "ברוך בואך, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "הלך טוב"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "מה מנתח קורא"
@@ -8561,6 +8697,10 @@ msgstr "כל התפקידים שקורות החיים שלך מציעים כבר
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "ענית לעוזר · היום"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "כל בקשה דורשת את אישורך לפני שמשהו נשלח"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

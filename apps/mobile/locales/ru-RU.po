@@ -1060,6 +1060,18 @@ msgstr "Уже есть аккаунт?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Уже отслеживается: {0} в {1}. Откройте её или обновите только данные вакансии."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Всегда разрешать"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "Параметр «Всегда разрешать» включён, поэтому большинство запросов к этому подключению больше не будут спрашивать. Новые веб-службы и голосовые службы, расписания и проверки подключения по-прежнему спрашивают."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Всегда спрашивать"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Не удалось прочитать встроенный шрифт."
@@ -1220,6 +1232,10 @@ msgstr "Спросить об этом резюме…"
 msgid "Ask about your next career step…"
 msgstr "Спросите о следующем шаге в карьере…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Спрашивать перед отправкой в ИИ"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Сначала спрашивать"
@@ -1243,6 +1259,14 @@ msgstr "Попросите отправителя прислать новую с
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Запросит снова при смене подключения"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Спрашивает один раз для каждого вида данных и подключения и снова при смене подключения"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Спрашивает один раз для каждого нового или изменённого подключения. Расписания и проверки подключения по-прежнему спрашивают."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Полужирный"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Бонус"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Снизу"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Компания"
 msgid "Company brief"
 msgstr "Сведения о компании"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Описание компании"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Сравните его с другими предложениями"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Не удалось экспортировать данные. Попробуйте еще раз."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Не удалось завершить действие. Повторите попытку."
 
@@ -2525,6 +2559,14 @@ msgstr "Передача данных отменена. AI-провайдеру 
 msgid "Date"
 msgstr "Дата"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Формат даты"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Формат даты изменён"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Разработчик"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Вы руководили аудитом доступности в Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Не сработало"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Завершить"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily или Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Только в первый раз"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Скрыть со страницы"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Скрыть пароль"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Скрыть зарплату"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Языки"
 msgid "Larger"
 msgstr "Крупнее"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Увеличить нижнее поле"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Увеличить левое поле"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Увеличить правое поле"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Увеличить верхнее поле"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4054,6 +4124,11 @@ msgstr "Оставьте пустым, чтобы использовать ис�
 #: src/features/builder/design/LayoutScreen.tsx
 msgid "Left"
 msgstr "Левый"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "Слева"
 
 #: src/features/applications/InterviewSheet.tsx
 #: src/features/builder/menu/menu-screen.tsx
@@ -4370,6 +4445,10 @@ msgstr "Сообщения"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Минимальный базовый оклад"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Неоднозначно"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "ещё не открыто"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Не приостановлено"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Не проверено. Это сохранило подключённое приложение, и ничего не сверялось с вашими Знаниями."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Читаем беседу"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Не удалось подтвердить чтение без ИИ. Повторите попытку, обновите сервер или введите данные вручную."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Читаем ваш ответ"
@@ -6219,6 +6303,10 @@ msgstr "Резюме"
 msgid "Resume + letter · 2 files"
 msgstr "Резюме + письмо · 2 файла"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "Резюме и письмо отправлены"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "Резюме изменилось. Проверьте предложен
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Язык резюме"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "Резюме отправлено"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Отозвать этот ключ?"
 msgid "Right"
 msgstr "Верно"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Справа"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Работает через веб-поиск этого сервера"
 msgid "Rust"
 msgstr "Ржавый"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Отправить в {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Отправляет вакансию и резюме в {0}, где возможна плата"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Отправил"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Отправлено ранее"
@@ -6689,6 +6791,10 @@ msgstr "Сервер изменён."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Сервер: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Задать для каждой стороны"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Показать пароль"
 msgid "Show photo"
 msgstr "Показать фото"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Показать зарплату"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Показать раздел"
@@ -6933,6 +7043,22 @@ msgstr "Замедлить анимации ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Меньше"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Уменьшить нижнее поле"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Уменьшить левое поле"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Уменьшить правое поле"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Уменьшить верхнее поле"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Шаг изменился. Проверьте снова."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Ещё работает"
@@ -7827,6 +7954,11 @@ msgstr "Слишком много попыток. Подождите немно�
 msgid "Too many requests. Try again later."
 msgstr "Слишком много запросов. Повторите попытку позже."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Сверху"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Отслеживать в заявках"
@@ -8324,6 +8456,10 @@ msgstr "Еженедельно"
 msgid "Welcome, {0}."
 msgstr "Добро пожаловать, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Прошло хорошо"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Что читает парсер"
@@ -8561,6 +8697,10 @@ msgstr "Все должности, подходящие по вашему рез
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Вы ответили помощнику · сегодня"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Вы одобряете каждый запрос до отправки данных"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

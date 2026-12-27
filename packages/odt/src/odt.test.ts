@@ -28,6 +28,16 @@ describe("buildOdt", () => {
 });
 
 describe("buildOdtFiles", () => {
+	it("sets each page margin from the resume's sides", () => {
+		const data = structuredClone(sampleResumeData);
+		Object.assign(data.metadata.page, { marginX: 16, marginY: 16, marginTop: 36, marginLeft: 72 });
+		const styles = buildOdtFiles(data, resolveTitle)["styles.xml"] ?? "";
+
+		expect(styles).toContain(
+			'fo:margin-top="1.27cm" fo:margin-bottom="0.564cm" fo:margin-left="2.54cm" fo:margin-right="0.564cm"',
+		);
+	});
+
 	// The builder lays out every template the same way, so one document covers them all.
 	it("puts the header first, once", () => {
 		const data = structuredClone(sampleResumeData);
@@ -35,6 +45,15 @@ describe("buildOdtFiles", () => {
 
 		expect(text.startsWith(data.basics.name)).toBe(true);
 		expect(text.split(data.basics.name)).toHaveLength(2);
+	});
+
+	it("prints an experience entry's company description under its company", () => {
+		const data = structuredClone(sampleResumeData);
+		const item = data.sections.experience.items[0];
+		if (!item) throw new Error("Missing experience fixture");
+		item.companyDescription = "Independent design studio";
+		const text = contentText(data);
+		expect(text.indexOf("Independent design studio")).toBeGreaterThan(text.indexOf(item.company));
 	});
 
 	it("drops characters XML forbids, so pasted control characters can't corrupt the file", () => {
@@ -46,6 +65,22 @@ describe("buildOdtFiles", () => {
 		for (const character of ["\u0001", "\u0002", "\uFFFE"]) expect(content).not.toContain(character);
 		expect(content).toContain("mailto:david@email.com");
 		expect(content).toContain("Ships games");
+	});
+
+	it("prints named entries without the drafts beside them in built-in and custom sections", () => {
+		const data = structuredClone(sampleResumeData);
+		const item = data.sections.projects.items[0];
+		if (!item) throw new Error("Missing project fixture");
+		data.sections.projects.items = [
+			{ ...item, id: "draft", name: " ", description: "<p>Draft text</p>" },
+			{ ...item, id: "named", name: "Named project", description: "<p>Finished text</p>" },
+		];
+		data.customSections.push({ ...data.sections.projects, id: "custom-projects", type: "projects" });
+		data.metadata.layout.pages = [{ fullWidth: true, main: ["projects", "custom-projects"], sidebar: [] }];
+
+		const text = contentText(data);
+		expect(text).not.toContain("Draft text");
+		expect(text.split("Finished text")).toHaveLength(3);
 	});
 
 	it("prints only the letter, without the resume header, for a cover-letter export", () => {

@@ -1060,6 +1060,18 @@ msgstr "已有账户？"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "已在跟踪：{1} 的 {0}。打开它，或仅更新其职位公告详情。"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "始终允许"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“始终允许”已开启，因此发送到此连接的大多数请求不会再次询问。新的网络或语音服务、计划任务和连接测试仍会询问。"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "始终询问"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "有一款嵌入的字体无法读取。"
@@ -1220,6 +1232,10 @@ msgstr "询问这份简历…"
 msgid "Ask about your next career step…"
 msgstr "询问您职业生涯的下一步…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "发送给 AI 前询问"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "先询问"
@@ -1243,6 +1259,14 @@ msgstr "请向发送链接的人索要新链接。您留下的评论仍在对方
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "连接更改时会再次询问"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "每种数据和每个连接询问一次，连接更改时会再次询问"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "每个新连接或更改过的连接询问一次。计划任务和连接测试仍会询问。"
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "加粗"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "奖金"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "下"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "公司"
 msgid "Company brief"
 msgstr "公司简介"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "公司描述"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "与您的其他录用通知进行比较"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "无法导出你的数据。请重试。"
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "无法完成操作。请重试。"
 
@@ -2525,6 +2559,14 @@ msgstr "数据共享已取消。没有向 AI 提供商发送任何内容。"
 msgid "Date"
 msgstr "日期"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "日期格式"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "日期格式已更改"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "开发者"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "你在 Northwind Labs 主导了无障碍审核吗？"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "不理想"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "完成"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl、Tavily 或 Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "仅首次"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "从页面隐藏"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "隐藏密码"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "隐藏薪资"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "语言"
 msgid "Larger"
 msgstr "更大"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "增大下边距"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "增大左边距"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "增大右边距"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "增大上边距"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4054,6 +4124,11 @@ msgstr "留空则使用原始标题。"
 #: src/features/builder/design/LayoutScreen.tsx
 msgid "Left"
 msgstr "左边"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "左"
 
 #: src/features/applications/InterviewSheet.tsx
 #: src/features/builder/menu/menu-screen.tsx
@@ -4370,6 +4445,10 @@ msgstr "消息"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "最低基本工资"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "一般"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "尚未打开"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "未暂停"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "未审核。此内容由已连接的应用保存，未与您的知识库进行任何比对。"
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "正在读取对话"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "无法确认是否支持不使用 AI 读取。请重试、更新服务器或手动输入详细信息。"
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "正在阅读您的回答"
@@ -6219,6 +6303,10 @@ msgstr "简历"
 msgid "Resume + letter · 2 files"
 msgstr "简历 + 求职信 · 2 个文件"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "简历和求职信已发送"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "简历已更改。请重新检查建议。"
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "简历语言"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "简历已发送"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "撤销此密钥？"
 msgid "Right"
 msgstr "正确的"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "右"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "使用此服务器的网页搜索连接运行"
 msgid "Rust"
 msgstr "铁锈棕色"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "发送至 {label}？"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "将招聘信息和简历发送给 {0}，可能收费"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "发送"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "以前发送过"
@@ -6689,6 +6791,10 @@ msgstr "服务器已更改。"
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "服务器：{0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "分别设置各边"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "显示密码"
 msgid "Show photo"
 msgstr "显示照片"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "显示薪资"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "显示章节"
@@ -6933,6 +7043,22 @@ msgstr "慢速动画 ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "更小"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "减小下边距"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "减小左边距"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "减小右边距"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "减小上边距"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "步骤已更改。请重新检查。"
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "仍在处理"
@@ -7827,6 +7954,11 @@ msgstr "尝试次数过多。请稍等片刻后重试。"
 msgid "Too many requests. Try again later."
 msgstr "请求太多。稍后再试。"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "上"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "在“申请”中追踪"
@@ -8324,6 +8456,10 @@ msgstr "每周"
 msgid "Welcome, {0}."
 msgstr "欢迎，{0}。"
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "顺利"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "解析器读到的内容"
@@ -8561,6 +8697,10 @@ msgstr "简历推荐的所有职位都已添加。"
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "你回复了助手 · 今天"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "发送任何内容前，每个请求都由你批准"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

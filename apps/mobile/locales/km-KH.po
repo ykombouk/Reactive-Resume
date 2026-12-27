@@ -1060,6 +1060,18 @@ msgstr "មានគណនីរួចហើយ?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "បានតាមដានរួចហើយ៖ {0} នៅ {1}។ បើកវា ឬធ្វើបច្ចុប្បន្នភាពតែព័ត៌មានលម្អិតនៃប្រកាសការងាររបស់វា។"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "អនុញ្ញាតជានិច្ច"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "«អនុញ្ញាតជានិច្ច» ត្រូវបានបើក ដូច្នេះសំណើភាគច្រើនទៅការតភ្ជាប់នេះនឹងមិនសួរម្តងទៀតទេ។ សេវាបណ្តាញ ឬសេវាសំឡេងថ្មី កាលវិភាគ និងការសាកល្បងការតភ្ជាប់នៅតែសួរ។"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "សួរជានិច្ច"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "ពុម្ពអក្សរដែលបានបង្កប់មិនអាចអានបានទេ។"
@@ -1220,6 +1232,10 @@ msgstr "សួរអំពីប្រវត្តិរូបនេះ…"
 msgid "Ask about your next career step…"
 msgstr "សួរអំពីជំហានអាជីពបន្ទាប់របស់អ្នក…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "សួរមុនពេលផ្ញើទៅ AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "សួរជាមុនសិន"
@@ -1243,6 +1259,14 @@ msgstr "សុំតំណថ្មីពីអ្នកដែលបានផ្
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "សួរម្តងទៀតបើការតភ្ជាប់ប្តូរ"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "សួរម្តងសម្រាប់ប្រភេទទិន្នន័យ និងការតភ្ជាប់នីមួយៗ ហើយសួរម្តងទៀតបើការតភ្ជាប់ប្តូរ"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "សួរម្តងសម្រាប់ការតភ្ជាប់ថ្មី ឬដែលបានប្តូរនីមួយៗ។ កាលវិភាគ និងការសាកល្បងការតភ្ជាប់នៅតែសួរ។"
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "អក្សរ​ដិត"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "ប្រាក់រង្វាន់"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "ក្រោម"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "ក្រុមហ៊ុន"
 msgid "Company brief"
 msgstr "ព័ត៌មានក្រុមហ៊ុន"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "ការពិពណ៌នាអំពីក្រុមហ៊ុន"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "ប្រៀបធៀបវាជាមួយការផ្តល់ការងារផ្សេងទៀតរបស់អ្នក"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "មិនអាចនាំចេញទិន្នន័យរបស់អ្នកបានទេ។ ព្យាយាមម្តងទៀត។"
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "មិនអាចបញ្ចប់បាន។ ព្យាយាមម្តងទៀត។"
 
@@ -2525,6 +2559,14 @@ msgstr "បានបោះបង់ការចែករំលែកទិន្
 msgid "Date"
 msgstr "កាលបរិច្ឆេទ"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "ទម្រង់កាលបរិច្ឆេទ"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "បានប្តូរទម្រង់កាលបរិច្ឆេទ"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "អ្នកអភិវឌ្ឍន៍"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "តើអ្នកបានដឹកនាំការត្រួតពិនិត្យភាពងាយស្រួលប្រើនៅ Northwind Labs ឬ?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "មិនបានជោគជ័យ"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "បញ្ចប់"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily ឬ Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "តែលើកដំបូងប៉ុណ្ណោះ"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "លាក់ពីទំព័រ"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "លាក់ពាក្យសម្ងាត់"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "លាក់ប្រាក់ខែ"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "ភាសា"
 msgid "Larger"
 msgstr "ធំជាង"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "ពង្រីករឹមក្រោម"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "ពង្រីករឹមឆ្វេង"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "ពង្រីករឹមស្ដាំ"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "ពង្រីករឹមលើ"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "ទុកវាឱ្យទទេ ដើម្បីប្រើចំណងជើងដើម។"
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "ឆ្វេង"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "ឆ្វេង"
 
@@ -4370,6 +4445,10 @@ msgstr "សារ"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "ប្រាក់ខែគោលអប្បបរមា"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "ចម្រុះ"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "មិនទាន់បើក"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "មិនបានផ្អាក"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "មិនបានពិនិត្យ។ កម្មវិធីដែលបានភ្ជាប់បានរក្សាទុកវា ហើយគ្មានអ្វីត្រូវបានប្រៀបធៀបជាមួយចំណេះដឹងរបស់អ្នកទេ។"
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "កំពុងអានការសន្ទនា"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "មិនអាចបញ្ជាក់ថាអាចអានដោយមិនប្រើ AI បានទេ។ សូមព្យាយាមម្តងទៀត ធ្វើបច្ចុប្បន្នភាពម៉ាស៊ីនមេ ឬបញ្ចូលព័ត៌មានលម្អិតដោយដៃ។"
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "កំពុងអានចម្លើយរបស់អ្នក"
@@ -6219,6 +6303,10 @@ msgstr "ប្រវត្តិរូបសង្ខេប"
 msgid "Resume + letter · 2 files"
 msgstr "ប្រវត្តិរូប + លិខិត · 2 ឯកសារ"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "បានផ្ញើប្រវត្តិរូបសង្ខេប និងលិខិតអម"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "ប្រវត្តិរូបបានប្តូរ។ ពិន�
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "ភាសានៃប្រវត្តិរូប"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "បានផ្ញើប្រវត្តិរូបសង្ខេប"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "ដកហូតសោនេះឬ?"
 msgid "Right"
 msgstr "ត្រូវហើយ។"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "ស្ដាំ"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "ដំណើរការជាមួយការតភ្ជាប់ស
 msgid "Rust"
 msgstr "ច្រែះ"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "ផ្ញើទៅ {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "ផ្ញើប្រកាសនិងប្រវត្តិរូបទៅ {0} ដែលអាចគិតថ្លៃ"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "បានផ្ញើ"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "បានផ្ញើពីមុន"
@@ -6689,6 +6791,10 @@ msgstr "បានប្តូរម៉ាស៊ីនមេ។"
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "ម៉ាស៊ីនមេ៖ {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "កំណត់ជ្រុងនីមួយៗ"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "បង្ហាញពាក្យសម្ងាត់"
 msgid "Show photo"
 msgstr "បង្ហាញរូបថត"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "បង្ហាញប្រាក់ខែ"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "បង្ហាញផ្នែក"
@@ -6933,6 +7043,22 @@ msgstr "បន្ថយល្បឿនចលនា ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "តូចជាង"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "បង្រួមរឹមក្រោម"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "បង្រួមរឹមឆ្វេង"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "បង្រួមរឹមស្ដាំ"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "បង្រួមរឹមលើ"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "ជំហានបានប្តូរ។ ពិនិត្យម្�
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "នៅតែកំពុងធ្វើការ"
@@ -7827,6 +7954,11 @@ msgstr "ព្យាយាមច្រើនពេក។ សូមរង់ច�
 msgid "Too many requests. Try again later."
 msgstr "សំណើច្រើនពេក។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "លើ"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "តាមដានក្នុងពាក្យសុំ"
@@ -8324,6 +8456,10 @@ msgstr "ប្រចាំសប្តាហ៍"
 msgid "Welcome, {0}."
 msgstr "សូមស្វាគមន៍ {0}។"
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "ដំណើរការល្អ"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "អ្វីដែលកម្មវិធីវិភាគអាន"
@@ -8561,6 +8697,10 @@ msgstr "អ្នកមានមុខតំណែងទាំងអស់ដែ
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "អ្នកបានឆ្លើយជំនួយការ · ថ្ងៃនេះ"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "អ្នកអនុម័តសំណើនីមួយៗ មុនពេលអ្វីមួយត្រូវបានផ្ញើ"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

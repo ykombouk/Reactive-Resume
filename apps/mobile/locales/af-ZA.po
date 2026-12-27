@@ -1060,6 +1060,18 @@ msgstr "Het jy reeds 'n rekening?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Reeds nagehou: {0} by {1}. Maak dit oop of werk net sy posplasingsbesonderhede by."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Laat altyd toe"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“Laat altyd toe” is aan, so die meeste versoeke aan hierdie verbinding sal nie weer vra nie. Nuwe web- of stemdienste, skedules en verbindingstoetse vra steeds."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Vra altyd"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "'n Ingebedde lettertipe kon nie gelees word nie."
@@ -1220,6 +1232,10 @@ msgstr "Vra oor hierdie CV…"
 msgid "Ask about your next career step…"
 msgstr "Vra oor jou volgende loopbaanstap…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Vra voordat iets na KI gestuur word"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Vra eers"
@@ -1243,6 +1259,14 @@ msgstr "Vra die persoon wat dit gestuur het om ’n nuwe skakel. Opmerkings wat 
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Vra weer as die verbinding verander"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Vra een keer vir elke soort data en verbinding, en weer as die verbinding verander"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Vra een keer vir elke nuwe of veranderde verbinding. Skedules en verbindingstoetse vra steeds."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Vet"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Onder"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Maatskappy"
 msgid "Company brief"
 msgstr "Maatskappyoorsig"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Maatskappybeskrywing"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Vergelyk dit met jou ander aanbiede"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Kon nie jou data uitvoer nie. Probeer weer."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Dit kon nie voltooi word nie. Probeer weer."
 
@@ -2525,6 +2559,14 @@ msgstr "Datadeling is gekanselleer. Niks is na die KI-verskaffer gestuur nie."
 msgid "Date"
 msgstr "Datum"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Datum formaat"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Datumformaat verander"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Ontwikkelaar"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Het jy die toeganklikheidsoudit by Northwind Labs gelei?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Het nie aangeslaan nie"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Voltooi"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily of Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Net die eerste keer"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Versteek van bladsy"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Verberg wagwoord"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Verberg salaris"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Tale"
 msgid "Larger"
 msgstr "Groter"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Groter onderste marge"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Groter linkermarge"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Groter regtermarge"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Groter boonste marge"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Los dit leeg om die oorspronklike titel te gebruik."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Links"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Links"
 
@@ -4370,6 +4445,10 @@ msgstr "Boodskappe"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Minimum basiese salaris"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Gemeng"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "nog nie oopgemaak nie"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Nie onderbreek nie"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Nie nagegaan nie. ’n Gekoppelde toepassing het dit bewaar, en niks is met jou Kennis vergelyk nie."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Gesprek word gelees"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Lees sonder KI kon nie bevestig word nie. Probeer weer, werk jou bediener by, of voer die besonderhede self in."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Lees jou antwoord"
@@ -6219,6 +6303,10 @@ msgstr "CV"
 msgid "Resume + letter · 2 files"
 msgstr "CV + brief · 2 lêers"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV en dekbrief gestuur"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV het verander. Hersien die voorstelle weer."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Taal van die CV"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV gestuur"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Herroep hierdie sleutel?"
 msgid "Right"
 msgstr "Reg"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Regs"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Loop met hierdie bediener se websoekverbinding"
 msgid "Rust"
 msgstr "Roesbruin"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Stuur na {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Stuur die posadvertensie en CV na {0}, wat koste kan hef"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Gestuur"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Voorheen gestuur"
@@ -6689,6 +6791,10 @@ msgstr "Bediener verander."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Bediener: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Stel elke kant"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Wys wagwoord"
 msgid "Show photo"
 msgstr "Wys foto"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Wys salaris"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Wys afdeling"
@@ -6933,6 +7043,22 @@ msgstr "Vertraag animasies ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Kleiner"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Kleiner onderste marge"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Kleiner linkermarge"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Kleiner regtermarge"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Kleiner boonste marge"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Stap het verander. Hersien weer."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Werk nog"
@@ -7827,6 +7954,11 @@ msgstr "Te veel pogings. Wag ’n oomblik en probeer weer."
 msgid "Too many requests. Try again later."
 msgstr "Te veel versoeke. Probeer later weer."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Bo"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Volg in Aansoeke"
@@ -8324,6 +8456,10 @@ msgstr "Weekliks"
 msgid "Welcome, {0}."
 msgstr "Welkom, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Het goed gegaan"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Wat 'n ontleder lees"
@@ -8561,6 +8697,10 @@ msgstr "Jy het reeds elke pos wat jou CV voorstel."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Jy het die assistent geantwoord · vandag"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Jy keur elke versoek goed voordat enigiets gestuur word"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

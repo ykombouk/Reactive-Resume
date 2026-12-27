@@ -1060,6 +1060,18 @@ msgstr "Har du redan ett konto?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Följs redan: {0} hos {1}. Öppna den eller uppdatera bara annonsdetaljerna."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Tillåt alltid"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "”Tillåt alltid” är på, så de flesta förfrågningar till den här anslutningen frågar inte igen. Nya webb- eller rösttjänster, scheman och anslutningstester frågar fortfarande."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Fråga alltid"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Ett inbäddat typsnitt kunde inte läsas."
@@ -1220,6 +1232,10 @@ msgstr "Fråga om detta CV…"
 msgid "Ask about your next career step…"
 msgstr "Fråga om ditt nästa karriärsteg…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Fråga innan något skickas till AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Fråga först"
@@ -1243,6 +1259,14 @@ msgstr "Be personen som skickade den om en ny länk. Kommentarerna du lämnade f
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Frågar igen om anslutningen ändras"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Frågar en gång för varje typ av data och anslutning, och igen om anslutningen ändras"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Frågar en gång för varje ny eller ändrad anslutning. Scheman och anslutningstester frågar fortfarande."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Fet"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Botten"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Företag"
 msgid "Company brief"
 msgstr "Företagsöversikt"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Företagsbeskrivning"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Jämför den med dina andra erbjudanden"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Det gick inte att exportera dina data. Försök igen."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Kunde inte slutföra detta. Försök igen."
 
@@ -2525,6 +2559,14 @@ msgstr "Datadelning avbröts. Ingenting skickades till AI-leverantören."
 msgid "Date"
 msgstr "Datum"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Datumformat"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Datumformat ändrat"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Utvecklare"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Ledde du tillgänglighetsgranskningen hos Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Gick inte hem"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Slutför"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily eller Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Bara första gången"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Dölj från sidan"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Dölj lösenord"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Dölj lön"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Språk"
 msgid "Larger"
 msgstr "Större"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Större bottenmarginal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Större vänstermarginal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Större högermarginal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Större toppmarginal"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Lämna tomt för att använda den ursprungliga titeln."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Vänster"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Vänster"
 
@@ -4370,6 +4445,10 @@ msgstr "Meddelanden"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Lägsta grundlön"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Blandat"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "inte öppnat än"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Inte pausat"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Inte granskat. En ansluten app sparade detta, och inget har jämförts med din Kunskap."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Läser konversationen"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Läsning utan AI kunde inte bekräftas. Försök igen, uppdatera servern eller ange uppgifterna manuellt."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Läser ditt svar"
@@ -6219,6 +6303,10 @@ msgstr "CV"
 msgid "Resume + letter · 2 files"
 msgstr "CV + brev · 2 filer"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV och brev skickade"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV:t har ändrats. Granska förslagen igen."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "CV:ns språk"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV skickat"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Återkalla denna nyckel?"
 msgid "Right"
 msgstr "Rätt"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Höger"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Körs med serverns webbsökanslutning"
 msgid "Rust"
 msgstr "Rostbrun"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Skicka till {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Skickar annonsen och CV:t till {0}, som kan ta betalt"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Skickat"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Skickat tidigare"
@@ -6689,6 +6791,10 @@ msgstr "Server ändrad."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Server: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Ange varje sida"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Visa lösenord"
 msgid "Show photo"
 msgstr "Visa foto"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Visa lön"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Visa avsnitt"
@@ -6933,6 +7043,22 @@ msgstr "Långsamma animationer ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Mindre"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Mindre bottenmarginal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Mindre vänstermarginal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Mindre högermarginal"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Mindre toppmarginal"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Steget har ändrats. Granska igen."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Arbetar fortfarande"
@@ -7827,6 +7954,11 @@ msgstr "För många försök. Vänta en stund och försök igen."
 msgid "Too many requests. Try again later."
 msgstr "För många förfrågningar. Försök igen senare."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Topp"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Följ i Ansökningar"
@@ -8324,6 +8456,10 @@ msgstr "Varje vecka"
 msgid "Welcome, {0}."
 msgstr "Välkommen, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Gick bra"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Vad en tolkare läser"
@@ -8561,6 +8697,10 @@ msgstr "Du har redan alla roller som ditt CV föreslår."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Du svarade assistenten · idag"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Du godkänner varje begäran innan något skickas"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

@@ -15,7 +15,7 @@ import {
 } from "../shared/contact-item";
 import { TemplateProvider } from "../shared/context";
 import { filterSections } from "../shared/filtering";
-import { getTemplateMetrics } from "../shared/metrics";
+import { getTemplateMetrics, horizontalPadding, verticalPadding } from "../shared/metrics";
 import { hasTemplatePicture } from "../shared/picture";
 import {
 	Heading,
@@ -24,6 +24,7 @@ import {
 	SemanticHeaderView,
 	SemanticRegionView,
 	Text,
+	useHeaderTextAlignStyle,
 } from "../shared/primitives";
 import { Section } from "../shared/sections";
 import { composeStyles, headerNameLineHeight } from "../shared/styles";
@@ -75,11 +76,13 @@ export function PersianPage({ page, pageSize, pageMinHeightStyle, showHeader, pa
 
 function Header({ styles }: PersianHeaderProps) {
 	const { basics, picture } = useRender();
+	const nameStyle = useHeaderTextAlignStyle("name");
+	const headlineStyle = useHeaderTextAlignStyle("headline");
 	return (
 		<SemanticHeaderView style={styles.header}>
 			<View style={styles.headerIdentity}>
-				<Heading style={styles.headerName}>{basics.name}</Heading>
-				{basics.headline && <Text style={styles.headerHeadline}>{basics.headline}</Text>}
+				<Heading style={composeStyles(styles.headerName, nameStyle)}>{basics.name}</Heading>
+				{basics.headline && <Text style={composeStyles(styles.headerHeadline, headlineStyle)}>{basics.headline}</Text>}
 				<SemanticContactListView style={styles.contactList}>
 					<PhoneContactItem phone={basics.phone} style={styles.contactItem} textStyle={styles.contactText} />
 					<EmailContactItem email={basics.email} style={styles.contactItem} textStyle={styles.contactText} />
@@ -108,8 +111,8 @@ function usePersianTemplate() {
 			...base,
 			page: {
 				...base.page,
-				paddingHorizontal: metrics.page.paddingHorizontal,
-				paddingVertical: metrics.page.paddingVertical,
+				...horizontalPadding(metrics.page),
+				...verticalPadding(metrics.page),
 				rowGap: metrics.gapY(1.5),
 			},
 			header: {

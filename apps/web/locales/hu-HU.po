@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "A törzsszöveg sormagasságát is beállítja, jelenleg: {0}"
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "A készségek, profilok és érdeklődési körök ikonjait is megjeleníti."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "Mindig engedélyezi"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "A „Mindig engedélyezi” be van kapcsolva, ezért a kapcsolatnak küldött legtöbb kérés nem kérdez rá újra. Az új webes vagy hangszolgáltatások, az ütemezések és a kapcsolattesztek továbbra is rákérdeznek."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "Mindig rákérdez"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "Mindig sötét"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "Alkalmazva"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "Beadva · {0}"
@@ -3777,6 +3789,10 @@ msgstr "Kérdezz a keresésedről, vagy hozz egy eredményt, amelyet jobban szer
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "Kérdezz bármit erről az állásról. A coach elolvassa a hirdetést, a jegyzeteidet és azt, amit elküldtél, és látja, hogy a(z) {tabName} lapon vagy."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "Rákérdezés az AI-nak küldés előtt"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "Kérdezd meg mindkettőt"
@@ -3838,6 +3854,10 @@ msgstr "Kérdezz, vagy írj le egy változást…"
 msgid "Asked and <0>answered.</0>"
 msgstr "Kérdezett és <0>válaszolt.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "Újra rákérdez, ha változik a kapcsolat"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "minden alkalommal indoklást kér"
@@ -3845,6 +3865,14 @@ msgstr "minden alkalommal indoklást kér"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "Egy példát kér az onboardinggal kapcsolatos munkádból."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Adattípusonként és kapcsolatonként egyszer kérdez rá, és újra, ha a kapcsolat változik"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Minden új vagy módosult kapcsolatnál egyszer kérdez rá. Az ütemezések és a kapcsolattesztek továbbra is rákérdeznek."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "Mindkettő nem kötelező. Hagyd üresen, amelyiket nem küldted el."
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "Mindkettő nem kötelező. Amit választasz, az elküldött állapotában megmarad és sosem változik; a vázlataid szerkeszthetők maradnak."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Alul"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "Navigációs útvonal"
@@ -4746,6 +4779,10 @@ msgstr "A diagramok 3 elküldött jelentkezés után jelennek meg."
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "Csevegés"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "beszélgetések"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "Cég"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "Cég és dátumok felül, a többi alatta"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "Cégleírás"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "Megfelel-e ez az ajánlat annak, amit szeretnék?"
 msgid "Domain connected"
 msgstr "Domain csatlakoztatva"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "Ne kérdezze újra ennél: {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "Fájlnév"
 msgid "file read"
 msgstr "fájl beolvasása"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "fájlok"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "A fájlok legfeljebb 25 MB-ok lehetnek."
@@ -8977,6 +9027,10 @@ msgstr "finn"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "Első futás"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "Csak első alkalommal"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11189,6 +11243,11 @@ msgstr "Kutatást vezettem az onboarding újratervezéséhez; az aktiválás 31%
 #: src/features/resume/editor/design/sidebar-panel.tsx
 msgid "Left"
 msgstr "Balra"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "Bal"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Left and right"
@@ -13480,9 +13539,18 @@ msgstr "Nincs rögzítve"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "Még nincs rögzítve. Hagyd üresen, amíg alá nem tudod támasztani."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "Nincs átnézve"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "Még nincs átnézve · nem csatolható"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Nincs átnézve. Egy csatlakoztatott alkalmazás mentette, és semmi sem lett összevetve a Tudástáraddal."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "álláshirdetés feltételeit az önéletrajzában"
 msgid "Posting text"
 msgstr "Álláshirdetés szövege"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "hirdetések"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "A felvétel leállt a 2 perces korlátnál. Az elmondottak átírása fo
 msgid "Recording time"
 msgstr "Felvétel ideje"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "felvételek"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "Tartsd fenn a nagybetűket rövid címsoroknak. Lassítják az olvasást, és megzavarhatják a kis- és nagybetűre érzékeny keresést."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "Visszaállítás"
 
@@ -17077,6 +17154,11 @@ msgstr "„{name}” visszavonva. Az ezt használó alkalmazások most leállnak
 msgid "Right"
 msgstr "Jobbra"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Jobb"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "Most"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "Fizetés"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "Ugyanolyan hosszú"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "Azonos a szemközti oldalakon"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "Elküldve: {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "Újraküldve. Perceket is igénybe vehet, míg megérkezik."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "Korábban elküldve"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "Elküldve: {sentOn}, és zárolva. Oldd fel az átnevezéshez, címkézéshez, újracsatoláshoz vagy a Kukába helyezéshez."
@@ -18271,6 +18362,10 @@ msgstr "Állítson be jelszót a kétlépcsős azonosítás bekapcsolásához."
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "Te állítottad be"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "Oldalankénti beállítás"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "Engedélyek megjelenítése"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "Fotó megjelenítése"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "Fizetés megjelenítése"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "Most kezdődik"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "Csak olvasási joggal indul. Te választod ki a nevét, a hozzáférését és a lejáratát."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "Csak az első célpozícióddal és helyeddel indul. A többi kereséséhez szerkeszd ezt, vagy adj hozzá egy másik ütemezést."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "Túl sok próbálkozás. Várj egy kicsit, majd próbáld újra."
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "Túl sok kérés. Próbálja újra később."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Felül"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "Azt válaszolta: {answer}"
 msgid "You applied to {0} before."
 msgstr "Korábban már jelentkeztél ide: {0}."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Minden kérést jóváhagysz, mielőtt bármi elküldésre kerül"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "Bármikor leválaszthatod a Beállítások › Fejlesztői menüben."
@@ -23829,6 +23941,10 @@ msgstr "A követelményeid, minden ajánlatra ellenőrizve"
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "az önéletrajzát"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "az önéletrajzod és adataid"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

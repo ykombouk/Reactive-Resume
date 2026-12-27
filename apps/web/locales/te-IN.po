@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "బాడీ లైన్ ఎత్తును కూడా సెట�
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "నైపుణ్యాలు, ప్రొఫైల్‌లు మరియు ఆసక్తులపై చిహ్నాలను కూడా చూపుతుంది."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "ఎల్లప్పుడూ అనుమతించు"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“ఎల్లప్పుడూ అనుమతించు” ఆన్‌లో ఉంది, కాబట్టి ఈ కనెక్షన్‌కు వెళ్లే చాలా అభ్యర్థనలు మళ్లీ అడగవు. కొత్త వెబ్ లేదా వాయిస్ సేవలు, షెడ్యూళ్లు, కనెక్షన్ పరీక్షలు అప్పటికీ అడుగుతాయి."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "ఎల్లప్పుడూ అడుగుతుంది"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "ఎల్లప్పుడూ డార్క్"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "వర్తింపజేయబడింది"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "దరఖాస్తు చేసింది · {0}"
@@ -3777,6 +3789,10 @@ msgstr "మీ శోధన గురించి అడగండి, లేద�
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "ఈ ఉద్యోగం గురించి ఏదైనా అడగండి. కోచ్ పోస్టింగ్‌ను, మీ నోట్స్‌ను, మీరు పంపినవి చదువుతుంది; మీరు {tabName} ట్యాబ్‌లో ఉన్నారని చూడగలదు."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "AIకి పంపే ముందు అడుగుతుంది"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "ఇద్దరినీ అడుగు"
@@ -3838,6 +3854,10 @@ msgstr "మార్పుని అడగండి లేదా వివరి
 msgid "Asked and <0>answered.</0>"
 msgstr "అడిగారు మరియు <0> సమాధానం ఇచ్చారు.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "కనెక్షన్ మారితే మళ్లీ అడుగుతుంది"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "ప్రతిసారీ కారణం అడుగుతుంది"
@@ -3845,6 +3865,14 @@ msgstr "ప్రతిసారీ కారణం అడుగుతుంద�
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "మీ ఆన్‌బోర్డింగ్ పనికి ఒక ఉదాహరణ అడుగుతున్నారు."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "ప్రతి రకం డేటాకు, కనెక్షన్‌కు ఒకసారి అడుగుతుంది, కనెక్షన్ మారితే మళ్లీ అడుగుతుంది"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "ప్రతి కొత్త లేదా మారిన కనెక్షన్‌కు ఒకసారి అడుగుతుంది. షెడ్యూళ్లు, కనెక్షన్ పరీక్షలు అప్పటికీ అడుగుతాయి."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "రెండూ ఐచ్ఛికం. మీరు పంపకపో�
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "రెండూ ఐచ్ఛికం. మీరు ఎంచుకునేది పంపినట్లుగానే ఉంచబడుతుంది, ఎప్పటికీ మారదు; మీ డ్రాఫ్ట్‌లు సవరించదగినవిగా ఉంటాయి."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "కింద"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "బ్రెడ్‌క్రంబ్"
@@ -4746,6 +4779,10 @@ msgstr "మీరు 3 దరఖాస్తులు పంపిన తర్�
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "చాట్"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "చాట్‌లు"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "కంపెనీ"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "పైన కంపెనీ మరియు తేదీలు, మిగతావి కింద"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "కంపెనీ వివరణ"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "ఈ ఆఫర్ నాకు కావాల్సినదేనా?"
 msgid "Domain connected"
 msgstr "డొమైన్ కనెక్ట్ అయింది"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "{0} కోసం మళ్లీ అడగవద్దు"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "ఫైల్ పేరు"
 msgid "file read"
 msgstr "ఫైల్ రీడ్"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "ఫైళ్లు"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "ఫైల్‌లు 25 MB వరకు ఉండవచ్చు."
@@ -8977,6 +9027,10 @@ msgstr "ఫిన్నిష్"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "మొదటి రన్"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "మొదటిసారి మాత్రమే"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11187,6 +11241,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "ఆన్‌బోర్డింగ్ రీడిజైన్ కోసం పరిశోధనకు నాయకత్వం వహించాను; యాక్టివేషన్ 31% నుండి 44%కి పెరిగింది."
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "ఎడమ"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "ఎడమ"
 
@@ -13480,9 +13539,18 @@ msgstr "నమోదు కాలేదు"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "ఇంకా నమోదు చేయలేదు. ఆధారం చూపగలిగే వరకు ఖాళీగా వదిలేయండి."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "సమీక్షించలేదు"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "ఇంకా సమీక్షించలేదు · చేర్చలేరు"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "సమీక్షించలేదు. కనెక్ట్ చేయబడిన యాప్ దీన్ని సేవ్ చేసింది, ఏదీ మీ నాలెడ్జ్‌తో పోల్చబడలేదు."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "మీ రెజ్యూమేలో ఉద్యోగ పోస్ట
 msgid "Posting text"
 msgstr "పోస్టింగ్ టెక్స్ట్"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "ప్రకటనలు"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "2 నిమిషాల పరిమితి వద్ద రికా�
 msgid "Recording time"
 msgstr "రికార్డింగ్ సమయం"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "రికార్డింగ్‌లు"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "పెద్ద అక్షరాలను చిన్న శీర్షికలకే రిజర్వ్ చేయండి. అవి చదవడాన్ని నెమ్మది చేస్తాయి మరియు కేస్-సెన్సిటివ్ శోధనను దెబ్బతీయగలవు."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "రీసెట్ చేయండి"
 
@@ -17077,6 +17154,11 @@ msgstr "\"{name}\" రద్దు చేయబడింది. దీన్న�
 msgid "Right"
 msgstr "కుడి"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "కుడి"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "ఇప్పుడే"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "జీతం"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "అదే పొడవు"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "ఎదురెదురు వైపులా ఒకేలా"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "{date} న పంపబడింది"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "మళ్లీ పంపబడింది. రావడానికి ఒక నిమిషం పట్టవచ్చు."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "ముందు పంపింది"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "{sentOn} న పంపబడి లాక్ చేయబడింది. పేరు మార్చడానికి, ట్యాగ్ చేయడానికి, మళ్లీ లింక్ చేయడానికి లేదా ట్రాష్‌కి తరలించడానికి అన్‌లాక్ చేయండి."
@@ -18271,6 +18362,10 @@ msgstr "రెండు-దశల ధృవీకరణను ఆన్ చే�
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "మీరు సెట్ చేసింది"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "ప్రతి వైపును సెట్ చేయండి"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "అనుమతులు చూపించు"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "ఫోటోను చూపండి"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "జీతం చూపించు"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "ఇప్పుడే ప్రారంభమవుతుంది"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "చదవడానికి మాత్రమే అనుమతితో ప్రారంభమవుతుంది. దాని పేరు, యాక్సెస్ మరియు గడువు మీరు ఎంచుకుంటారు."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "మీ మొదటి లక్ష్య పదవి మరియు ప్రదేశంతో మాత్రమే ప్రారంభమవుతుంది. మిగతావాటి కోసం వెతకడానికి, దీన్ని సవరించండి లేదా మరో షెడ్యూల్‌ను జోడించండి."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "చాలా ఎక్కువ ప్రయత్నాలు. కా�
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "చాలా ఎక్కువ అభ్యర్థనలు. తర్వాత మళ్లీ ప్రయత్నించండి."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "పైన"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "మీరు సమాధానం ఇచ్చారు: {answer}"
 msgid "You applied to {0} before."
 msgstr "మీరు ఇంతకుముందు {0}‌కు దరఖాస్తు చేశారు."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "ఏదైనా పంపే ముందు ప్రతి అభ్యర్థనను మీరు ఆమోదిస్తారు"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "మీరు దీన్ని ఎప్పుడైనా సెట్టింగులు › డెవలపర్‌లో డిస్‌కనెక్ట్ చేయవచ్చు."
@@ -23829,6 +23941,10 @@ msgstr "మీ అవసరాలు, ప్రతి ఆఫర్‌కు త�
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "మీ రెజ్యూమే"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "మీ రెజ్యూమే, వాస్తవాలు"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

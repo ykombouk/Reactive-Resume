@@ -1060,6 +1060,18 @@ msgstr "ইতিমধ্যে অ্যাকাউন্ট আছে?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "আগেই ট্র্যাক করা আছে: {1}-এ {0}। এটি খুলুন অথবা শুধু এর বিজ্ঞপ্তির বিবরণ আপডেট করুন।"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "সবসময় অনুমতি দিন"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“সবসময় অনুমতি দিন” চালু আছে, তাই এই সংযোগে পাঠানো বেশিরভাগ অনুরোধ আর জিজ্ঞেস করবে না। নতুন ওয়েব বা ভয়েস পরিষেবা, সময়সূচি ও সংযোগ পরীক্ষা তবুও জিজ্ঞেস করে।"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "সবসময় জিজ্ঞাসা করবে"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "একটি এমবেড করা ফন্ট পড়া যায়নি।"
@@ -1220,6 +1232,10 @@ msgstr "এই জীবনবৃত্তান্ত সম্পর্কে 
 msgid "Ask about your next career step…"
 msgstr "আপনার ক্যারিয়ারের পরবর্তী ধাপ নিয়ে জিজ্ঞাসা করুন…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "AI-তে পাঠানোর আগে জিজ্ঞাসা করবে"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "আগে জিজ্ঞাসা করবে"
@@ -1243,6 +1259,14 @@ msgstr "যিনি এটি পাঠিয়েছেন তার কা�
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "সংযোগ বদলালে আবার জিজ্ঞেস করে"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "প্রতিটি ধরনের ডেটা ও সংযোগের জন্য একবার জিজ্ঞেস করে, সংযোগ বদলালে আবার করে"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "প্রতিটি নতুন বা পরিবর্তিত সংযোগের জন্য একবার জিজ্ঞেস করে। সময়সূচি ও সংযোগ পরীক্ষা তবুও জিজ্ঞেস করে।"
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "বোল্ড"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "বোনাস"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "নিচে"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "কোম্পানি"
 msgid "Company brief"
 msgstr "কোম্পানির পরিচিতি"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "কোম্পানির বিবরণ"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "আপনার অন্য অফারগুলোর সঙ্গে তুলনা করুন"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "আপনার ডেটা এক্সপোর্ট করা যায়নি। আবার চেষ্টা করুন।"
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "এটি শেষ করা যায়নি। আবার চেষ্টা করুন।"
 
@@ -2525,6 +2559,14 @@ msgstr "ডেটা শেয়ারিং বাতিল করা হয�
 msgid "Date"
 msgstr "তারিখ"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "তারিখ বিন্যাস"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "তারিখ বিন্যাস বদলেছে"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "ডেভেলপার"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Northwind Labs-এ প্রবেশগম্যতা নিরীক্ষায় আপনি নেতৃত্ব দিয়েছিলেন?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "জমেনি"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "শেষ করুন"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily বা Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "শুধু প্রথমবার"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "পাতা থেকে লুকান"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "পাসওয়ার্ড লুকান"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "বেতন লুকান"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "ভাষা"
 msgid "Larger"
 msgstr "বড়"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "নিচের মার্জিন বাড়ান"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "বাঁ দিকের মার্জিন বাড়ান"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "ডান দিকের মার্জিন বাড়ান"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "উপরের মার্জিন বাড়ান"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4054,6 +4124,11 @@ msgstr "মূল শিরোনাম ব্যবহার করতে এ�
 #: src/features/builder/design/LayoutScreen.tsx
 msgid "Left"
 msgstr "বাম"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "বাঁয়ে"
 
 #: src/features/applications/InterviewSheet.tsx
 #: src/features/builder/menu/menu-screen.tsx
@@ -4370,6 +4445,10 @@ msgstr "বার্তা"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "ন্যূনতম মূল বেতন"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "মিশ্র"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "এখনো খোলা হয়নি"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "সাময়িক বন্ধ নয়"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "পর্যালোচনা করা হয়নি। একটি সংযুক্ত অ্যাপ এটি সংরক্ষণ করেছে, এবং কিছুই আপনার জ্ঞানভান্ডারের সাথে মিলিয়ে দেখা হয়নি।"
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "আলাপ পড়া হচ্ছে"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "AI ছাড়া পড়া সম্ভব কি না নিশ্চিত করা যায়নি। আবার চেষ্টা করুন, সার্ভার আপডেট করুন অথবা তথ্য হাতে লিখুন।"
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "আপনার উত্তর পড়া হচ্ছে"
@@ -6219,6 +6303,10 @@ msgstr "জীবনবৃত্তান্ত"
 msgid "Resume + letter · 2 files"
 msgstr "জীবনবৃত্তান্ত + চিঠি · ২টি ফাইল"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "জীবনবৃত্তান্ত ও কভার লেটার পাঠানো হয়েছে"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "জীবনবৃত্তান্ত বদলেছে। প্র�
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "জীবনবৃত্তান্তের ভাষা"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "জীবনবৃত্তান্ত পাঠানো হয়েছে"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "এই চাবি বাতিল করবেন?"
 msgid "Right"
 msgstr "ঠিক"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "ডানে"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "এই সার্ভারের ওয়েব-সার্চ স�
 msgid "Rust"
 msgstr "মরিচা"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "{label}-এ পাঠাবেন?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "বিজ্ঞপ্তি ও জীবনবৃত্তান্ত {0}-এ পাঠায়, চার্জ হতে পারে"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "পাঠানো হয়েছে"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "আগে পাঠানো"
@@ -6689,6 +6791,10 @@ msgstr "সার্ভার বদলেছে।"
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "সার্ভার: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "প্রতিটি পাশ আলাদা করে দিন"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "পাসওয়ার্ড দেখান"
 msgid "Show photo"
 msgstr "ছবি দেখান"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "বেতন দেখান"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "বিভাগ দেখান"
@@ -6933,6 +7043,22 @@ msgstr "অ্যানিমেশন ধীর করুন ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "আরও ছোট"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "নিচের মার্জিন কমান"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "বাঁ দিকের মার্জিন কমান"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "ডান দিকের মার্জিন কমান"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "উপরের মার্জিন কমান"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "ধাপ বদলেছে। আবার পর্যালোচন
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "এখনও চলছে"
@@ -7827,6 +7954,11 @@ msgstr "অনেকবার চেষ্টা করা হয়েছে।
 msgid "Too many requests. Try again later."
 msgstr "অনেক অনুরোধ. পরে আবার চেষ্টা করুন."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "উপরে"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "আবেদনে ট্র্যাক করুন"
@@ -8324,6 +8456,10 @@ msgstr "প্রতি সপ্তাহে"
 msgid "Welcome, {0}."
 msgstr "স্বাগতম, {0}।"
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "ভালো গেছে"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "একটি পার্সার যা পড়ে"
@@ -8561,6 +8697,10 @@ msgstr "আপনার জীবনবৃত্তান্ত অনুযা�
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "সহকারীকে উত্তর দিয়েছেন · আজ"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "কিছু পাঠানোর আগে প্রতিটি অনুরোধ আপনি অনুমোদন করেন"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

@@ -1060,6 +1060,18 @@ msgstr "ஏற்கெனவே கணக்கு உள்ளதா?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "ஏற்கனவே கண்காணிப்பில் உள்ளது: {1}-இல் {0}. அதைத் திறக்கவும், அல்லது அதன் அறிவிப்பு விவரங்களை மட்டும் புதுப்பிக்கவும்."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "எப்போதும் அனுமதி"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“எப்போதும் அனுமதி” இயக்கத்தில் உள்ளது, எனவே இந்த இணைப்புக்கான பெரும்பாலான கோரிக்கைகள் மீண்டும் கேட்காது. புதிய இணையம் அல்லது குரல் சேவைகளும் அட்டவணைகளும் இணைப்புச் சோதனைகளும் தொடர்ந்து கேட்கும்."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "எப்போதும் கேட்கும்"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "உட்பொதிக்கப்பட்ட எழுத்துருவைப் படிக்க முடியவில்லை."
@@ -1220,6 +1232,10 @@ msgstr "இந்தச் சுயவிவரம் பற்றிக் க
 msgid "Ask about your next career step…"
 msgstr "உங்கள் அடுத்த தொழில் படி பற்றிக் கேளுங்கள்…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "AI-க்கு அனுப்பும் முன் கேட்கும்"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "முதலில் கேட்கும்"
@@ -1243,6 +1259,14 @@ msgstr "இணைப்பை அனுப்பியவரிடம் ஒர�
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "இணைப்பு மாறினால் மீண்டும் கேட்கும்"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "ஒவ்வொரு வகைத் தரவுக்கும் இணைப்புக்கும் ஒருமுறை கேட்கும், இணைப்பு மாறினால் மீண்டும் கேட்கும்"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "ஒவ்வொரு புதிய அல்லது மாறிய இணைப்புக்கும் ஒருமுறை கேட்கும். அட்டவணைகளும் இணைப்புச் சோதனைகளும் தொடர்ந்து கேட்கும்."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "தடித்த"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "போனஸ்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "கீழ்"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "நிறுவனம்"
 msgid "Company brief"
 msgstr "நிறுவனச் சுருக்கம்"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "நிறுவனத்தின் விளக்கம்"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "உங்கள் மற்ற ஆஃபர்களுடன் ஒப்பிடுங்கள்"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "உங்கள் தரவை ஏற்றுமதி செய்ய முடியவில்லை. மீண்டும் முயற்சிக்கவும்."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "இதை முடிக்க முடியவில்லை. மீண்டும் முயலவும்."
 
@@ -2525,6 +2559,14 @@ msgstr "தரவுப் பகிர்வு ரத்துசெய்ய�
 msgid "Date"
 msgstr "தேதி"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "தேதி வடிவம்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "தேதி வடிவம் மாற்றப்பட்டது"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "உருவாக்குநர்"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Northwind Labs இல் அணுகல்தன்மைத் தணிக்கையை வழிநடத்தினீர்களா?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "எடுபடவில்லை"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "முடிக்கவும்"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily அல்லது Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "முதல் முறை மட்டும்"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "பக்கத்திலிருந்து மறை"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "கடவுச்சொல்லை மறை"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "சம்பளத்தை மறை"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "மொழிகள்"
 msgid "Larger"
 msgstr "பெரியது"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "கீழ் விளிம்பை அதிகரிக்கவும்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "இடது விளிம்பை அதிகரிக்கவும்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "வலது விளிம்பை அதிகரிக்கவும்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "மேல் விளிம்பை அதிகரிக்கவும்"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4054,6 +4124,11 @@ msgstr "அசல் தலைப்பைப் பயன்படுத்த 
 #: src/features/builder/design/LayoutScreen.tsx
 msgid "Left"
 msgstr "விட்டு"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "இடது"
 
 #: src/features/applications/InterviewSheet.tsx
 #: src/features/builder/menu/menu-screen.tsx
@@ -4370,6 +4445,10 @@ msgstr "செய்திகள்"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "குறைந்தபட்ச அடிப்படைச் சம்பளம்"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "கலவையானது"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "இன்னும் திறக்கப்படவில்லை"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "இடைநிறுத்தப்படவில்லை"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "மதிப்பாய்வு செய்யப்படவில்லை. இணைக்கப்பட்ட செயலி இதைச் சேமித்தது, எதுவும் உங்கள் அறிவுத் தளத்துடன் ஒப்பிடப்படவில்லை."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "உரையாடலைப் படிக்கிறது"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "AI இல்லாமல் படிக்க முடியுமா என்பதை உறுதிப்படுத்த முடியவில்லை. மீண்டும் முயலவும், சேவையகத்தைப் புதுப்பிக்கவும் அல்லது விவரங்களை நீங்களே உள்ளிடவும்."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "உங்கள் பதிலைப் படிக்கிறது"
@@ -6219,6 +6303,10 @@ msgstr "ரெஸ்யூம்"
 msgid "Resume + letter · 2 files"
 msgstr "சுயவிவரம் + கடிதம் · 2 கோப்புகள்"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "சுயவிவரமும் கடிதமும் அனுப்பப்பட்டன"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "சுயவிவரம் மாறிவிட்டது. பரி
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "சுயவிவரத்தின் மொழி"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "சுயவிவரம் அனுப்பப்பட்டது"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "இந்தச் சாவியை ரத்து செய்யவ
 msgid "Right"
 msgstr "சரி"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "வலது"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "இந்தச் சேவையகத்தின் இணையத�
 msgid "Rust"
 msgstr "துருச் சிவப்பு"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "{label} க்கு அனுப்பவா?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "அறிவிப்பையும் சுயவிவரத்தையும் {0} க்கு அனுப்பும்; கட்டணம் இருக்கலாம்"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "அனுப்பப்பட்டது"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "முன்பு அனுப்பப்பட்டது"
@@ -6689,6 +6791,10 @@ msgstr "சேவையகம் மாற்றப்பட்டது."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "சேவையகம்: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "ஒவ்வொரு பக்கத்தையும் அமைக்கவும்"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "கடவுச்சொல்லைக் காட்டு"
 msgid "Show photo"
 msgstr "புகைப்படத்தைக் காட்டு"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "சம்பளத்தைக் காட்டு"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "பிரிவைக் காட்டவும்"
@@ -6933,6 +7043,22 @@ msgstr "மெதுவான அசைவூட்டங்கள் ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "சிறியது"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "கீழ் விளிம்பைக் குறைக்கவும்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "இடது விளிம்பைக் குறைக்கவும்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "வலது விளிம்பைக் குறைக்கவும்"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "மேல் விளிம்பைக் குறைக்கவும்"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "படி மாறிவிட்டது. மீண்டும் �
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "இன்னும் பணியில் உள்ளது"
@@ -7827,6 +7954,11 @@ msgstr "மிக அதிக முயற்சிகள். சிறித�
 msgid "Too many requests. Try again later."
 msgstr "பல கோரிக்கைகள். பிறகு முயற்சிக்கவும்."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "மேல்"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "விண்ணப்பங்களில் கண்காணி"
@@ -8324,6 +8456,10 @@ msgstr "வாரந்தோறும்"
 msgid "Welcome, {0}."
 msgstr "வரவேற்கிறோம், {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "நன்றாக நடந்தது"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "ஒரு பார்சர் என்ன படிக்கிறது"
@@ -8562,6 +8698,10 @@ msgstr "உங்கள் ரெஸ்யூம் பரிந்துரை�
 msgid "You answered the assistant · today"
 msgstr "உதவியாளருக்குப் பதிலளித்தீர்கள் · இன்று"
 
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "எதுவும் அனுப்பப்படும் முன் ஒவ்வொரு கோரிக்கையையும் நீங்கள் அங்கீகரிக்கிறீர்கள்"
+
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."
 msgstr "அமைப்புகள் › கணக்கு › இணைக்கப்பட்ட செயலிகள் வழியாக எப்போது வேண்டுமானாலும் துண்டிக்கலாம்."
@@ -8714,7 +8854,7 @@ msgstr "நீங்கள் தேர்ந்தெடுத்த அம்�
 
 #: src/features/settings/first-send.ts
 msgid "your resume and facts"
-msgstr "உங்கள் சுயவிவரமும் தகவல்களும்"
+msgstr "உங்கள் ரெஸ்யூமும் தகவல்களும்"
 
 #: src/features/settings/first-send.ts
 msgid "Your resume and saved facts"

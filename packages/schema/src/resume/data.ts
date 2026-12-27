@@ -1,6 +1,6 @@
 import z from "zod";
 import { templateSchema } from "../templates";
-import { dateFormatSchema, resumeDatesSchema, syncResumeDates, upgradeResumeDates } from "./dates";
+import { dateFormatOf, dateFormatSchema, resumeDatesSchema, syncResumeDates, upgradeResumeDates } from "./dates";
 import { semanticStylesheetSchema } from "./stylesheet";
 
 /** The longest stylesheet the web page takes from its author. */
@@ -18,14 +18,64 @@ export const withWebPageCss = (data: ResumeData): ResumeData => ({
 /** The longest download file name the author can save, without its ending. */
 export const EXPORT_FILE_NAME_MAX_LENGTH = 200;
 
+const experienceItems = (data: ResumeData): ExperienceItem[] => [
+	...data.sections.experience.items,
+	...data.customSections.flatMap((section) =>
+		section.type === "experience" ? (section.items as ExperienceItem[]) : [],
+	),
+];
+
+/** Copies the saved company descriptions onto entries sent without the field, matched by entry id. */
+export function keepCompanyDescriptions(data: ResumeData, saved: ResumeData): void {
+	const descriptions = new Map(experienceItems(saved).map((item) => [item.id, item.companyDescription]));
+	for (const item of experienceItems(data)) item.companyDescription ??= descriptions.get(item.id) ?? "";
+}
+
 /**
- * The data with the fields that apps built before them drop always present: `metadata.web.css` and
- * `metadata.fileName`, empty when there is none. Current clients save through this, so the server can tell a save
- * from an older app (field missing: keep the saved value) from one that clears it (empty string).
+ * Keeps compact dates (03/22) when numeric dates are sent without `shortYear`, and prints the date text to match.
+ * Only `true` with numeric dates is stored, so resumes that don't use it are saved as before.
+ */
+export function keepShortYear(data: ResumeData, saved: ResumeData): void {
+	const { page } = data.metadata;
+	if (
+		page.shortYear === undefined &&
+		page.dateFormat === "numeric" &&
+		dateFormatOf(saved.metadata.page) === "compact"
+	) {
+		page.shortYear = true;
+		syncResumeDates(data);
+	}
+	if (dateFormatOf(page) !== "compact") delete page.shortYear;
+}
+
+const withCompanyDescription = <T extends { items: unknown[] }>(section: T): T => ({
+	...section,
+	items: (section.items as ExperienceItem[]).map((item) => ({
+		...item,
+		companyDescription: item.companyDescription ?? "",
+	})),
+});
+
+/**
+ * The data with the fields that apps built before them drop always present: `metadata.web.css`,
+ * `metadata.fileName` and each experience entry's `companyDescription`, empty when there is none, and
+ * `metadata.page.shortYear`, false when off. Current clients save through this, so the server can tell a save
+ * from an older app (field missing: keep the saved value) from one that clears it (empty string or false).
  */
 export const withSavedMetadata = (data: ResumeData): ResumeData => {
 	const withCss = withWebPageCss(data);
-	return { ...withCss, metadata: { ...withCss.metadata, fileName: withCss.metadata.fileName ?? "" } };
+	return {
+		...withCss,
+		sections: { ...withCss.sections, experience: withCompanyDescription(withCss.sections.experience) },
+		customSections: withCss.customSections.map((section) =>
+			section.type === "experience" ? withCompanyDescription(section) : section,
+		),
+		metadata: {
+			...withCss.metadata,
+			page: { ...withCss.metadata.page, shortYear: withCss.metadata.page.shortYear ?? false },
+			fileName: withCss.metadata.fileName ?? "",
+		},
+	};
 };
 
 const iconSchema = z
@@ -219,6 +269,13 @@ export const experienceItemSchema = baseItemSchema.extend({
 	company: z
 		.string()
 		.describe("The name of the company or organization. Empty while the entry is a draft, which isn't printed."),
+	companyDescription: z
+		.string()
+		.optional()
+		.catch(undefined)
+		.describe(
+			"A short line about what the company or organization does, printed under its name. A save without this field keeps the saved line; an empty string clears it.",
+		),
 	position: z
 		.string()
 		.describe(
@@ -564,11 +621,39 @@ export const layoutSchema = z.object({
 	pages: z.array(pageLayoutSchema).describe("The pages to display in the layout."),
 });
 
+const pageSideMarginSchema = z.number().min(0).max(100).optional().catch(undefined);
+
 export const pageSchema = z.object({
 	gapX: z.number().min(0).describe("The horizontal gap between the sections of the page, defined in points (pt)."),
 	gapY: z.number().min(0).describe("The vertical gap between the sections of the page, defined in points (pt)."),
-	marginX: z.number().min(0).max(100).catch(14).describe("The horizontal margin of the page, defined in points (pt)."),
-	marginY: z.number().min(0).max(100).catch(12).describe("The vertical margin of the page, defined in points (pt)."),
+	marginX: z
+		.number()
+		.min(0)
+		.max(100)
+		.catch(14)
+		.describe(
+			"The horizontal margin of the page, defined in points (pt). marginLeft and marginRight override it when set.",
+		),
+	marginY: z
+		.number()
+		.min(0)
+		.max(100)
+		.catch(12)
+		.describe(
+			"The vertical margin of the page, defined in points (pt). marginTop and marginBottom override it when set.",
+		),
+	marginTop: pageSideMarginSchema.describe(
+		"The top margin of the page, defined in points (pt). When missing, the vertical margin (marginY) applies.",
+	),
+	marginRight: pageSideMarginSchema.describe(
+		"The right margin of the page, defined in points (pt). When missing, the horizontal margin (marginX) applies.",
+	),
+	marginBottom: pageSideMarginSchema.describe(
+		"The bottom margin of the page, defined in points (pt). When missing, the vertical margin (marginY) applies.",
+	),
+	marginLeft: pageSideMarginSchema.describe(
+		"The left margin of the page, defined in points (pt). When missing, the horizontal margin (marginX) applies.",
+	),
 	format: z
 		.enum(["a4", "letter", "free-form"])
 		.describe("The format of the page. Can be 'a4', 'letter', or 'free-form'.")
@@ -589,7 +674,47 @@ export const pageSchema = z.object({
 		.boolean()
 		.describe("Whether to hide the section heading icons displayed before section titles.")
 		.catch(true),
+	// Last, where withSavedMetadata adds it when missing: mobile compares drafts as text, so key order matters.
+	shortYear: z
+		.boolean()
+		.optional()
+		.catch(undefined)
+		.describe(
+			"Whether 'numeric' dates print a two-digit year: 03/22 instead of 03/2022. Year-only dates keep four digits, and other date formats ignore it. A save with 'numeric' dates and without this field keeps the saved choice; false turns it off.",
+		),
 });
+
+export type PageMargins = { top: number; right: number; bottom: number; left: number };
+
+type PageMarginFields = Pick<
+	z.infer<typeof pageSchema>,
+	"marginX" | "marginY" | "marginTop" | "marginRight" | "marginBottom" | "marginLeft"
+>;
+
+/** Resumes saved before per-side margins have only marginX and marginY; read the page margins through this. */
+export const pageMarginsOf = (page: PageMarginFields): PageMargins => ({
+	top: page.marginTop ?? page.marginY,
+	right: page.marginRight ?? page.marginX,
+	bottom: page.marginBottom ?? page.marginY,
+	left: page.marginLeft ?? page.marginX,
+});
+
+/**
+ * Writes the page margins. Equal opposite sides are stored as marginX and marginY alone; otherwise each side is stored
+ * and marginX and marginY keep their averages, so clients that predate per-side margins still render close margins.
+ */
+export function setPageMargins(page: PageMarginFields, { top, right, bottom, left }: PageMargins) {
+	page.marginX = (left + right) / 2;
+	page.marginY = (top + bottom) / 2;
+	if (top === bottom && left === right) {
+		delete page.marginTop;
+		delete page.marginRight;
+		delete page.marginBottom;
+		delete page.marginLeft;
+		return;
+	}
+	Object.assign(page, { marginTop: top, marginRight: right, marginBottom: bottom, marginLeft: left });
+}
 
 export const levelDesignSchema = z.object({
 	icon: iconSchema,
@@ -876,6 +1001,7 @@ export const parseResumeData = (data: unknown): ResumeData => {
 	parsed.summary.showHeading ??= true;
 	for (const section of Object.values(parsed.sections)) section.showHeading ??= true;
 	for (const section of parsed.customSections) section.showHeading ??= true;
+	for (const item of experienceItems(parsed)) item.companyDescription ??= "";
 	upgradeResumeDates(parsed);
 	syncResumeDates(parsed);
 	return parsed;

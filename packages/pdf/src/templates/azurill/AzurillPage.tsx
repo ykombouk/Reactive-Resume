@@ -14,7 +14,7 @@ import { useRenderedSectionIds, useResolvedNode } from "../../semantic/context";
 import { semanticNodeKeys } from "../../semantic/node-keys";
 import { TemplateProvider } from "../shared/context";
 import { filterSections } from "../shared/filtering";
-import { getTemplateMetrics } from "../shared/metrics";
+import { getTemplateMetrics, horizontalPadding, verticalPadding } from "../shared/metrics";
 import { SemanticRegionView } from "../shared/primitives";
 import { Section } from "../shared/sections";
 import { composeStyles, headerNameLineHeight, resolvePlacementColor } from "../shared/styles";
@@ -128,8 +128,8 @@ const useAzurillTemplate = (): AzurillTemplate => {
 				flexDirection: "column",
 				rowGap: metrics.headerGap,
 				columnGap: metrics.columnGap,
-				paddingHorizontal: metrics.page.paddingHorizontal,
-				paddingVertical: metrics.page.paddingVertical,
+				...horizontalPadding(metrics.page),
+				...verticalPadding(metrics.page),
 			},
 			sectionHeading: {
 				color: primary,
@@ -146,10 +146,12 @@ const useAzurillTemplate = (): AzurillTemplate => {
 				rowGap: metrics.gapY(0.5),
 			},
 			headerTitle: {
+				width: "100%",
 				alignItems: "center",
 				textAlign: "center",
 			},
 			headerIdentity: {
+				width: "100%",
 				alignItems: "center",
 				textAlign: "center",
 				rowGap: metrics.gapY(0.35),

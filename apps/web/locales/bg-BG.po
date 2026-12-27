@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "Задава и междуредието на основния текс�
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "Показва също иконите за умения, профили и интереси."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "Винаги да се разрешава"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "„Винаги да се разрешава“ е включено, затова повечето заявки към тази връзка няма да питат отново. Новите уеб или гласови услуги, графиците и тестовете на връзката пак питат."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "Винаги да пита"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "Винаги тъмно"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "Приложено"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "Подадена · {0}"
@@ -3777,6 +3789,10 @@ msgstr "Питайте за търсенето си или споделете п
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "Питайте каквото искате за тази работа. Коучът чете обявата, бележките ви и това, което сте изпратили, и вижда, че сте в раздела {tabName}."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "Питане преди изпращане към ИИ"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "Попитайте и двете"
@@ -3838,6 +3854,10 @@ msgstr "Попитайте или опишете промяна..."
 msgid "Asked and <0>answered.</0>"
 msgstr "Попитан и <0>отговорен.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "Пита отново, ако връзката се промени"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "пита за причина всеки път"
@@ -3845,6 +3865,14 @@ msgstr "пита за причина всеки път"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "Иска пример за работата ви по онбординга."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Пита веднъж за всеки вид данни и връзка и отново, ако връзката се промени"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Пита веднъж за всяка нова или променена връзка. Графиците и тестовете на връзката пак питат."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "И двете не са задължителни. Оставете ед�
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "И двете не са задължителни. Избраното се пази така, както е изпратено, и никога не се променя; черновите ви остават редактируеми."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Долу"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "Навигационна пътека"
@@ -4746,6 +4779,10 @@ msgstr "Графиките се появяват тук, след като из�
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "Чат"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "разговори"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "Компания"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "Компания и дати отгоре, останалото отдолу"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "Описание на компанията"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "Отговаря ли тази оферта на това, което и
 msgid "Domain connected"
 msgstr "Домейнът е свързан"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "Да не се пита отново за {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "Име на файла"
 msgid "file read"
 msgstr "четене на файла"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "файлове"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "Файловете могат да бъдат до 25 MB."
@@ -8977,6 +9027,10 @@ msgstr "Фински"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "Първо изпълнение"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "Само първия път"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11189,6 +11243,11 @@ msgstr "Ръководих проучването за редизайна на �
 #: src/features/resume/editor/design/sidebar-panel.tsx
 msgid "Left"
 msgstr "наляво"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Left"
+msgstr "Ляво"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Left and right"
@@ -13480,9 +13539,18 @@ msgstr "Не е записано"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "Все още не е записано. Оставете празно, докато не можете да го подкрепите."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "Не е прегледано"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "Все още не е прегледано · не може да бъде включено"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Не е прегледано. Това е запазено от свързано приложение и нищо не е сравнено с вашите Знания."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "Термини от обявата във вашето резюме"
 msgid "Posting text"
 msgstr "Текст на обявата"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "обяви"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "Записът спря при лимита от 2 минути. Изг�
 msgid "Recording time"
 msgstr "Време на записа"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "записи"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "Запазете главните букви за кратки заглавия. Те забавят четенето и могат да провалят търсене с чувствителност към регистъра."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "Нулиране"
 
@@ -17077,6 +17154,11 @@ msgstr "Отменено „{name}“. Приложенията, които го
 msgid "Right"
 msgstr "вярно"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Дясно"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "В момента"
@@ -17235,6 +17317,7 @@ msgstr "С"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "Заплата"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "Същата дължина"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "Еднакви от срещуположните страни"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "Изпратен {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "Изпратено отново. Може да отнеме минута да пристигне."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "Изпратено по-рано"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "Изпратен на {sentOn} и заключен. Отключете го, за да го преименувате, етикетирате, свържете отново или преместите в кошчето."
@@ -18271,6 +18362,10 @@ msgstr "Задайте парола, за да включите потвържд
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "Зададено от вас"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "Задаване за всяка страна"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "Показване на разрешенията"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "Показване на снимката"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "Показване на заплатата"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "Започва сега"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "Започва само за четене. Вие избирате името, достъпа и изтичането му."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "Започва само с първата ви целева позиция и първото ви място. За да търсите останалите, редактирайте това или добавете друг график."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "Твърде много опити. Изчакайте малко и о�
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "Твърде много заявки. Опитайте отново по-късно."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Горе"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "Вие отговорихте: {answer}"
 msgid "You applied to {0} before."
 msgstr "Вече сте кандидатствали в {0}."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Одобрявате всяка заявка, преди нещо да бъде изпратено"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "Можете да прекъснете връзката по всяко време в Настройки › Разработчици."
@@ -23829,6 +23941,10 @@ msgstr "Вашите изисквания, проверени за всяка о
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "вашето резюме"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "вашата автобиография и факти"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

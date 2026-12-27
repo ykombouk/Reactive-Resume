@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "Setează și înălțimea rândului din corp, acum {0}"
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "Afișează, de asemenea, pictogramele despre competențe, profiluri și interese."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "Permite întotdeauna"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "„Permite întotdeauna” este activat, așa că majoritatea cererilor către această conexiune nu vor mai întreba. Serviciile web sau vocale noi, programările și testele de conexiune întreabă în continuare."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "Întreabă întotdeauna"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "Mereu întunecat"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "Aplicat"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "Candidatură trimisă · {0}"
@@ -3777,6 +3789,10 @@ msgstr "Întrebați despre căutarea dvs. sau aduceți o realizare pe care dori�
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "Întrebați orice despre acest loc de muncă. Coach-ul citește anunțul, notițele dvs. și ce ați trimis și poate vedea că sunteți în fila {tabName}."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "Întreabă înainte de trimiterea către AI"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "Întrebați-le pe amândouă"
@@ -3838,6 +3854,10 @@ msgstr "Întrebați sau descrieți o schimbare..."
 msgid "Asked and <0>answered.</0>"
 msgstr "Întrebat și <0>răspuns.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "Întreabă din nou dacă se schimbă conexiunea"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "cere un motiv de fiecare dată"
@@ -3845,6 +3865,14 @@ msgstr "cere un motiv de fiecare dată"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "Cere un exemplu din munca dvs. de onboarding."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Întreabă o dată pentru fiecare tip de date și conexiune și din nou dacă se schimbă conexiunea"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Întreabă o dată pentru fiecare conexiune nouă sau modificată. Programările și testele de conexiune întreabă în continuare."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "Ambele sunt opționale. Lăsați unul neselectat dacă nu l-ați trimis.
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "Ambele sunt opționale. Ce alegeți este păstrat așa cum a fost trimis și nu se schimbă niciodată; ciornele rămân editabile."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Jos"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "Navigare"
@@ -4746,6 +4779,10 @@ msgstr "Graficele apar aici după ce ați trimis 3 candidaturi."
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "Chat"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "conversații"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "Companie"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "Compania și datele sus, restul dedesubt"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "Descrierea companiei"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "Corespunde această ofertă cu ce îmi doresc?"
 msgid "Domain connected"
 msgstr "Domeniu conectat"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "Nu mai întreba pentru {0}"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "Nume de fișier"
 msgid "file read"
 msgstr "fișier citit"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "fișiere"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "Fișierele pot avea cel mult 25 MB."
@@ -8977,6 +9027,10 @@ msgstr "Finlandeză"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "Prima rulare"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "Doar prima dată"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11187,6 +11241,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "Am condus cercetarea pentru reproiectarea onboardingului; activarea a crescut de la 31% la 44%."
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "Stânga"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Stânga"
 
@@ -13480,9 +13539,18 @@ msgstr "Neînregistrat"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "Încă neînregistrat. Lăsați necompletat până îl puteți susține."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "Nerevizuit"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "Încă nerevizuit · nu poate fi inclus"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Nerevizuit. O aplicație conectată a salvat acest conținut și nimic nu a fost comparat cu Cunoștințele dvs."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "Termeni din anunț în CV-ul dvs."
 msgid "Posting text"
 msgstr "Textul anunțului"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "anunțuri"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "Înregistrarea s-a oprit la limita de 2 minute. Se transcrie ce ați spu
 msgid "Recording time"
 msgstr "Timp de înregistrare"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "înregistrări"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "Rezervați majusculele pentru titluri scurte. Acestea încetinesc citirea și pot afecta căutările sensibile la majuscule și minuscule."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "Resetați"
 
@@ -17077,6 +17154,11 @@ msgstr "Revocat „{name}”. Aplicațiile care îl folosesc nu mai funcționeaz
 msgid "Right"
 msgstr "Corect"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Dreapta"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "Chiar acum"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "Salariu"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "Aceeași lungime"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "La fel pe laturile opuse"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "Trimis {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "Trimis din nou. Poate dura un minut până ajunge."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "Trimis anterior"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "Trimis pe {sentOn} și blocat. Deblocați-l pentru a-l redenumi, eticheta, reasocia sau muta în Coșul de gunoi."
@@ -18271,6 +18362,10 @@ msgstr "Setați o parolă pentru a activa verificarea în doi pași."
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "Setat de dvs."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "Setează fiecare latură"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "Afișați permisiunile"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "Afișează fotografia"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "Afișează salariul"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "Începe acum"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "Pornește doar cu citire. Alegeți numele, accesul și expirarea."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "Pornește doar de la primul post vizat și primul loc. Pentru a le căuta pe celelalte, editați acest câmp sau adăugați altă programare."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "Prea multe încercări. Așteaptă puțin și reîncearcă."
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "Prea multe cereri. Încercați din nou mai târziu."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Sus"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "Ai răspuns: {answer}"
 msgid "You applied to {0} before."
 msgstr "Ați mai candidat la {0}."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Aprobi fiecare solicitare înainte să fie trimis ceva"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "O puteți deconecta oricând din Setări › Dezvoltator."
@@ -23829,6 +23941,10 @@ msgstr "Cerințele dvs., verificate pentru fiecare ofertă"
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "CV-ul tău"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "CV-ul și faptele tale"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

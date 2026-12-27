@@ -1060,6 +1060,18 @@ msgstr "Already have an account?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Already tracked: {0} at {1}. Open it or update only its posting details."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Always allow"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Always ask"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "An embedded font could not be read."
@@ -1220,6 +1232,10 @@ msgstr "Ask about this resume…"
 msgid "Ask about your next career step…"
 msgstr "Ask about your next career step…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Ask before sending to AI"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Ask first"
@@ -1243,6 +1259,14 @@ msgstr "Ask the person who sent it for a new link. Comments you left are still w
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Asks again if the connection changes"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Asks once for each kind of data and connection, and again if the connection changes"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Asks once for each new or changed connection. Schedules and connection tests still ask."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Bold"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Bottom"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Company"
 msgid "Company brief"
 msgstr "Company brief"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Company description"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Compare it with your other offers"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Couldn't export your data. Try again."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Couldn't finish this. Try again."
 
@@ -2525,6 +2559,14 @@ msgstr "Data sharing canceled. Nothing was sent to the AI provider."
 msgid "Date"
 msgstr "Date"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Date format"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Date format changed"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Developer"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Did you lead the accessibility audit at Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Didn't land"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Finish"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily or Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "First time only"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Hide from page"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Hide password"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Hide salary"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Languages"
 msgid "Larger"
 msgstr "Larger"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Larger bottom margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Larger left margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Larger right margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Larger top margin"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Leave it empty to use the original title."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Left"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Left"
 
@@ -4370,6 +4445,10 @@ msgstr "Messages"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Minimum base salary"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Mixed"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "not opened yet"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Not paused"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Reading the thread"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Reading your answer"
@@ -6219,6 +6303,10 @@ msgstr "Resume"
 msgid "Resume + letter · 2 files"
 msgstr "Resume + letter · 2 files"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "Resume and letter sent"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "Resume changed. Review the proposals again."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Resume language"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "Resume sent"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Revoke this key?"
 msgid "Right"
 msgstr "Right"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Right"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Runs with this server's web-search connection"
 msgid "Rust"
 msgstr "Rust"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Send to {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Sends the posting and resume to {0}, which may charge"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Sent"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Sent before"
@@ -6689,6 +6791,10 @@ msgstr "Server changed."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Server: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Set each side"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Show password"
 msgid "Show photo"
 msgstr "Show photo"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Show salary"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Show section"
@@ -6933,6 +7043,22 @@ msgstr "Slow animations ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Smaller"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Smaller bottom margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Smaller left margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Smaller right margin"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Smaller top margin"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Step changed. Review again."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Still working"
@@ -7827,6 +7954,11 @@ msgstr "Too many attempts. Wait a moment, then try again."
 msgid "Too many requests. Try again later."
 msgstr "Too many requests. Try again later."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Top"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Track in Applications"
@@ -8324,6 +8456,10 @@ msgstr "Weekly"
 msgid "Welcome, {0}."
 msgstr "Welcome, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Went well"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "What a parser reads"
@@ -8561,6 +8697,10 @@ msgstr "You already have every role your resume suggests."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "You answered the assistant · today"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "You approve every request before anything is sent"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

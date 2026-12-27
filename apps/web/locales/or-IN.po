@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "ବଡିର ଲାଇନ୍ ଉଚ୍ଚତା ମଧ୍ୟ ସେଟ�
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "କ skills ଶଳ, ପ୍ରୋଫାଇଲ୍ ଏବଂ ଆଗ୍ରହ ଉପରେ ଆଇକନ୍ ଗୁଡିକ ମଧ୍ୟ ଦେଖାଏ |"
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "ସର୍ବଦା ଅନୁମତି ଦିଅନ୍ତୁ"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“ସର୍ବଦା ଅନୁମତି ଦିଅନ୍ତୁ” ଚାଲୁ ଅଛି, ତେଣୁ ଏହି ସଂଯୋଗକୁ ଯାଉଥିବା ଅଧିକାଂଶ ଅନୁରୋଧ ଆଉ ପଚାରିବ ନାହିଁ। ନୂଆ ୱେବ୍ କିମ୍ବା ଭଏସ୍ ସେବା, ସୂଚୀ ଓ ସଂଯୋଗ ପରୀକ୍ଷା ତଥାପି ପଚାରନ୍ତି।"
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "ସର୍ବଦା ପଚାରନ୍ତୁ"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "ସର୍ବଦା ଗାଢ଼"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "ପ୍ରୟୋଗ ହୋଇଛି"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "ଆବେଦନ କରାଗଲା · {0}"
@@ -3777,6 +3789,10 @@ msgstr "ଆପଣଙ୍କ ଖୋଜା ବିଷୟରେ ପଚାରନ୍ତ
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "ଏହି ଚାକିରି ବିଷୟରେ ଯାହା ବି ପଚାରନ୍ତୁ। କୋଚ୍ ବିଜ୍ଞାପନ, ଆପଣଙ୍କ ଟିପ୍ପଣୀ ଏବଂ ଆପଣ ଯାହା ପଠାଇଛନ୍ତି ତାହା ପଢ଼ନ୍ତି, ଏବଂ ଆପଣ {tabName} ଟ୍ୟାବ୍‌ରେ ଅଛନ୍ତି ତାହା ଦେଖିପାରନ୍ତି।"
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "AI କୁ ପଠାଇବା ପୂର୍ବରୁ ପଚାରନ୍ତୁ"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "ଉଭୟଙ୍କୁ ପଚାରନ୍ତୁ"
@@ -3838,6 +3854,10 @@ msgstr "ଏକ ପରିବର୍ତ୍ତନ ପଚାର, କିମ୍ବା �
 msgid "Asked and <0>answered.</0>"
 msgstr "ପ୍ରଶ୍ନ ପଚାରିଲେ, <0>ଉତ୍ତର ମିଳିଲା।</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "ସଂଯୋଗ ବଦଳିଲେ ପୁଣି ପଚାରେ"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "ପ୍ରତ୍ୟେକ ଥର କାରଣ ପଚାରେ"
@@ -3845,6 +3865,14 @@ msgstr "ପ୍ରତ୍ୟେକ ଥର କାରଣ ପଚାରେ"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "ଆପଣଙ୍କ ଅନବୋର୍ଡିଂ କାମର ଏକ ଉଦାହରଣ ମାଗୁଛନ୍ତି।"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "ପ୍ରତ୍ୟେକ ପ୍ରକାର ତଥ୍ୟ ଓ ସଂଯୋଗ ପାଇଁ ଥରେ ପଚାରେ, ସଂଯୋଗ ବଦଳିଲେ ପୁଣି ପଚାରେ"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "ପ୍ରତ୍ୟେକ ନୂଆ କିମ୍ବା ବଦଳିଥିବା ସଂଯୋଗ ପାଇଁ ଥରେ ପଚାରେ। ସୂଚୀ ଓ ସଂଯୋଗ ପରୀକ୍ଷା ତଥାପି ପଚାରନ୍ତି।"
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "ଦୁଇଟି ଇଚ୍ଛାଧୀନ। ପଠାଇନଥିଲେ 
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "ଦୁଇଟି ଇଚ୍ଛାଧୀନ। ଆପଣ ବାଛିଥିବା ଯେମିତି ପଠାଯାଇଥିଲା ସେମିତି ରହେ ଓ କେବେ ବଦଳେ ନାହିଁ; ଆପଣଙ୍କ ଡ୍ରାଫ୍ଟ ସମ୍ପାଦନଯୋଗ୍ୟ ରହେ।"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "ତଳ"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "ବ୍ରେଡକ୍ରମ୍ବ"
@@ -4745,6 +4778,10 @@ msgstr "ଆପଣ 3ଟି ଆବେଦନ ପଠାଇବା ପରେ ଚାର
 
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
+msgstr "ଚାଟ୍"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
 msgstr "ଚାଟ୍"
 
 #. Homepage scene title, one word followed by a full stop
@@ -5425,6 +5462,10 @@ msgstr "କମ୍ପାନୀ"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "କମ୍ପାନୀ ଓ ତାରିଖ ଉପରେ, ବାକି ତଳେ"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "କମ୍ପାନୀର ବର୍ଣ୍ଣନା"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "ଏହି ଅଫର୍ ମୋର ଇଚ୍ଛା ପୂରଣ କରୁ�
 msgid "Domain connected"
 msgstr "ଡୋମେନ୍ ସଂଯୁକ୍ତ ହେଲା"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "{0} ପାଇଁ ପୁଣି ପଚାରନ୍ତୁ ନାହିଁ"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "ଫାଇଲ୍ ନାମ"
 msgid "file read"
 msgstr "ଫାଇଲ୍ ପ read ଼ନ୍ତୁ |"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "ଫାଇଲ୍"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "ଫାଇଲ୍ 25 MB ପର୍ଯ୍ୟନ୍ତ ହୋଇପାରେ।"
@@ -8977,6 +9027,10 @@ msgstr "ଫିନିଶ୍"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "ପ୍ରଥମ ଚାଲନ"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "କେବଳ ପ୍ରଥମ ଥର"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11188,6 +11242,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "ଅନବୋର୍ଡିଂ ରିଡିଜାଇନ୍ ପାଇଁ ଗବେଷଣାର ନେତୃତ୍ୱ ନେଲି; ଆକ୍ଟିଭେସନ୍ 31%ରୁ 44%କୁ ବଢ଼ିଲା।"
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "ବାମ"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "ବାମ"
 
@@ -13481,9 +13540,18 @@ msgstr "ରେକର୍ଡ ହୋଇନାହିଁ"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "ଏପର୍ଯ୍ୟନ୍ତ ରେକର୍ଡ ହୋଇନାହିଁ। ଆପଣ ସମର୍ଥନ କରିପାରିବା ପର୍ଯ୍ୟନ୍ତ ଏହାକୁ ଖାଲି ରଖନ୍ତୁ।"
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "ସମୀକ୍ଷା ହୋଇନାହିଁ"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "ଏପର୍ଯ୍ୟନ୍ତ ସମୀକ୍ଷା ହୋଇନାହିଁ · ଅନ୍ତର୍ଭୁକ୍ତ ହୋଇପାରିବ ନାହିଁ"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "ସମୀକ୍ଷା ହୋଇନାହିଁ। ଏକ ସଂଯୁକ୍ତ ଆପ୍ ଏହାକୁ ସେଭ୍ କରିଛି, ଏବଂ କିଛି ମଧ୍ୟ ଆପଣଙ୍କ ଜ୍ଞାନ ସହିତ ତୁଳନା କରାଯାଇନାହିଁ।"
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15045,6 +15113,10 @@ msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେରେ ଚାକିରି ବ
 msgid "Posting text"
 msgstr "ଚାକିରି ବିଜ୍ଞାପନ ପାଠ"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "ବିଜ୍ଞାପନ"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16007,6 +16079,10 @@ msgstr "2 ମିନିଟ୍ ସୀମାରେ ରେକର୍ଡିଂ ବନ�
 msgid "Recording time"
 msgstr "ରେକର୍ଡିଂ ସମୟ"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "ରେକର୍ଡିଂ"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16620,6 +16696,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "ଛୋଟ ଶୀର୍ଷକ ପାଇଁ ବଡ଼ ଅକ୍ଷର ସଂରକ୍ଷିତ ରଖନ୍ତୁ। ସେଗୁଡ଼ିକ ପଠନକୁ ମନ୍ଥର କରନ୍ତି ଏବଂ କେସ୍-ସେନ୍ସିଟିଭ୍ ସନ୍ଧାନକୁ ବିଫଳ କରିପାରନ୍ତି।"
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "ରିସେଟ୍ କରନ୍ତୁ"
 
@@ -17079,6 +17156,11 @@ msgstr "“{name}” ପ୍ରତ୍ୟାହାର | ଏହାକୁ ବ୍ୟ�
 msgid "Right"
 msgstr "ଠିକ୍ |"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "ଡାହାଣ"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "ଏହି ମୁହୂର୍ତ୍ତରେ"
@@ -17237,6 +17319,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "ଦରମା"
@@ -17256,6 +17339,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "ସମାନ ଦୈର୍ଘ୍ୟ"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "ବିପରୀତ ପାର୍ଶ୍ୱରେ ସମାନ"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18201,6 +18288,10 @@ msgstr "{date} ରେ ପଠାଗଲା"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "ପୁଣି ପଠାଗଲା। ପହଞ୍ଚିବାକୁ ଏକ ମିନିଟ୍ ଲାଗିପାରେ।"
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "ପୂର୍ବରୁ ପଠାଯାଇଛି"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "{sentOn} ରେ ପଠାଯାଇ ଲକ୍ ହୋଇଛି। ନାମ ବଦଳାଇବା, ଟ୍ୟାଗ୍ କରିବା, ପୁଣି ଲିଙ୍କ୍ କରିବା କିମ୍ବା ଆବର୍ଜନାକୁ ଘୁଞ୍ଚାଇବାକୁ ଏହାକୁ ଅନଲକ୍ କରନ୍ତୁ।"
@@ -18273,6 +18364,10 @@ msgstr "ଦୁଇ-ପର୍ଯ୍ୟାୟ ଯାଞ୍ଚ ଚାଲୁ କର�
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "ଆପଣ ସେଟ୍ କରିଛନ୍ତି"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "ପ୍ରତ୍ୟେକ ପାର୍ଶ୍ୱ ସେଟ୍ କରନ୍ତୁ"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18594,6 +18689,10 @@ msgstr "ଅନୁମତି ଦେଖାନ୍ତୁ"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "ଫଟୋ ଦେଖାନ୍ତୁ"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "ଦରମା ଦେଖାନ୍ତୁ"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19294,6 +19393,10 @@ msgstr "ଏବେ ଆରମ୍ଭ"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "କେବଳ ପଢ଼ିବା ପାଇଁ ଭାବେ ଆରମ୍ଭ ହୁଏ। ଏହାର ନାମ, ଆକ୍ସେସ୍ ଓ ମିଆଦ ଆପଣ ବାଛନ୍ତି।"
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "କେବଳ ଆପଣଙ୍କ ପ୍ରଥମ ଲକ୍ଷ୍ୟ ଭୂମିକା ଓ ସ୍ଥାନରୁ ଆରମ୍ଭ ହୁଏ। ଅନ୍ୟଗୁଡ଼ିକ ଖୋଜିବାକୁ ଏହାକୁ ସମ୍ପାଦନା କରନ୍ତୁ କିମ୍ବା ଆଉ ଏକ ସମୟସୂଚୀ ଯୋଡ଼ନ୍ତୁ।"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21331,6 +21434,11 @@ msgstr "ବହୁତ ଥର ଚେଷ୍ଟା ହୋଇଛି। ଅଳ୍ପ �
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "ବହୁତ ଅନୁରୋଧ | ପରେ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "ଉପର"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23435,6 +23543,10 @@ msgstr "ଆପଣ ଉତ୍ତର ଦେଇଛନ୍ତି: {answer} |"
 msgid "You applied to {0} before."
 msgstr "ଆପଣ ପୂର୍ବରୁ {0}ରେ ଆବେଦନ କରିଥିଲେ।"
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "କିଛି ପଠାଯିବା ପୂର୍ବରୁ ଆପଣ ପ୍ରତ୍ୟେକ ଅନୁରୋଧକୁ ଅନୁମୋଦନ କରନ୍ତି"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "ଆପଣ ଯେକୌଣସି ସମୟରେ ସେଟିଂସ୍ › ଡେଭଲପରରେ ଏହାକୁ ବିଚ୍ଛିନ୍ନ କରିପାରିବେ।"
@@ -23832,6 +23944,10 @@ msgstr "ଆପଣଙ୍କ ଆବଶ୍ୟକତା, ପ୍ରତ୍ୟେକ �
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "ତୁମର ରେଜୁମ୍"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଓ ତଥ୍ୟ"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

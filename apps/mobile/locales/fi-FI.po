@@ -1060,6 +1060,18 @@ msgstr "Onko sinulla jo tili?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "Aiemmin seurannassa: {0} yrityksessä {1}. Avaa se tai päivitä vain ilmoituksen tiedot."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Salli aina"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "”Salli aina” on käytössä, joten useimmat pyynnöt tähän yhteyteen eivät kysy uudelleen. Uudet verkko- tai äänipalvelut, ajastukset ja yhteystestit kysyvät silti."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Kysy aina"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Upotettua fonttia ei voitu lukea."
@@ -1220,6 +1232,10 @@ msgstr "Kysy tästä ansioluettelosta…"
 msgid "Ask about your next career step…"
 msgstr "Kysy seuraavasta urasiirrostasi…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Kysy ennen lähettämistä tekoälylle"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Kysy ensin"
@@ -1243,6 +1259,14 @@ msgstr "Pyydä uutta linkkiä henkilöltä, joka lähetti sen. Jättämäsi komm
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Kysyy uudelleen, jos yhteys muuttuu"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Kysyy kerran kustakin tietotyypistä ja yhteydestä ja uudelleen, jos yhteys muuttuu"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Kysyy kerran jokaisesta uudesta tai muuttuneesta yhteydestä. Ajastukset ja yhteystestit kysyvät silti."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Lihavoitu"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Ala"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Yritys"
 msgid "Company brief"
 msgstr "Yrityksen esittely"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Yrityksen kuvaus"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Vertaa sitä muihin tarjouksiisi"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Tietojasi ei voitu viedä. Yritä uudelleen."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Tätä ei voitu suorittaa loppuun. Yritä uudelleen."
 
@@ -2525,6 +2559,14 @@ msgstr "Tietojen jakaminen peruttu. Tekoälypalveluntarjoajalle ei lähetetty mi
 msgid "Date"
 msgstr "Päivämäärä"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Päivämäärän muoto"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Päivämäärän muoto vaihdettu"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Kehittäjä"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "Johditko saavutettavuusauditointia Northwind Labsissa?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Ei mennyt perille"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Valmis"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily tai Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Vain ensimmäisellä kerralla"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Piilota sivulta"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Piilota salasana"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Piilota palkka"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Kielet"
 msgid "Larger"
 msgstr "Suurempi"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Suurempi alamarginaali"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Suurempi vasen marginaali"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Suurempi oikea marginaali"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Suurempi ylämarginaali"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Jätä tyhjäksi käyttääksesi alkuperäistä otsikkoa."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Vasen"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Vasen"
 
@@ -4370,6 +4445,10 @@ msgstr "Viestit"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Vähimmäisperuspalkka"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Vaihtelevasti"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "ei vielä avattu"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Ei tauolla"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Ei tarkistettu. Yhdistetty sovellus tallensi tämän, eikä mitään ole verrattu Tietopankkiisi."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Luetaan keskustelua"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Lukemista ilman tekoälyä ei voitu vahvistaa. Yritä uudelleen, päivitä palvelin tai syötä tiedot käsin."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Luetaan vastaustasi"
@@ -6219,6 +6303,10 @@ msgstr "Ansioluettelo"
 msgid "Resume + letter · 2 files"
 msgstr "Ansioluettelo + kirje · 2 tiedostoa"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "Ansioluettelo ja saatekirje lähetetty"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "Ansioluettelo muuttui. Tarkista ehdotukset uudelleen."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Ansioluettelon kieli"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "Ansioluettelo lähetetty"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Perutaanko tämä avain?"
 msgid "Right"
 msgstr "Oikein"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Oikea"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Käyttää tämän palvelimen verkkohakuyhteyttä"
 msgid "Rust"
 msgstr "Ruosteenpunainen"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Lähetetäänkö palveluun {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Lähettää ilmoituksen ja ansioluettelon palveluun {0}, joka voi veloittaa"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Lähetetty"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Lähetetty aiemmin"
@@ -6689,6 +6791,10 @@ msgstr "Palvelin vaihdettu."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Palvelin: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Aseta jokainen reuna"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Näytä salasana"
 msgid "Show photo"
 msgstr "Näytä kuva"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Näytä palkka"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Näytä osio"
@@ -6933,6 +7043,22 @@ msgstr "Hidasta animaatiot ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Pienempi"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Pienempi alamarginaali"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Pienempi vasen marginaali"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Pienempi oikea marginaali"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Pienempi ylämarginaali"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Vaihe muuttui. Tarkista uudelleen."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Yhä käynnissä"
@@ -7827,6 +7954,11 @@ msgstr "Liian monta yritystä. Odota hetki ja yritä uudelleen."
 msgid "Too many requests. Try again later."
 msgstr "Liikaa pyyntöjä. Yritä myöhemmin uudelleen."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Ylä"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Seuraa hakemuksissa"
@@ -8324,6 +8456,10 @@ msgstr "Viikoittain"
 msgid "Welcome, {0}."
 msgstr "Tervetuloa, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Meni hyvin"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Mitä jäsentäjä lukee"
@@ -8561,6 +8697,10 @@ msgstr "Sinulla on jo kaikki ansioluettelosi ehdottamat työtehtävät."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Vastasit avustajalle · tänään"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Hyväksyt jokaisen pyynnön ennen kuin mitään lähetetään"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."

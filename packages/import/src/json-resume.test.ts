@@ -33,6 +33,30 @@ describe("parseJSONResume", () => {
 		expect(result.sections.education.items[0]!.dates).toEqual({ start: null, end: null, present: false });
 	});
 
+	it("imports a current role whose exporter wrote a null end date, and null in other fields", () => {
+		const json = JSON.stringify({
+			basics: { name: "Jordan Rivera", phone: null, url: null, summary: null },
+			work: [
+				{ name: "Northwind Labs", position: "Engineer", startDate: "2021-03", endDate: null, summary: null },
+				{ name: "Acme", position: "Intern", startDate: "2019", endDate: "2020-08", highlights: null },
+			],
+			education: [{ institution: "State University", startDate: null, endDate: null, score: null }],
+			certificates: null,
+		});
+
+		const result = parseJSONResume(json);
+		expect(result.basics).toMatchObject({ name: "Jordan Rivera", phone: "", website: { url: "" } });
+		expect(result.sections.experience.items.map((item) => item.dates)).toEqual([
+			{ start: "2021-03", end: null, present: true },
+			{ start: "2019", end: "2020-08", present: false },
+		]);
+		expect(result.sections.education.items[0]).toMatchObject({
+			grade: "",
+			dates: { start: null, end: null, present: false },
+		});
+		expect(result.sections.certifications.items).toEqual([]);
+	});
+
 	it.each(["2024", "2024-02-29"])("still accepts the valid date %s", (startDate) => {
 		const json = JSON.stringify({ work: [{ name: "Acme", position: "Engineer", startDate }] });
 		expect(() => parseJSONResume(json)).not.toThrow();
@@ -66,6 +90,7 @@ describe("parseJSONResume", () => {
 			work: [
 				{
 					name: "Acme Corp",
+					description: "Industrial automation",
 					position: "Senior Engineer",
 					location: "Berlin",
 					startDate: "2020-01-15",
@@ -84,10 +109,16 @@ describe("parseJSONResume", () => {
 
 		const item = result.sections.experience.items[0]!;
 		expect(item.company).toBe("Acme Corp");
+		expect(item.companyDescription).toBe("Industrial automation");
 		expect(item.position).toBe("Senior Engineer");
 		expect(item.location).toBe("Berlin");
 		expect(item.dates).toEqual({ start: "2020-01", end: "2024", present: false });
 		expect(item.description).toContain("Shipped X");
+	});
+
+	it("imports a work entry whose description is null", () => {
+		const result = parseJSONResume(JSON.stringify({ work: [{ name: "Acme Corp", description: null }] }));
+		expect(result.sections.experience.items[0]).toMatchObject({ company: "Acme Corp", companyDescription: "" });
 	});
 
 	it("maps education entries (filters when institution is missing)", () => {

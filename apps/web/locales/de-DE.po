@@ -658,7 +658,7 @@ msgstr "{0} — {1}"
 #. placeholder {0}: application.company
 #. placeholder {0}: getStageLabel(application.status)
 #. placeholder {1}: application.role
-#. placeholder {1}: new Intl.DateTimeFormat(i18n.locale, { weekday: "short", day: "numeric", month: "short" }).format(new Date(interview.at))
+#. placeholder {1}: time.format(interview.at, { weekday: "short", day: "numeric", month: "short" })
 #: src/features/career/workspace/overview.tsx
 #: src/features/career/workspace/shell.tsx
 msgid "{0} · {1}"
@@ -3283,6 +3283,18 @@ msgstr "Setzt auch die Zeilenhöhe des Fließtexts, derzeit {0}"
 msgid "Also shows the icons on skills, profiles and interests."
 msgstr "Zeigt auch die Symbole zu Fähigkeiten, Profilen und Interessen an."
 
+#: src/features/settings/ai/page.tsx
+msgid "Always allow"
+msgstr "Immer erlauben"
+
+#: src/libs/orpc/ai-consent.ts
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "„Immer erlauben“ ist aktiviert, daher fragen die meisten Anfragen an diese Verbindung nicht erneut. Neue Web- oder Sprachdienste, Zeitpläne und Verbindungstests fragen weiterhin."
+
+#: src/features/settings/ai/page.tsx
+msgid "Always ask"
+msgstr "Immer fragen"
+
 #: src/features/settings/preferences.tsx
 msgid "Always dark"
 msgstr "Immer dunkel"
@@ -3577,7 +3589,7 @@ msgctxt "A proposed change has been applied"
 msgid "Applied"
 msgstr "Übernommen"
 
-#. placeholder {0}: new Intl.DateTimeFormat(i18n.locale, { day: "numeric", month: "short" }).format(new Date(application.appliedAt))
+#. placeholder {0}: time.date(application.appliedAt)
 #: src/features/career/workspace/shell.tsx
 msgid "Applied · {0}"
 msgstr "Beworben · {0}"
@@ -3777,6 +3789,10 @@ msgstr "Fragen Sie zu Ihrer Suche, oder bringen Sie eine Leistung ein, die Sie b
 msgid "Ask anything about this job. The coach reads the posting, your notes and what you sent, and can see you're on the {tabName} tab."
 msgstr "Stellen Sie beliebige Fragen zu dieser Stelle. Der Coach liest die Stellenanzeige, Ihre Notizen und was Sie gesendet haben, und sieht, dass Sie sich auf dem Tab {tabName} befinden."
 
+#: src/features/settings/ai/page.tsx
+msgid "Ask before sending to AI"
+msgstr "Vor dem Senden an KI fragen"
+
 #: src/features/career/offers.tsx
 msgid "Ask both"
 msgstr "Beide fragen"
@@ -3838,6 +3854,10 @@ msgstr "Fragen Sie nach oder beschreiben Sie eine Änderung ..."
 msgid "Asked and <0>answered.</0>"
 msgstr "Gefragt und <0>beantwortet.</0>"
 
+#: src/libs/orpc/ai-consent.ts
+msgid "Asks again if the connection changes"
+msgstr "Fragt bei einer geänderten Verbindung erneut"
+
 #: src/features/applications/components/manage-lanes-sheet.tsx
 msgid "asks for a reason each time"
 msgstr "fragt jedes Mal nach einem Grund"
@@ -3845,6 +3865,14 @@ msgstr "fragt jedes Mal nach einem Grund"
 #: src/features/homepage/prepare.tsx
 msgid "Asks for an example of your onboarding work."
 msgstr "Bittet um ein Beispiel Ihrer Onboarding-Arbeit."
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Fragt einmal pro Datenart und Verbindung und erneut, wenn sich die Verbindung ändert"
+
+#: src/features/settings/ai/page.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Fragt einmal bei jeder neuen oder geänderten Verbindung. Zeitpläne und Verbindungstests fragen weiterhin."
 
 #: src/features/career/workspace/messages.tsx
 msgid "Asks you to confirm the answers and documents, then records them as sent and moves it."
@@ -4323,6 +4351,11 @@ msgstr "Beides ist optional. Lassen Sie eines leer, wenn Sie es nicht gesendet h
 msgid "Both are optional. What you pick is kept as it was sent and never changes; your drafts stay editable."
 msgstr "Beides ist optional. Was Sie wählen, bleibt wie gesendet erhalten und ändert sich nie; Ihre Entwürfe bleiben bearbeitbar."
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Unten"
+
 #: src/components/calm/crumb.tsx
 msgid "Breadcrumb"
 msgstr "Brotkrumennavigation"
@@ -4746,6 +4779,10 @@ msgstr "Diagramme erscheinen hier, sobald Sie 3 Bewerbungen gesendet haben."
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Chat"
 msgstr "Chat"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "chats"
+msgstr "Chats"
 
 #. Homepage scene title, one word followed by a full stop
 #. The resume builder mode that reviews the resume for problems. Not the Screening application stage.
@@ -5425,6 +5462,10 @@ msgstr "Unternehmen"
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Company and dates on top, the rest below"
 msgstr "Unternehmen und Daten oben, der Rest darunter"
+
+#: src/features/resume/editor/write/entries.tsx
+msgid "Company description"
+msgstr "Unternehmensbeschreibung"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "company first"
@@ -7674,6 +7715,11 @@ msgstr "Erfüllt dieses Angebot meine Vorstellungen?"
 msgid "Domain connected"
 msgstr "Domain verbunden"
 
+#. placeholder {0}: dataKindNoun(request.kind)
+#: src/libs/orpc/ai-consent.ts
+msgid "Don't ask again for {0}"
+msgstr "Für {0} nicht erneut fragen"
+
 #. placeholder {0}: chip.label
 #: src/features/assistant/conversation.tsx
 msgid "Don't send {0}"
@@ -8892,6 +8938,10 @@ msgstr "Dateiname"
 msgid "file read"
 msgstr "Datei gelesen"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "files"
+msgstr "Dateien"
+
 #: src/features/assistant/chat.ts
 msgid "Files can be up to 25 MB."
 msgstr "Dateien dürfen bis zu 25 MB groß sein."
@@ -8977,6 +9027,10 @@ msgstr "Finnisch"
 #: src/features/career/schedule-sheet.tsx
 msgid "First run"
 msgstr "Erster Lauf"
+
+#: src/features/settings/ai/page.tsx
+msgid "First time only"
+msgstr "Nur beim ersten Mal"
 
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/fit-local.tsx
@@ -11187,6 +11241,11 @@ msgid "Led research for the onboarding redesign; activation rose from 31% to 44%
 msgstr "Nutzerforschung für das Onboarding-Redesign geleitet; die Aktivierung stieg von 31 % auf 44 %."
 
 #: src/features/resume/editor/design/sidebar-panel.tsx
+msgid "Left"
+msgstr "Links"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Links"
 
@@ -13480,9 +13539,18 @@ msgstr "Nicht erfasst"
 msgid "Not recorded yet. Leave it blank until you can support it."
 msgstr "Noch nicht erfasst. Lassen Sie es leer, bis Sie es belegen können."
 
+#: src/features/career/workspace/debrief.tsx
+#: src/features/career/workspace/saved.tsx
+msgid "Not reviewed"
+msgstr "Nicht geprüft"
+
 #: src/features/career/workspace/application-packet.tsx
 msgid "Not reviewed yet · can't be included"
 msgstr "Noch nicht geprüft · kann nicht aufgenommen werden"
+
+#: src/features/career/workspace/debrief.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "Nicht geprüft. Eine verbundene App hat dies gespeichert, und nichts wurde mit Ihrem Wissen abgeglichen."
 
 #: src/features/career/knowledge/preferences.tsx
 #: src/features/resume/editor/save-status.tsx
@@ -15044,6 +15112,10 @@ msgstr "Begriffe aus der Stellenausschreibung in Ihrem Lebenslauf"
 msgid "Posting text"
 msgstr "Text der Stellenanzeige"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "postings"
+msgstr "Stellenanzeigen"
+
 #: src/features/ai/usage.tsx
 #: src/features/career/workspace/practise.tsx
 #: src/features/career/workspace/saved.tsx
@@ -16005,6 +16077,10 @@ msgstr "Aufnahme beim 2-Minuten-Limit beendet. Ihre Worte werden transkribiert."
 msgid "Recording time"
 msgstr "Aufnahmezeit"
 
+#: src/libs/orpc/ai-sharing.ts
+msgid "recordings"
+msgstr "Aufnahmen"
+
 #. placeholder {0}: [ ...(confirmedAnswers ? [plural(confirmedAnswers, { one: "# written answer", other: "# written answers" })] : []), ...confirmedDocuments, ].join(", ")
 #: src/features/career/workspace/messages.tsx
 msgid "Records {0} as sent, and moves this application. You submit on the employer's site yourself."
@@ -16618,6 +16694,7 @@ msgid "Reserve capitals for short headings. They slow reading and can defeat cas
 msgstr "Reservieren Sie Großbuchstaben für kurze Überschriften. Sie verlangsamen das Lesen und können die Groß-/Kleinschreibungssuche vereiteln."
 
 #: src/features/resume/editor/write/section-view.tsx
+#: src/features/settings/ai/page.tsx
 msgid "Reset"
 msgstr "Zurücksetzen"
 
@@ -17077,6 +17154,11 @@ msgstr "„{name}“ widerrufen. Apps, die es verwenden, funktionieren jetzt nic
 msgid "Right"
 msgstr "Rechts"
 
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Rechts"
+
 #: src/features/career/workspace/prepare.tsx
 msgid "Right now"
 msgstr "Jetzt"
@@ -17235,6 +17317,7 @@ msgstr "S"
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
+#: src/features/applications/components/list-view.tsx
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Salary"
 msgstr "Gehalt"
@@ -17254,6 +17337,10 @@ msgstr "Sam, Fieldnote"
 #: src/features/career/workspace/apply.tsx
 msgid "Same length"
 msgstr "Gleiche Länge"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Same on opposite sides"
+msgstr "Gegenüberliegende Seiten gleich"
 
 #: src/features/homepage/remember.tsx
 msgid "Same you. Less starting over."
@@ -18199,6 +18286,10 @@ msgstr "Gesendet {date}"
 msgid "Sent again. It can take a minute to arrive."
 msgstr "Erneut gesendet. Es kann eine Minute dauern, bis es ankommt."
 
+#: src/features/settings/ai/page.tsx
+msgid "Sent before"
+msgstr "Früher gesendet"
+
 #: src/features/documents/document-actions.tsx
 msgid "Sent on {sentOn} and locked. Unlock it to rename, tag, relink or move it to Trash."
 msgstr "Am {sentOn} gesendet und gesperrt. Entsperren Sie es, um es umzubenennen, zu verschlagworten, neu zu verknüpfen oder in den Papierkorb zu verschieben."
@@ -18271,6 +18362,10 @@ msgstr "Lege ein Passwort fest, um die Bestätigung in zwei Schritten zu aktivie
 #: src/features/career/workspace/messages.tsx
 msgid "Set by you"
 msgstr "Von Ihnen festgelegt"
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgid "Set each side"
+msgstr "Jede Seite einzeln festlegen"
 
 #. Primary action button to add a password to an account without one
 #: src/dialogs/auth/set-password.tsx
@@ -18592,6 +18687,10 @@ msgstr "Berechtigungen anzeigen"
 #: src/routes/builder/letter/-components/write-panel.tsx
 msgid "Show photo"
 msgstr "Foto anzeigen"
+
+#: src/routes/dashboard/applications/index.tsx
+msgid "Show salary"
+msgstr "Gehalt anzeigen"
 
 #: src/features/resume/editor/design/template-group.tsx
 #: src/features/templates/gallery.tsx
@@ -19292,6 +19391,10 @@ msgstr "Beginnt jetzt"
 #: src/features/settings/ai/api-keys.tsx
 msgid "Starts read-only. You choose its name, access and expiry."
 msgstr "Beginnt schreibgeschützt. Sie wählen Name, Zugriff und Ablauf."
+
+#: src/features/career/schedule-sheet.tsx
+msgid "Starts with only your first target role and place. To search for the others, edit this or add another schedule."
+msgstr "Beginnt nur mit Ihrer ersten Zielposition und Ihrem ersten Ort. Um nach den anderen zu suchen, bearbeiten Sie dies oder fügen Sie einen weiteren Zeitplan hinzu."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -21329,6 +21432,11 @@ msgstr "Zu viele Versuche. Warte kurz und versuche es erneut."
 #: src/features/settings/ai/web-access.tsx
 msgid "Too many requests. Try again later."
 msgstr "Zu viele Anfragen. Versuchen Sie es später noch einmal."
+
+#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Oben"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Top and bottom"
@@ -23432,6 +23540,10 @@ msgstr "Sie haben geantwortet: {answer}"
 msgid "You applied to {0} before."
 msgstr "Sie haben sich bereits bei {0} beworben."
 
+#: src/features/settings/ai/page.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Du genehmigst jede Anfrage, bevor etwas gesendet wird"
+
 #: src/features/auth/pages/consent.tsx
 msgid "You can disconnect it anytime in Settings › Developer."
 msgstr "Sie können es jederzeit unter Einstellungen › Entwickler trennen."
@@ -23829,6 +23941,10 @@ msgstr "Ihre Anforderungen, für jedes Angebot geprüft"
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume"
 msgstr "Ihr Lebenslauf"
+
+#: src/libs/orpc/ai-sharing.ts
+msgid "your resume and facts"
+msgstr "Lebenslauf und Fakten"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "your resume and this letter"

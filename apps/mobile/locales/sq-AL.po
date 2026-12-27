@@ -1060,6 +1060,18 @@ msgstr "Keni tashmë llogari?"
 msgid "Already tracked: {0} at {1}. Open it or update only its posting details."
 msgstr "E ndjekur tashmë: {0} te {1}. Hape ose përditëso vetëm detajet e njoftimit të saj."
 
+#: src/features/settings/AIScreen.tsx
+msgid "Always allow"
+msgstr "Lejo gjithmonë"
+
+#: src/features/settings/FirstSendSheet.tsx
+msgid "Always allow is on, so most requests to this connection won't ask again. New web or voice services, schedules and connection tests still ask."
+msgstr "“Lejo gjithmonë” është aktiv, prandaj shumica e kërkesave te kjo lidhje nuk do të pyesin më. Shërbimet e reja të uebit ose të zërit, oraret dhe testet e lidhjes pyesin ende."
+
+#: src/features/settings/AIScreen.tsx
+msgid "Always ask"
+msgstr "Pyet gjithmonë"
+
 #: src/features/public/ats-messages.ts
 msgid "An embedded font could not be read."
 msgstr "Një font i integruar nuk mund të lexohej."
@@ -1220,6 +1232,10 @@ msgstr "Pyesni për këtë CV…"
 msgid "Ask about your next career step…"
 msgstr "Pyetni për hapin tuaj të ardhshëm në karrierë…"
 
+#: src/features/settings/AIScreen.tsx
+msgid "Ask before sending to AI"
+msgstr "Pyet para dërgimit te IA"
+
 #: src/features/settings/security.ts
 msgid "Ask first"
 msgstr "Pyet fillimisht"
@@ -1243,6 +1259,14 @@ msgstr "Kërkoji personit që e dërgoi një lidhje të re. Komentet që ke lën
 #: src/features/settings/FirstSendSheet.tsx
 msgid "Asks again if the connection changes"
 msgstr "Pyet sërish nëse lidhja ndryshon"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each kind of data and connection, and again if the connection changes"
+msgstr "Pyet një herë për çdo lloj të dhënash dhe lidhjeje, dhe sërish nëse lidhja ndryshon"
+
+#: src/features/settings/AIScreen.tsx
+msgid "Asks once for each new or changed connection. Schedules and connection tests still ask."
+msgstr "Pyet një herë për çdo lidhje të re ose të ndryshuar. Oraret dhe testet e lidhjes pyesin ende."
 
 #: src/features/builder/check/CheckScreen.tsx
 #: src/features/builder/design/DesignScreen.tsx
@@ -1439,6 +1463,11 @@ msgstr "Të trasha"
 #: src/features/career/offers.tsx
 msgid "Bonus"
 msgstr "Bonus"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Bottom"
+msgstr "Poshtë"
 
 #: src/features/public/ats-messages.ts
 msgid "Break the resume into the usual sections so it can be segmented."
@@ -1869,6 +1898,10 @@ msgstr "Kompania"
 msgid "Company brief"
 msgstr "Përmbledhje e kompanisë"
 
+#: src/features/builder/shared/model.ts
+msgid "Company description"
+msgstr "Përshkrimi i kompanisë"
+
 #: src/features/today/screen.tsx
 msgid "Compare it with your other offers"
 msgstr "Krahasoje me ofertat e tua të tjera"
@@ -2131,6 +2164,7 @@ msgid "Couldn't export your data. Try again."
 msgstr "Të dhënat tuaja nuk mund të eksportoheshin. Provoni përsëri."
 
 #: src/features/public/resume.tsx
+#: src/features/workspace/DebriefScreen.tsx
 msgid "Couldn't finish this. Try again."
 msgstr "Veprimi nuk u përfundua. Provoni sërish."
 
@@ -2525,6 +2559,14 @@ msgstr "Ndarja e të dhënave u anulua. Asgjë nuk iu dërgua ofruesit të AI."
 msgid "Date"
 msgstr "Data"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format"
+msgstr "Formati i datës"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Date format changed"
+msgstr "Formati i datës ndryshoi"
+
 #: src/features/builder/check/issues.ts
 #: src/features/public/ats-messages.ts
 msgid "Dates"
@@ -2703,6 +2745,10 @@ msgstr "Zhvillues"
 #: src/features/builder/assistant/assistant-screen.tsx
 msgid "Did you lead the accessibility audit at Northwind Labs?"
 msgstr "E drejtuat auditimin e aksesueshmërisë në Northwind Labs?"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Didn't land"
+msgstr "Nuk shkoi mirë"
 
 #: src/features/career/offers.tsx
 msgid "Different currencies or pay periods. Amounts are not compared."
@@ -3259,6 +3305,10 @@ msgstr "Përfundo"
 msgid "Firecrawl, Tavily or Exa"
 msgstr "Firecrawl, Tavily ose Exa"
 
+#: src/features/settings/AIScreen.tsx
+msgid "First time only"
+msgstr "Vetëm herën e parë"
+
 #: src/features/applications/DetailScreen.tsx
 #: src/features/workspace/FitScreen.tsx
 #: src/ui/PageZoom.tsx
@@ -3565,6 +3615,10 @@ msgstr "Fshih nga faqja"
 #: src/features/auth/SignInScreen.tsx
 msgid "Hide password"
 msgstr "Fshi fjalëkalimin"
+
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Hide salary"
+msgstr "Fshih pagën"
 
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Hide section"
@@ -4007,6 +4061,22 @@ msgstr "Gjuhët"
 msgid "Larger"
 msgstr "Më e madhe"
 
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger bottom margin"
+msgstr "Zmadho margjinën e poshtme"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger left margin"
+msgstr "Zmadho margjinën e majtë"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger right margin"
+msgstr "Zmadho margjinën e djathtë"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Larger top margin"
+msgstr "Zmadho margjinën e sipërme"
+
 #: src/features/builder/menu/menu-screen.tsx
 #: src/features/documents/search.tsx
 msgid "Last edited"
@@ -4052,6 +4122,11 @@ msgid "Leave it empty to use the original title."
 msgstr "Lëreni bosh për të përdorur titullin origjinal."
 
 #: src/features/builder/design/LayoutScreen.tsx
+msgid "Left"
+msgstr "Majtas"
+
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
 msgid "Left"
 msgstr "Majtas"
 
@@ -4370,6 +4445,10 @@ msgstr "Mesazhet"
 #: src/features/career/preferences.tsx
 msgid "Minimum base salary"
 msgstr "Paga bazë minimale"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Mixed"
+msgstr "Mesatarisht"
 
 #: src/features/settings/ProviderScreen.tsx
 msgid "Model"
@@ -5005,6 +5084,10 @@ msgstr "ende i pahapur"
 #: src/features/career/schedules.tsx
 msgid "Not paused"
 msgstr "Jo e pezulluar"
+
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Not reviewed. A connected app saved this, and nothing was checked against your Knowledge."
+msgstr "E parishikuar. Këtë e ruajti një aplikacion i lidhur dhe asgjë nuk u krahasua me Njohuritë tuaja."
 
 #: src/features/builder/shared/document.tsx
 msgid "Not saved"
@@ -5902,6 +5985,7 @@ msgstr "Duke lexuar bisedën"
 msgid "Reading without AI couldn't be confirmed. Retry, update your server, or enter the details manually."
 msgstr "Leximi pa inteligjencë artificiale nuk mund të konfirmohej. Provo sërish, përditëso serverin ose fut të dhënat manualisht."
 
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Reading your answer"
 msgstr "Po lexohet përgjigjja juaj"
@@ -6219,6 +6303,10 @@ msgstr "CV"
 msgid "Resume + letter · 2 files"
 msgstr "CV + letër · 2 skedarë"
 
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume and letter sent"
+msgstr "CV-ja dhe letra u dërguan"
+
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
 msgid "Resume and letter sent {0}"
@@ -6231,6 +6319,10 @@ msgstr "CV-ja ndryshoi. Shqyrtoni propozimet sërish."
 #: src/features/documents/import.tsx
 msgid "Resume language"
 msgstr "Gjuha e CV-së"
+
+#: src/features/applications/DetailScreen.tsx
+msgid "Resume sent"
+msgstr "CV-ja u dërgua"
 
 #. placeholder {0}: dayMonth(sentOn, "UTC")
 #: src/features/applications/DetailScreen.tsx
@@ -6327,6 +6419,11 @@ msgstr "Të revokohet ky çelës?"
 msgid "Right"
 msgstr "E drejta"
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Right"
+msgstr "Djathtas"
+
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Role"
@@ -6362,6 +6459,7 @@ msgstr "Ekzekutohet me lidhjen e kërkimit në ueb të këtij serveri"
 msgid "Rust"
 msgstr "Ndryshk"
 
+#: src/features/applications/ApplicationsScreen.tsx
 #: src/features/applications/detail-sheets.tsx
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Salary"
@@ -6663,6 +6761,10 @@ msgstr "Të dërgohet te {label}?"
 msgid "Sends the posting and resume to {0}, which may charge"
 msgstr "Dërgon shpalljen dhe CV-në te {0}, që mund të faturojë"
 
+#: src/features/workspace/ApplyScreen.tsx
+msgid "Sent"
+msgstr "Dërguar"
+
 #: src/features/settings/AIScreen.tsx
 msgid "Sent before"
 msgstr "Dërguar më parë"
@@ -6689,6 +6791,10 @@ msgstr "Serveri ndryshoi."
 #: src/features/auth/WelcomeScreen.tsx
 msgid "Server: {0} ·"
 msgstr "Serveri: {0} ·"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Set each side"
+msgstr "Cakto çdo anë"
 
 #: src/features/builder/share/password-screen.tsx
 msgid "Set password"
@@ -6826,6 +6932,10 @@ msgstr "Shfaq fjalëkalimin"
 msgid "Show photo"
 msgstr "Shfaq foton"
 
+#: src/features/applications/ApplicationsScreen.tsx
+msgid "Show salary"
+msgstr "Shfaq pagën"
+
 #: src/features/builder/section/SectionScreen.tsx
 msgid "Show section"
 msgstr "Shfaq seksionin"
@@ -6933,6 +7043,22 @@ msgstr "Animacione të ngadalta ×5"
 #: src/features/builder/design/TypographyScreen.tsx
 msgid "Smaller"
 msgstr "Më e vogël"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller bottom margin"
+msgstr "Zvogëlo margjinën e poshtme"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller left margin"
+msgstr "Zvogëlo margjinën e majtë"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller right margin"
+msgstr "Zvogëlo margjinën e djathtë"
+
+#: src/features/builder/design/PageScreen.tsx
+msgid "Smaller top margin"
+msgstr "Zvogëlo margjinën e sipërme"
 
 #: src/features/builder/check/issues.ts
 msgid "Some application systems ask for one before you can apply."
@@ -7056,6 +7182,7 @@ msgstr "Hapi ndryshoi. Shqyrtojeni sërish."
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/career/coach.tsx
 #: src/features/documents/import.tsx
+#: src/features/workspace/DebriefScreen.tsx
 #: src/features/workspace/shared.tsx
 msgid "Still working"
 msgstr "Ende në punë"
@@ -7827,6 +7954,11 @@ msgstr "Shumë përpjekje. Prisni pak dhe provoni sërish."
 msgid "Too many requests. Try again later."
 msgstr "Shumë kërkesa. Provo sërish më vonë."
 
+#: src/features/builder/design/PageScreen.tsx
+msgctxt "Page margin side"
+msgid "Top"
+msgstr "Lart"
+
 #: src/features/today/screen.tsx
 msgid "Track in Applications"
 msgstr "Ndiqe te Aplikimet"
@@ -8324,6 +8456,10 @@ msgstr "Çdo javë"
 msgid "Welcome, {0}."
 msgstr "Mirë se erdhët, {0}."
 
+#: src/features/workspace/DebriefScreen.tsx
+msgid "Went well"
+msgstr "Shkoi mirë"
+
 #: src/features/public/ats.tsx
 msgid "What a parser reads"
 msgstr "Çfarë lexon një analizues"
@@ -8561,6 +8697,10 @@ msgstr "I keni tashmë të gjitha pozicionet që sugjeron CV-ja juaj."
 #: src/data/career-tools.ts
 msgid "You answered the assistant · today"
 msgstr "Iu përgjigjët asistentit · sot"
+
+#: src/features/settings/AIScreen.tsx
+msgid "You approve every request before anything is sent"
+msgstr "Ju miratoni çdo kërkesë para se të dërgohet diçka"
 
 #: src/features/auth/ConsentScreen.tsx
 msgid "You can disconnect it at any time in Settings › Account › Connected apps."
